@@ -1,0 +1,15 @@
+{
+  "font": "poppins",
+  "subtitle_style": "box",
+  "subtitle_box": "white",
+  "subtitle_y": 0.68,
+  "items": [
+    {"type": "subtitle", "start": 0.0, "end": 2.0, "text": "This is how you get results fast",
+     "highlight": {"results": "blue", "fast": "green"}},
+    {"type": "subtitle", "start": 2.0, "end": 4.0, "text": "Every single day, no excuses",
+     "style": "plain", "highlight": {"day": "yellow", "excuses": "orange"}},
+    {"type": "pop", "start": 0.6, "end": 2.0, "text": "Boom!", "color": "pink", "rotate": -6, "y": 0.32},
+    {"type": "pop", "start": 2.3, "end": 4.0, "text": "STRONGER", "font": "anton", "color": "yellow",
+     "text_color": "black", "rotate": 5, "y": 0.40, "size": 130}
+  ]
+}
