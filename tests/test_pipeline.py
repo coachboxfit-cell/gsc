@@ -246,3 +246,33 @@ def test_server_serves_dashboard_and_ranges(scout, monkeypatch):
             urllib.request.urlopen(base + "/data/../scout/server.py")
     finally:
         httpd.shutdown()
+
+
+def test_claude_sees_frames_slides_and_comments(scout, monkeypatch):
+    install_fakes(scout, monkeypatch, n_posts=4)
+    seen = {}
+    orig = scout.analyze.call_json
+
+    def spy(system, content, schema, **kw):
+        if "gsc_fit" in schema["properties"]:
+            labels = [b["text"] for b in content if b["type"] == "text" and b["text"].endswith(":")]
+            prompt = content[-1]["text"]
+            seen[prompt.split("POST: ")[1].split()[0]] = (labels, sum(b["type"] == "image" for b in content), prompt)
+        return orig(system, content, schema, **kw)
+    monkeypatch.setattr(scout.analyze, "call_json", spy)
+    real_download = scout.fetch.download_media
+
+    def with_comments(L, post, rec):
+        rec["top_comments"] = [{"text": "need this before my 9am", "likes": 12}]
+        return real_download(L, post, rec)
+    monkeypatch.setattr(scout.fetch, "download_media", with_comments)
+    scout.pipeline.run(handles=["magicmind"], limit=4, skip_ideas=True)
+
+    reel = next(v for k, v in seen.items() if k.endswith("00"))
+    labels, n_images, prompt = reel
+    assert labels[0] == "Cover image:"
+    assert any(l.startswith("Video frame at 0.3s") for l in labels)  # the hook
+    assert n_images == len(labels) >= 4
+    assert "need this before my 9am" in prompt
+    carousel = next(v for k, v in seen.items() if k.endswith("02"))
+    assert [l for l in carousel[0] if l.startswith("Slide")] == ["Slide 1:", "Slide 2:", "Slide 3:"]

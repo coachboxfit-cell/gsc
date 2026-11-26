@@ -211,6 +211,7 @@
       if (m.thumb) wanted.add(m.thumb);
       if (withVideos && m.video) wanted.add(m.video);
       (m.slides || []).forEach((s) => { wanted.add(s.type === "video" ? s.poster || s.src : s.src); if (withVideos && s.type === "video") wanted.add(s.src); });
+      (m.frames || []).forEach((f) => wanted.add(f.src));
     });
     const map = {};
     const todo = [...wanted].filter((rel) => { if (prior[rel]) { map[rel] = prior[rel]; return false; } return !!byRel[rel]; });
@@ -240,7 +241,7 @@
       const p = rep.posts[i];
       const m = p.media || {};
       const own = {};
-      [m.thumb, m.video, ...(m.slides || []).flatMap((s) => [s.src, s.poster])].forEach((r) => { if (r && map[r]) own[r] = map[r]; });
+      [m.thumb, m.video, ...(m.slides || []).flatMap((s) => [s.src, s.poster]), ...(m.frames || []).map((f) => f.src)].forEach((r) => { if (r && map[r]) own[r] = map[r]; });
       const doc = {
         ...p,
         url: /^https:\/\/www\.instagram\.com\//.test(p.url || "") ? p.url : `https://www.instagram.com/p/${p.shortcode}/`,
@@ -251,6 +252,7 @@
           slides: (m.slides || []).map((s) => (s.type === "video"
             ? (withVideos && map[s.src] ? { type: "video", src: blob(s.src), poster: blob(s.poster) } : { type: "image", src: blob(s.poster || s.src) })
             : { type: "image", src: blob(s.src) })).filter((s) => s.src),
+          frames: (m.frames || []).map((f) => ({ t: f.t, src: blob(f.src) })).filter((f) => f.src),
         },
         _media_map: own,
       };

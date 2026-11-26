@@ -5,8 +5,10 @@ It starts with **@getsmartcaffeine**, so it knows what we post today. For each p
 
 1. **downloads** the post: video, cover and carousel slides, plus likes, views and caption
 2. **transcribes** the voice in every video (ElevenLabs Scribe)
-3. **analyzes** the post with Claude: hook, beats, format, audio, tone, why it works, and what GSC can borrow
+3. **analyzes** the post with Claude, which sees the cover, every carousel slide, keyframes from the video (the first 3 seconds plus the rest), the transcript and the top comments: hook, beats, on-screen text, format, audio, tone, why it works, and what GSC can borrow
 4. writes a **playbook** for each brand, then an **idea board** for GSC
+
+Several posts are studied at once (`SCOUT_WORKERS`, default 4), so a full scan takes about an hour.
 
 Every idea is tied to a **reference video** from another brand that already worked. Ideas
 without a valid reference video are thrown out and rewritten.

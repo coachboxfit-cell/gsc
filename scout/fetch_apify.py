@@ -145,6 +145,8 @@ def post_record(i, handle):
         "alt_text": _first(i, "alt", "accessibilityCaption"),
         "is_pinned": bool(_first(i, "isPinned", "pinned", default=False)),
         "is_sponsored": bool(_first(i, "isSponsored", "paidPartnership", default=False)),
+        "top_comments": [{"text": c.get("text", ""), "likes": c.get("likesCount") or 0}
+                         for c in (_first(i, "latestComments", default=[]) or []) if isinstance(c, dict)][:10],
         "media": {"video": None, "thumb": None, "slides": []},
         "transcript": None,
         "analysis": None,

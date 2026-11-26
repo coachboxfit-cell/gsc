@@ -254,6 +254,15 @@ details.more summary { padding: 12px 18px; cursor: pointer; font-weight: 700; co
 #confetti { position: fixed; inset: 0; pointer-events: none; z-index: 30; width: 100%; height: 100%; }
 .toast { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); background: var(--ink); color: var(--bg); font-weight: 700; padding: 12px 18px; border-radius: 14px; z-index: 40; box-shadow: 0 10px 40px #0008; animation: rise .3s; }
 
+/* ---------- shot-by-shot strip + comments */
+.frames { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; }
+.frame { flex: none; width: 64px; border: 0; padding: 0; background: none; position: relative; border-radius: 8px; overflow: hidden; }
+.frame img { width: 64px; height: 114px; object-fit: cover; display: block; }
+.frame span { position: absolute; bottom: 3px; left: 3px; font: 700 10px var(--mono); background: #000b; padding: 1px 4px; border-radius: 4px; }
+.frame:hover { outline: 2px solid var(--gsc); }
+.comments { margin: 4px 0; padding-left: 18px; font-size: 14px; }
+.comments small { color: var(--muted); }
+
 /* ---------- hosted scan controls */
 .served-bar { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: 6px; font-size: 12px; color: var(--muted); }
 #scanBtn.confirm { background: var(--yellow); color: #111; border-color: var(--yellow); }

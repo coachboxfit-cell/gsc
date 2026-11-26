@@ -639,6 +639,8 @@
       return `<div class="placeholder" style="display:grid;place-items:center;height:100%">📱</div>`;
     };
     const t = p.transcript || {};
+    const frames = ((p.media && p.media.frames) || []).filter((f) => media(f.src));
+    const comments = (p.top_comments || []).filter((c) => c && c.text).slice(0, 5);
     $("#modalBody").innerHTML = `<div class="pm">
       <div><div class="pm-media" id="pmMedia" style="border:3px solid ${acc.color}">${mediaHtml(0)}</div>
         ${slides.length > 1 ? `<div class="chips" style="justify-content:center"><button class="chip" id="pmPrev">◀</button><span class="chip" id="pmIdx">1/${slides.length}</span><button class="chip" id="pmNext">▶</button></div>` : ""}
@@ -647,6 +649,7 @@
         <div class="who"><span style="color:${acc.color}">@${esc(p.handle)}</span><span class="tag" style="--c:${acc.color}">${esc(p.kind)}</span></div>
         <h3 style="margin:8px 0">${esc(a.emoji || "")} ${esc(a.one_liner || "")}</h3>
         <div class="statrow"><div class="stat"><b>${num(p.likes)}</b>likes</div><div class="stat"><b>${num(p.comments)}</b>comments</div>${p.views ? `<div class="stat"><b>${num(p.views)}</b>views</div>` : ""}<div class="stat"><b>${xfmt(p.metrics && p.metrics.perf_multiplier)}</b>vs usual</div><div class="stat"><b>${esc((p.date || "").slice(0, 10))}</b>posted</div></div>
+        ${frames.length ? `<div class="label">Shot by shot</div><div class="frames">${frames.map((f) => `<button class="frame" data-t="${Number(f.t) || 0}"><img src="${media(f.src)}" alt=""><span>${Number(f.t) || 0}s</span></button>`).join("")}</div>` : ""}
         ${a.hook ? `<div class="label">Hook · ${esc(a.hook.type)} · ${a.hook.strength}/10</div><div class="hook" style="--c:${acc.color}">${esc(a.hook.text)}</div>` : ""}
         ${a.structure ? `<div class="label">Beats</div><ol class="beats">${a.structure.map((b) => `<li>${esc(b)}</li>`).join("")}</ol>` : ""}
         ${a.format ? `<dl class="kv"><dt>Format</dt><dd>${esc(a.format_label)} (${esc(a.format)})</dd><dt>Pillar</dt><dd>${esc(a.content_pillar)} · ${esc(a.topic)}</dd>
@@ -656,7 +659,12 @@
           <div class="takeaway"><b>For GSC:</b> ${esc(a.gsc_takeaway)} <span class="fit">${fitBar(a.gsc_fit)}</span></div>` : `<p class="sub">Not analysed yet.</p>`}
         ${p.is_video || slides.some((s) => s.type === "video") ? `<div class="label">Transcript</div><div class="transcript" style="max-height:200px">${esc(t.text || (p.transcript ? "No speech detected" : "Not transcribed yet"))}</div>` : ""}
         <div class="label">Caption</div><div class="caption">${esc(p.caption || "(no caption)")}</div>
+        ${comments.length ? `<div class="label">Top comments</div><ul class="comments">${comments.map((c) => `<li>${esc(c.text)} <small>♥ ${num(c.likes)}</small></li>`).join("")}</ul>` : ""}
       </div></div>`;
+    $$(".frame", $("#modalBody")).forEach((b) => (b.onclick = () => {
+      const v = $("#pmMedia video");
+      if (v) { v.currentTime = Number(b.dataset.t); v.play().catch(() => {}); }
+    }));
     $("#modal").hidden = false;
     let k = 0;
     const go = (d) => { k = (k + d + slides.length) % slides.length; $("#pmMedia").innerHTML = mediaHtml(k); $("#pmIdx").textContent = `${k + 1}/${slides.length}`; };

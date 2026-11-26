@@ -111,12 +111,14 @@ def _image_block(path):
     return {"type": "image", "source": {"type": "base64", "media_type": mt, "data": base64.b64encode(data).decode()}}
 
 
-def analyze_post(rec, account, profile, image_files, brand_context):
+def analyze_post(rec, account, profile, images, brand_context):
+    """`images`: (label, path) pairs, e.g. cover, carousel slides, video frames."""
     content = []
-    for p in image_files:
+    for label, p in images:
         if p.exists():
             blk = _image_block(p)
             if blk:
+                content.append({"type": "text", "text": label + ":"})
                 content.append(blk)
     content.append({"type": "text", "text": prompts.post_prompt(rec, account, profile, brand_context)})
     return call_json(prompts.POST_SYSTEM, content, prompts.POST_SCHEMA, effort="medium")

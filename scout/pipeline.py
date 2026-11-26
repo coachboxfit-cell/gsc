@@ -1,5 +1,8 @@
 """Runs Scout end to end: account by account, post by post."""
+import os
+import threading
 import traceback
+from concurrent.futures import ThreadPoolExecutor
 
 from rich.console import Console
 
@@ -31,10 +34,19 @@ def _merge_cached(rec):
     """Reuse earlier work (media/transcript/analysis) but refresh the live numbers."""
     old = read_json(paths.post_path(rec["handle"], rec["shortcode"]))
     if old:
-        for k in ("media", "transcript", "analysis", "errors"):
-            if old.get(k):
+        for k in ("media", "transcript", "analysis", "errors", "top_comments"):
+            if old.get(k) and not rec.get(k) or k in ("media", "transcript", "analysis") and old.get(k):
                 rec[k] = old[k]
     return rec
+
+
+WORKERS = max(1, int(os.environ.get("SCOUT_WORKERS") or 4))
+_report_lock = threading.Lock()
+
+
+def _rebuild(limit):
+    with _report_lock:
+        report.build(limit, analyze.MODEL)
 
 
 def run(handles=None, limit=15, redo_analysis=False, skip_ideas=False, n_ideas=18):
@@ -96,27 +108,18 @@ def _run_account(F, L, acc, limit, prog, redo_analysis):
     posts = F.latest_posts(profile, limit)
     records = [_merge_cached(F.post_record(p, h)) for p in posts]
     analyze.add_metrics(records, info["followers"])
-    prog.account(h, state="studying", total=len(records))
+    prog.account(h, state="studying", total=len(records), done=0)
     ctx = brand_context()
 
-    for i, (post, rec) in enumerate(zip(posts, records)):
+    n = len(records)
+
+    def study(i, rec):
+        """Transcribe + analyse one post (runs in a worker thread)."""
         sc = rec["shortcode"]
-        rec.setdefault("errors", {})
-        # --- media
-        if not rec["media"].get("thumb"):
-            prog.stage("downloading", h, sc, f"post {i + 1}/{len(records)}")
-            try:
-                F.download_media(L, post, rec)
-            except Exception as e:
-                rec["errors"]["media"] = str(e)
-        _save(rec)
-        prog.event("post_fetched", h, sc, i=i + 1, n=len(records), post_kind=rec["kind"],
-                   thumb=rec["media"].get("thumb"), video=rec["media"].get("video"),
-                   likes=rec["likes"], perf=rec["metrics"]["perf_multiplier"])
         # --- transcript
         videos = fetch.local_video_files(rec)
         if videos and rec.get("transcript") is None and transcribe.enabled():
-            prog.stage("transcribing", h, sc, f"post {i + 1}/{len(records)}")
+            prog.stage("transcribing", h, sc, f"post {i + 1}/{n}")
             try:
                 rec["transcript"] = transcribe.transcribe_post(videos)
                 rec["errors"].pop("transcript", None)
@@ -125,11 +128,11 @@ def _run_account(F, L, acc, limit, prog, redo_analysis):
                 rec["errors"]["transcript"] = str(e)
                 prog.event("step_failed", h, sc, step="transcribe", error=str(e))
             _save(rec)
-        # --- analysis
+        # --- analysis (cover + every slide + video keyframes + transcript + comments)
         if (redo_analysis or not rec.get("analysis")) and analyze.enabled():
-            prog.stage("analyzing", h, sc, f"post {i + 1}/{len(records)}")
+            prog.stage("analyzing", h, sc, f"post {i + 1}/{n}")
             try:
-                rec["analysis"] = analyze.analyze_post(rec, acc, info, fetch.local_image_files(rec), ctx)
+                rec["analysis"] = analyze.analyze_post(rec, acc, info, fetch.analysis_images(rec), ctx)
                 rec["errors"].pop("analysis", None)
                 a = rec["analysis"]
                 prog.event("analyzed", h, sc, emoji=a.get("emoji"), one_liner=a.get("one_liner"),
@@ -142,9 +145,34 @@ def _run_account(F, L, acc, limit, prog, redo_analysis):
             _save(rec)
         flag = "🎬" if rec["is_video"] else ("🖼️" if rec["kind"] == "image" else "🗂️")
         emoji = (rec.get("analysis") or {}).get("emoji", "")
-        console.print(f"   {i + 1:>2}/{len(records)} {flag} {sc}  {rec['metrics']['perf_multiplier'] or '-'}x  {emoji}")
-        prog.account(h, done=i + 1)
-        report.build(limit, analyze.MODEL)  # keeps the dashboard current while the scan runs
+        console.print(f"   {i + 1:>2}/{n} {flag} {sc}  {rec['metrics']['perf_multiplier'] or '-'}x  {emoji}")
+        prog.bump(h)
+        _rebuild(limit)  # keeps the dashboard current while the scan runs
+
+    # Downloads stay one at a time (gentle on Instagram); studying runs in parallel.
+    with ThreadPoolExecutor(max_workers=WORKERS) as pool:
+        futures = []
+        for i, (post, rec) in enumerate(zip(posts, records)):
+            sc = rec["shortcode"]
+            rec.setdefault("errors", {})
+            if not rec["media"].get("thumb"):
+                prog.stage("downloading", h, sc, f"post {i + 1}/{n}")
+                try:
+                    F.download_media(L, post, rec)
+                    rec["errors"].pop("media", None)
+                except Exception as e:
+                    rec["errors"]["media"] = str(e)
+            try:
+                fetch.extract_frames(rec)
+            except Exception as e:
+                rec["errors"]["frames"] = str(e)
+            _save(rec)
+            prog.event("post_fetched", h, sc, i=i + 1, n=n, post_kind=rec["kind"],
+                       thumb=rec["media"].get("thumb"), video=rec["media"].get("video"),
+                       likes=rec["likes"], perf=rec["metrics"]["perf_multiplier"])
+            futures.append(pool.submit(study, i, rec))
+        for f in futures:
+            f.result()
 
     if analyze.enabled() and any(r.get("analysis") for r in records):
         prog.stage("writing playbook", h)

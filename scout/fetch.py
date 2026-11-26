@@ -3,8 +3,11 @@
 Instagram rate-limits anonymous visitors hard, so log in once with your own
 account (see README) and Scout reuses that session.
 """
+import json
 import os
 import random
+import shutil
+import subprocess
 import time
 from datetime import timezone
 from urllib.parse import unquote
@@ -14,7 +17,10 @@ from instaloader import exceptions as igx
 
 from . import paths
 
-MAX_SLIDES = 8  # carousel slides downloaded per post
+MAX_SLIDES = 20  # Instagram's maximum carousel length, so every slide is kept
+MAX_COMMENTS = 10  # top comments read per post (audience reaction)
+FRAME_TIMES = (0.3, 1.0, 2.0, 3.0)  # the hook: first three seconds
+EXTRA_FRAMES = 6  # plus frames spread over the rest of the video
 
 
 class FetchError(Exception):
@@ -198,6 +204,13 @@ def download_media(L, post, rec):
             media["video"] = first_video["src"]
     elif post.is_video and post.video_url:
         media["video"] = paths.media_url(_download(L, post.video_url, d / f"{sc}.mp4"))
+    if not rec.get("top_comments"):
+        try:  # needs a logged-in session; skipped quietly otherwise
+            import itertools
+            rec["top_comments"] = [{"text": c.text, "likes": getattr(c, "likes_count", 0) or 0}
+                                   for c in itertools.islice(post.get_comments(), MAX_COMMENTS)]
+        except Exception:
+            rec["top_comments"] = []
     return rec
 
 
@@ -211,14 +224,78 @@ def local_video_files(rec):
     return [paths.DATA / s[len("data/"):] for s in srcs]
 
 
-def local_image_files(rec, max_images=4):
-    imgs = []
+def _local(url):
+    return paths.DATA / url[len("data/"):]
+
+
+def _duration(video):
+    if not shutil.which("ffprobe"):
+        return None
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "json", str(video)],
+                         capture_output=True, text=True)
+    try:
+        return float(json.loads(out.stdout)["format"]["duration"])
+    except (ValueError, KeyError, json.JSONDecodeError):
+        return None
+
+
+def extract_frames(rec):
+    """Keyframes of the post's video so Claude sees what happens on screen:
+    the first 3 seconds (the hook) plus frames spread over the rest."""
+    if rec["media"].get("frames") or not rec["media"].get("video") or not shutil.which("ffmpeg"):
+        return rec["media"].get("frames") or []
+    video = _local(rec["media"]["video"])
+    if not video.exists():
+        return []
+    dur = _duration(video) or rec.get("duration") or 0
+    times = [t for t in FRAME_TIMES if not dur or t < dur]
+    if dur > 4:
+        step = (dur - 3.5) / (EXTRA_FRAMES + 1)
+        times += [round(3.5 + step * (k + 1), 1) for k in range(EXTRA_FRAMES)]
+    out_dir = paths.media_dir(rec["handle"]) / "frames"
+    out_dir.mkdir(exist_ok=True)
+    frames = []
+    for t in times:
+        dest = out_dir / f"{rec['shortcode']}_{t:05.1f}s.jpg"
+        if not dest.exists():
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(t), "-i", str(video),
+                            "-frames:v", "1", "-vf", "scale=512:-2", "-q:v", "4", str(dest)],
+                           capture_output=True)
+        if dest.exists() and dest.stat().st_size > 0:
+            frames.append({"t": t, "src": paths.media_url(dest)})
+    rec["media"]["frames"] = frames
+    return frames
+
+
+def _small(path, width=768):
+    """A downscaled copy for analysis (same detail for Claude, far fewer tokens)."""
+    if not shutil.which("ffmpeg"):
+        return path
+    dest = path.with_name(path.stem + f"_w{width}.jpg")
+    if not dest.exists():
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(path), "-vf",
+                        f"scale='min({width},iw)':-2", "-q:v", "4", str(dest)], capture_output=True)
+    return dest if dest.exists() and dest.stat().st_size > 0 else path
+
+
+def analysis_images(rec):
+    """(label, path) pairs Claude looks at for this post, in order."""
+    out = []
+    m = rec["media"]
+    if m.get("thumb"):
+        out.append(("Cover image", _small(_local(m["thumb"]))))
     if rec["kind"] == "carousel":
-        for s in rec["media"]["slides"]:
-            imgs.append(s.get("poster") or s["src"] if s["type"] == "video" else s["src"])
-    elif rec["media"].get("thumb"):
-        imgs.append(rec["media"]["thumb"])
-    return [paths.DATA / s[len("data/"):] for s in imgs[:max_images]]
+        for k, s in enumerate(m.get("slides") or []):
+            src = (s.get("poster") or s["src"]) if s["type"] == "video" else s["src"]
+            out.append((f"Slide {k + 1}{' (video slide, poster frame)' if s['type'] == 'video' else ''}",
+                        _small(_local(src))))
+    for f in m.get("frames") or []:
+        out.append((f"Video frame at {f['t']}s", _local(f["src"])))
+    return out[:30]
+
+
+def local_image_files(rec, max_images=30):
+    return [p for _, p in analysis_images(rec)][:max_images]
 
 
 def polite_pause(seconds_range=(8, 20)):

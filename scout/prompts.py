@@ -40,7 +40,7 @@ POST_SCHEMA = _obj({
     }),
     "structure": {"type": "array", "items": S, "description": "Beat-by-beat breakdown, 3-7 beats"},
     "visual_style": S,
-    "on_screen_text": S,
+    "on_screen_text": {"type": "string", "description": "Text overlays seen in the frames/slides, quoted"},
     "audio": {"type": "string", "description": "Voiceover / music / trending sound / silence"},
     "tone": SA,
     "product_role": {"type": "string", "enum": ["hero", "supporting", "cameo", "absent"]},
@@ -168,7 +168,13 @@ def post_prompt(rec, account, profile, brand_context):
             lines.append("\nTRANSCRIPT: (no speech detected / not transcribed)")
         if t.get("audio_events"):
             lines.append(f"Audio events: {', '.join(t['audio_events'])}")
-    lines.append("\nThe images attached are the cover/thumbnail and, for carousels, the slides in order.")
+    comments = [c for c in (rec.get("top_comments") or []) if c.get("text")]
+    if comments:
+        lines.append("\nTOP COMMENTS (audience reaction):")
+        lines.extend(f"- {c['text'][:200]} ({c.get('likes') or 0} likes)" for c in comments[:10])
+    lines.append("\nThe images above are labelled: the cover, every carousel slide in order, and for videos "
+                 "frames from the first 3 seconds (the hook) and across the rest of the video. Use the frames "
+                 "for the visual hook, on-screen text, cuts and pacing.")
     lines.append("Break this post down.")
     return "\n".join(lines)
 
