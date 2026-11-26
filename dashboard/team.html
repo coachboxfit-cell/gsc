@@ -1,0 +1,156 @@
+<title>GSC Content Scout</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<div class="team">
+<div class="blobs" aria-hidden="true"><span></span><span></span><span></span></div>
+
+<header class="top">
+  <div class="brand">
+    <div class="logo" aria-hidden="true">☕</div>
+    <div>
+      <h1>GSC Content Scout</h1>
+      <p class="sub">Every post. Every brand. Fresh ideas for Get Smart Caffeine.</p>
+      <div class="team-bar"><button id="importBtn" class="chip">⬆ Import scan</button><button id="howBtn" class="chip">How this works</button></div>
+    </div>
+  </div>
+  <div class="meter" title="Posts studied">
+    <div class="meter-label"><span id="meterNum">0</span><small> / <span id="meterTotal">0</span> posts studied</small></div>
+    <div class="meter-bar"><div id="meterFill"></div></div>
+    <div class="meter-sub" id="meterSub">No scan yet</div>
+  </div>
+</header>
+
+<nav class="tabs" id="tabs">
+  <button data-tab="theater" class="on">🎬 Scan Theater</button>
+  <button data-tab="ideas">💡 Idea Board</button>
+  <button data-tab="gsc">☕ GSC Today</button>
+  <button data-tab="brands">🔍 Brand Explorer</button>
+  <button data-tab="leader">🏆 Leaderboard</button>
+  <button data-tab="coverage">✅ Coverage</button>
+</nav>
+
+<main>
+  <!-- ============================== THEATER -->
+  <section id="tab-theater" class="tab on">
+    <div class="theater">
+      <aside class="rail" id="rail"></aside>
+      <div class="stage">
+        <div class="stage-head">
+          <div class="now" id="nowLabel">Waiting for a scan…</div>
+          <div class="controls">
+            <button id="modeLive" class="chip">● Live</button>
+            <button id="modeReplay" class="chip on">↻ Replay</button>
+            <button id="playPause" class="chip">❚❚</button>
+            <button id="speed" class="chip">1×</button>
+            <button id="nextBtn" class="chip">⏭</button>
+          </div>
+        </div>
+        <div class="stage-body">
+          <div class="phone" id="phone">
+            <div class="phone-notch"></div>
+            <div class="phone-screen" id="phoneScreen"><div class="placeholder">📱</div></div>
+            <button class="unmute" id="unmute" title="Sound on/off">🔇</button>
+          </div>
+          <div class="readout">
+            <div class="who" id="who"></div>
+            <div class="burst" id="burst"></div>
+            <div class="oneliner" id="oneliner"></div>
+            <div class="statrow" id="statrow"></div>
+            <div class="label">Hook</div>
+            <div class="hook" id="hook"></div>
+            <div class="label">Transcript</div>
+            <div class="transcript" id="transcript"></div>
+            <div class="chips" id="chips"></div>
+            <div class="takeaway" id="takeaway"></div>
+          </div>
+        </div>
+      </div>
+      <aside class="feed">
+        <div class="feed-title">Live feed</div>
+        <ol id="feed"></ol>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============================== IDEAS -->
+  <section id="tab-ideas" class="tab">
+    <div class="lab">
+      <div class="lab-left">
+        <h2>Idea Lab 🧪</h2>
+        <p id="themes" class="themes"></p>
+      </div>
+      <form id="labForm" class="lab-form">
+        <input id="brief" maxlength="300" placeholder="Optional brief, e.g. “exam season”, “Diwali”, “gym bros”, “morning routine”">
+        <button type="submit" class="big">Brew 5 ideas ☕</button>
+        <button type="button" id="surprise" class="ghost">🎰 Surprise me</button>
+      </form>
+    </div>
+    <div class="filters" id="ideaFilters"></div>
+    <div class="ideas" id="ideas"></div>
+  </section>
+
+  <!-- ============================== GSC -->
+  <section id="tab-gsc" class="tab"><div id="gsc"></div></section>
+
+  <!-- ============================== BRANDS -->
+  <section id="tab-brands" class="tab">
+    <div class="brandpick" id="brandPick"></div>
+    <div id="brandView"></div>
+  </section>
+
+  <!-- ============================== LEADERBOARD -->
+  <section id="tab-leader" class="tab"><div id="leader"></div></section>
+
+  <!-- ============================== COVERAGE -->
+  <section id="tab-coverage" class="tab"><div id="coverage"></div></section>
+</main>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-card">
+    <button class="close" id="modalClose" aria-label="Close">✕</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+<div class="toast" id="toast" hidden></div>
+
+<div class="modal" id="importDlg" hidden>
+  <div class="modal-card imp-card">
+    <button class="close" id="impClose" aria-label="Close">✕</button>
+    <h2>Update the team's results</h2>
+    <p class="sub">Scout fetches Instagram from a computer, then you import the results here so the whole team sees them.</p>
+    <ol>
+      <li>On your computer, in the <code>gsc</code> project, run <code>python -m scout run</code> and wait for it to finish.</li>
+      <li>Click <b>Choose data folder</b> and pick the <code>data</code> folder inside the project.</li>
+      <li>Scout uploads the videos and covers and saves every post, playbook and idea for the team. Idea Lab ideas and the team shortlist are kept.</li>
+    </ol>
+    <label class="imp-opt"><input type="checkbox" id="impVideos" checked> Include videos (uncheck if storage runs out; videos then link to Instagram)</label>
+    <input type="file" id="impFolder" webkitdirectory directory multiple hidden>
+    <button class="big" id="impPick">Choose data folder</button>
+    <div id="impBar" hidden>
+      <div class="meter-bar"><div id="impFill" style="width:0;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--gsc),var(--pink))"></div></div>
+      <div class="meter-sub" id="impStatus">Starting…</div>
+    </div>
+  </div>
+</div>
+<div class="modal" id="howDlg" hidden>
+  <div class="modal-card imp-card">
+    <button class="close" id="howClose" aria-label="Close">✕</button>
+    <h2>How GSC Content Scout works</h2>
+    <ol>
+      <li><b>Scan.</b> On a teammate's computer, Scout opens @getsmartcaffeine and 16 reference brands and reads the latest 15 posts of each, one by one.</li>
+      <li><b>Transcribe and analyze.</b> Every video is transcribed (ElevenLabs), then Claude breaks each post down: hook, beats, format, audio, and why it works.</li>
+      <li><b>Ideas.</b> Claude writes post ideas for GSC. Each idea must cite a real reference video from another brand.</li>
+      <li><b>Team.</b> The results are imported here. Anyone can browse; Contributors can brew more ideas in the Idea Lab and ⭐ ideas onto the team shortlist.</li>
+    </ol>
+  </div>
+</div>
+</div>
+<script src="team.js"></script>
+<script src="app.js"></script>
+<script>
+  document.getElementById("howBtn").onclick = () => (document.getElementById("howDlg").hidden = false);
+  document.getElementById("howClose").onclick = () => (document.getElementById("howDlg").hidden = true);
+</script>

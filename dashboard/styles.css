@@ -1,4 +1,5 @@
 :root {
+  color-scheme: dark;
   --bg: #130e0c;
   --panel: #1f1714;
   --panel-2: #2b201b;
@@ -26,6 +27,7 @@ body {
   overflow-x: hidden;
 }
 button { font: inherit; color: inherit; cursor: pointer; }
+[hidden] { display: none !important; }
 a { color: var(--yellow); }
 h1, h2, h3 { font-family: var(--display); margin: 0; letter-spacing: -0.01em; }
 
@@ -56,7 +58,7 @@ h1 { font-size: 28px; font-weight: 800; }
 .meter-sub { font-size: 12px; color: var(--muted); }
 
 /* ---------- tabs */
-.tabs { display: flex; gap: 8px; padding: 8px 28px 0; flex-wrap: wrap; position: sticky; top: 0; z-index: 5;
+.tabs { display: flex; gap: 8px; padding: 8px 28px 0; flex-wrap: wrap; position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5;
   background: linear-gradient(var(--bg) 70%, transparent); padding-bottom: 12px; }
 .tabs button { border: 1px solid var(--line); background: var(--panel); border-radius: 99px; padding: 9px 16px; font-weight: 700; transition: transform .15s, background .2s; }
 .tabs button:hover { transform: translateY(-2px); }
@@ -251,6 +253,19 @@ details.more summary { padding: 12px 18px; cursor: pointer; font-weight: 700; co
 
 #confetti { position: fixed; inset: 0; pointer-events: none; z-index: 30; width: 100%; height: 100%; }
 .toast { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); background: var(--ink); color: var(--bg); font-weight: 700; padding: 12px 18px; border-radius: 14px; z-index: 40; box-shadow: 0 10px 40px #0008; animation: rise .3s; }
+
+/* ---------- team mode */
+.starbtn { float: right; font-size: 14px; font-weight: 800; border: 1px solid var(--line); background: var(--panel-2); border-radius: 99px; padding: 4px 10px; }
+.starbtn.on { background: var(--yellow); color: #111; border-color: var(--yellow); }
+.watch { position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); background: var(--gsc); color: #fff; font-weight: 800; padding: 8px 14px; border-radius: 99px; text-decoration: none; }
+.team-bar { display: none; }
+.team .team-bar { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+#importBtn { display: none; }
+.can-import #importBtn { display: inline-flex; }
+.imp-card { width: min(620px, 100%); }
+.imp-card ol { padding-left: 20px; }
+.imp-card code { background: var(--panel-2); padding: 2px 6px; border-radius: 6px; color: var(--yellow); }
+.imp-opt { display: flex; gap: 8px; align-items: center; margin: 12px 0; }
 
 /* ---------- responsive */
 @media (max-width: 1180px) {

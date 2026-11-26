@@ -2,12 +2,19 @@
 (() => {
   "use strict";
 
-  const SERVED = location.protocol.startsWith("http");
+  const TEAM = window.SCOUT_TEAM || null; // hosted on claude.ai for the team (see team.js)
+  const SERVED = !TEAM && location.protocol.startsWith("http");
   const BASE = SERVED ? "/" : "../";
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const media = (u) => (u ? BASE + u : "");
+  const media = (u) => {
+    if (!u || typeof u !== "string") return "";
+    if (u.startsWith("/_blob/")) return u;            // team mode: asset store
+    if (TEAM || !u.startsWith("data/")) return "";      // never load anything else
+    return BASE + u;
+  };
+  const igUrl = (u) => (typeof u === "string" && u.startsWith("https://www.instagram.com/") ? u : "#");
   const num = (n) => (n == null ? "–" : n >= 1e6 ? (n / 1e6).toFixed(1) + "M" : n >= 1e4 ? Math.round(n / 1e3) + "K" : n >= 1e3 ? (n / 1e3).toFixed(1) + "K" : String(n));
   const xfmt = (x) => (x == null ? "–" : x.toFixed(x >= 10 ? 0 : 1) + "×");
 
@@ -75,12 +82,13 @@
     $("#meterNum").textContent = done;
     $("#meterTotal").textContent = target || "–";
     $("#meterFill").style.width = target ? Math.min(100, (done / target) * 100) + "%" : "0%";
-    let sub = "No scan yet — run  python -m scout run";
+    let sub = TEAM ? "No scan imported yet" : "No scan yet — run  python -m scout run";
     if (PROGRESS && PROGRESS.status === "running") {
       const c = PROGRESS.current || {};
       sub = `Scanning… ${PROGRESS.stage}${c.handle ? " · @" + c.handle : ""}${c.detail ? " · " + c.detail : ""}`;
     } else if (st) {
       sub = `${st.accounts_complete}/${st.accounts} accounts complete · ${st.videos} videos · ${st.transcribed} transcribed · ${st.ideas} ideas`;
+      if (REPORT && REPORT.imported_at) sub += ` · imported ${new Date(REPORT.imported_at).toLocaleDateString()}`;
     }
     $("#meterSub").textContent = sub;
   }
@@ -120,6 +128,15 @@
     },
 
     idle() {
+      if (TEAM) {
+        $("#nowLabel").innerHTML = TEAM.canImport
+          ? `No scan imported yet. <button class="big" id="startScan" style="margin-left:10px">Import scan ⬆</button>`
+          : "No scan imported yet. Results appear here as soon as a teammate imports one.";
+        const b = $("#startScan");
+        if (b) b.onclick = TEAM.openImport;
+        $("#oneliner").textContent = "Once a scan is imported, every post plays here one after another: the video, its transcript, the hook and what GSC can borrow.";
+        return;
+      }
       $("#nowLabel").innerHTML = SERVED
         ? `Nothing scanned yet. <button class="big" id="startScan" style="margin-left:10px">Start scan ▶</button>`
         : "Nothing scanned yet — run <code>python -m scout run</code>";
@@ -322,14 +339,16 @@
     const ideas = REPORT ? REPORT.ideas.items : [];
     $("#themes").textContent = (REPORT && REPORT.ideas.themes_summary) || "";
     if (!ideas.length) {
-      box.innerHTML = `<div class="empty" style="column-span:all"><span class="big-emoji">💡</span>No ideas yet. They appear once Scout has studied the accounts${SERVED ? "" : " — run <code>python -m scout run</code>"}.</div>`;
+      box.innerHTML = `<div class="empty" style="column-span:all"><span class="big-emoji">💡</span>No ideas yet. They appear once Scout has studied the accounts${TEAM ? " and a scan is imported" : SERVED ? "" : " — run <code>python -m scout run</code>"}.</div>`;
       $("#ideaFilters").innerHTML = "";
       return;
     }
     const facets = { pillar: new Set(), format: new Set(), effort: new Set(), predicted_impact: new Set() };
     ideas.forEach((i) => Object.keys(facets).forEach((k) => i[k] && facets[k].add(i[k])));
     const f = S.ideaFilter;
+    const starred = ideas.filter((i) => i._stars > 0).length;
     $("#ideaFilters").innerHTML = `<button class="chip ${!Object.keys(f).length ? "on" : ""}" data-k="" data-v="">All ${ideas.length}</button>` +
+      (TEAM ? `<button class="chip ${f._short ? "on" : ""}" data-k="_short" data-v="1">⭐ Team shortlist ${starred}</button>` : "") +
       Object.entries(facets).flatMap(([k, set]) => [...set].map((v) =>
         `<button class="chip ${f[k] === v ? "on" : ""}" data-k="${k}" data-v="${esc(v)}">${k === "effort" ? "⏱ " : k === "predicted_impact" ? "📈 " : ""}${esc(v)}</button>`)).join("");
     $$("#ideaFilters .chip").forEach((b) => (b.onclick = () => {
@@ -337,7 +356,7 @@
       if (!k) S.ideaFilter = {}; else if (S.ideaFilter[k] === b.dataset.v) delete S.ideaFilter[k]; else S.ideaFilter[k] = b.dataset.v;
       renderIdeas();
     }));
-    const shown = ideas.filter((i) => Object.entries(f).every(([k, v]) => i[k] === v));
+    const shown = ideas.filter((i) => Object.entries(f).every(([k, v]) => (k === "_short" ? i._stars > 0 : i[k] === v)));
     box.innerHTML = shown.map((idea, n) => ideaCard(idea, ideas.indexOf(idea))).join("");
     $$(".ref", box).forEach((el) => {
       const v = $("video", el);
@@ -349,8 +368,21 @@
     });
     $$(".mini", box).forEach((el) => (el.onclick = () => openPost(el.dataset.id)));
     $$(".copy", box).forEach((b) => (b.onclick = () => {
-      navigator.clipboard.writeText(b.parentElement.dataset.text).then(() => toast("Caption copied ✨"));
+      const text = b.parentElement.dataset.text;
+      try {
+        navigator.clipboard.writeText(text).then(() => toast("Caption copied ✨"), () => selectText(b.parentElement));
+      } catch (e) { selectText(b.parentElement); }
     }));
+    $$(".starbtn", box).forEach((b) => (b.onclick = () => TEAM && TEAM.star(b.dataset.id)));
+  }
+
+  function selectText(node) {
+    const r = document.createRange();
+    r.selectNodeContents(node);
+    const s = getSelection();
+    s.removeAllRanges();
+    s.addRange(r);
+    toast("Press Ctrl/Cmd+C to copy");
   }
 
   function ideaCard(idea, i) {
@@ -370,7 +402,7 @@
     return `<article class="idea" id="idea-${i}">
       <div class="idea-top">
         <div class="idea-main">
-          <div class="idea-emoji">${esc(idea.emoji || "💡")}</div>
+          <div class="idea-emoji">${esc(idea.emoji || "💡")}${TEAM && idea._id ? `<button class="starbtn ${idea._starredByMe ? "on" : ""}" data-id="${esc(idea._id)}" title="Add to the team shortlist">⭐ ${idea._stars || ""}</button>` : ""}</div>
           <h3>${esc(idea.title)}</h3>
           <div class="chips">
             <span class="chip" style="background:${PILLAR_COLORS[idea.pillar] || "#444"};color:#111;border:0">${esc(idea.pillar)}</span>
@@ -403,7 +435,7 @@
 
   async function brewIdeas(ev) {
     ev.preventDefault();
-    if (!SERVED) return toast("Open the dashboard with  python -m scout serve  to brew ideas");
+    if (!SERVED && !TEAM) return toast("Open the dashboard with  python -m scout serve  to brew ideas");
     const btn = $("#labForm .big");
     btn.disabled = true;
     const label = btn.textContent;
@@ -411,15 +443,23 @@
     let f = 0;
     const t = setInterval(() => (btn.textContent = frames[f++ % 3]), 400);
     try {
-      const r = await fetch("/api/ideas", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ brief: $("#brief").value, n: 5 }) });
-      const out = await r.json();
-      if (!r.ok) throw new Error(out.error || r.status);
-      await refreshReport();
+      let out;
+      if (TEAM) {
+        out = await TEAM.brew($("#brief").value.trim(), 5);
+      } else {
+        const r = await fetch("/api/ideas", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ brief: $("#brief").value, n: 5 }) });
+        out = await r.json();
+        if (!r.ok) throw new Error(out.error || r.status);
+        await refreshReport();
+      }
       toast(`${out.ideas.length} fresh ideas added ✨`);
       confetti();
       const last = $$(".idea").pop();
       if (last) last.scrollIntoView({ behavior: "smooth", block: "center" });
-    } catch (e) { toast("Couldn't brew ideas: " + e.message); }
+    } catch (e) {
+      const why = { not_granted: "Claude access was declined for this page", rate_limited: "You've hit your Claude usage limit, try again later" }[e.code];
+      toast("Couldn't brew ideas: " + (why || e.message || e.code));
+    }
     clearInterval(t);
     btn.textContent = label;
     btn.disabled = false;
@@ -595,14 +635,14 @@
         return s.type === "video" ? `<video src="${media(s.src)}" controls autoplay playsinline></video>` : `<img src="${media(s.src)}" alt="">`;
       }
       if (p.media && p.media.video) return `<video src="${media(p.media.video)}" poster="${media(p.media.thumb)}" controls autoplay playsinline></video>`;
-      if (p.media && p.media.thumb) return `<img src="${media(p.media.thumb)}" alt="">`;
+      if (p.media && p.media.thumb) return `<img src="${media(p.media.thumb)}" alt="">` + (p.media.had_video ? `<a class="watch" href="${esc(igUrl(p.url))}" target="_blank" rel="noopener">▶ Watch on Instagram</a>` : "");
       return `<div class="placeholder" style="display:grid;place-items:center;height:100%">📱</div>`;
     };
     const t = p.transcript || {};
     $("#modalBody").innerHTML = `<div class="pm">
       <div><div class="pm-media" id="pmMedia" style="border:3px solid ${acc.color}">${mediaHtml(0)}</div>
         ${slides.length > 1 ? `<div class="chips" style="justify-content:center"><button class="chip" id="pmPrev">◀</button><span class="chip" id="pmIdx">1/${slides.length}</span><button class="chip" id="pmNext">▶</button></div>` : ""}
-        <p style="text-align:center"><a href="${esc(p.url)}" target="_blank" rel="noopener">Open on Instagram ↗</a></p></div>
+        <p style="text-align:center"><a href="${esc(igUrl(p.url))}" target="_blank" rel="noopener">Open on Instagram ↗</a></p></div>
       <div>
         <div class="who"><span style="color:${acc.color}">@${esc(p.handle)}</span><span class="tag" style="--c:${acc.color}">${esc(p.kind)}</span></div>
         <h3 style="margin:8px 0">${esc(a.emoji || "")} ${esc(a.one_liner || "")}</h3>
@@ -724,8 +764,25 @@
     if (e.key === "ArrowRight" && $("#tab-theater").classList.contains("on")) $("#nextBtn").click();
   });
 
+  window.ScoutApp = {
+    setReport(rep, note) {
+      REPORT = rep;
+      index();
+      renderAll();
+      if (!rep || !rep.posts.length) { Theater.idle(); if (note) $("#nowLabel").textContent = note; }
+    },
+    teamReady() { if (!REPORT) Theater.idle(); },
+    toast, confetti, openPost,
+  };
+  if (TEAM) {
+    $("#modeLive").hidden = true;
+    const imp = $("#importBtn");
+    if (imp) imp.onclick = () => TEAM.openImport();
+  }
+
   index();
   renderAll();
-  if (SERVED) { refreshReport().then(() => { if (!REPORT || !REPORT.posts.length) Theater.idle(); }); pollProgress(); }
+  if (TEAM) { Theater.idle(); }
+  else if (SERVED) { refreshReport().then(() => { if (!REPORT || !REPORT.posts.length) Theater.idle(); }); pollProgress(); }
   else if (!REPORT || !REPORT.posts.length) Theater.idle();
 })();

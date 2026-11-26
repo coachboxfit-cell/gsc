@@ -22,6 +22,13 @@ You can watch all of this live in a colorful local dashboard.
 | 🏆 **Leaderboard** | Top posts across all brands, ranked against each brand's own median so small and big brands compare fairly. Also: which formats over-perform, the strongest hooks, and a content-pillar heatmap. |
 | ✅ **Coverage** | Proof that every account was covered: posts fetched, videos saved, transcribed and analyzed, for each brand. |
 
+## Team link
+
+The team dashboard lives at **https://claude.ai/artifact/CQa1GzkXFLb8cdPD67S5hM** (share it from its Share menu).
+After each scan, someone with edit access clicks **⬆ Import scan** there and picks the `data` folder.
+Teammates then browse the results, brew new ideas in the Idea Lab and ⭐ ideas onto the team shortlist.
+Source: `dashboard/team.html` + `team.js` (same `app.js`/`styles.css` as the local dashboard).
+
 ## Setup (once)
 
 You need Python 3.10+ and [ffmpeg](https://ffmpeg.org/download.html) (`brew install ffmpeg` on a Mac).
