@@ -1,0 +1,21 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@800&display=block" rel="stylesheet">
+<style>
+html,body{margin:0;background:#111}
+.card{width:1080px;height:1080px;display:flex;align-items:center;justify-content:center}
+.y{background:#E8FF3A;color:#0E0E0E}.k{background:#0E0E0E;color:#E8FF3A}
+.stack{font-family:'Archivo Black';font-size:235px;line-height:.8;letter-spacing:-12px;display:flex;flex-direction:column;align-items:flex-start;margin-left:-20px}
+.row{display:flex;align-items:center}
+.lock{width:1600px;height:900px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px}
+.word{font-family:'Archivo Black';font-size:190px;letter-spacing:-10px;line-height:1;display:flex;align-items:center}
+.tag{font-family:'Archivo';font-weight:800;font-size:38px;letter-spacing:16px;text-transform:uppercase}
+</style></head><body>
+<template id="box"><svg viewBox="0 0 100 100" style="width:var(--s);height:var(--s);margin-left:var(--m);flex:none">
+<rect x="8" y="22" width="70" height="70" fill="none" stroke="currentColor" stroke-width="13"/>
+<path d="M22 54L42 73L94 10" fill="none" stroke="currentColor" stroke-width="15" stroke-linecap="square"/></svg></template>
+<div id="a" class="card y"><div class="stack"><div>get</div><div>shit</div><div class="row">done<span class="b" style="--s:190px;--m:22px"></span></div></div></div>
+<div id="b" class="card k"><div class="stack"><div>get</div><div>shit</div><div class="row">done<span class="b" style="--s:190px;--m:22px"></span></div></div></div>
+<div id="c" class="lock y"><div class="word">getshitdone<span class="b" style="--s:170px;--m:20px"></span></div><div class="tag">@getshitdone.daily</div></div>
+<div id="d" class="lock k"><div class="word">getshitdone<span class="b" style="--s:170px;--m:20px"></span></div><div class="tag">@getshitdone.daily</div></div>
+<script>const t=document.getElementById('box').innerHTML;document.querySelectorAll('.b').forEach(e=>{e.outerHTML=t.replace('style="','style="'+e.getAttribute('style')+';')})</script>
+</body></html>
