@@ -41,12 +41,13 @@ def run(handles=None, limit=15, redo_analysis=False, skip_ideas=False, n_ideas=1
     paths.ensure_dirs()
     accounts = [a for a in acc_mod.all_accounts() if not handles or a["handle"] in handles]
     prog = Progress(accounts, limit)
+    F = fetch.backend()
     console.rule("[bold magenta]GSC Content Scout")
     console.print(f"Transcription: {'[green]ElevenLabs' if transcribe.enabled() else '[yellow]off (no ELEVENLABS_API_KEY)'}")
     console.print(f"Analysis:      {'[green]' + analyze.MODEL if analyze.enabled() else '[yellow]off (no ANTHROPIC_API_KEY)'}")
 
     try:
-        L, mode = fetch.make_loader()
+        L, mode = F.make_loader()
     except fetch.FetchError as e:
         console.print(f"[red]{e}")
         prog.finish("failed")
@@ -57,7 +58,7 @@ def run(handles=None, limit=15, redo_analysis=False, skip_ideas=False, n_ideas=1
     for idx, acc in enumerate(accounts):
         h = acc["handle"]
         try:
-            _run_account(L, acc, limit, prog, redo_analysis)
+            _run_account(F, L, acc, limit, prog, redo_analysis)
         except fetch.FetchError as e:
             console.print(f"[red]  @{h}: {e}")
             prog.account(h, state="failed", error=str(e))
@@ -67,7 +68,7 @@ def run(handles=None, limit=15, redo_analysis=False, skip_ideas=False, n_ideas=1
             prog.account(h, state="failed", error=f"{type(e).__name__}: {e}")
             prog.event("account_failed", h, error=str(e))
         report.build(limit, analyze.MODEL)
-        if idx < len(accounts) - 1:
+        if idx < len(accounts) - 1 and F is fetch:  # Apify paces itself
             prog.stage("cooling down", h, detail="short pause so Instagram stays happy")
             fetch.polite_pause()
 
@@ -82,18 +83,18 @@ def run(handles=None, limit=15, redo_analysis=False, skip_ideas=False, n_ideas=1
         console.print(f"[red]Accounts that need a retry: {', '.join(failed)}  ->  python -m scout run --only {' '.join(failed)}")
 
 
-def _run_account(L, acc, limit, prog, redo_analysis):
+def _run_account(F, L, acc, limit, prog, redo_analysis):
     h = acc["handle"]
     console.print(f"[bold]{acc['name']}[/] [dim]@{h}[/]")
     prog.account(h, state="fetching", done=0)
     prog.stage("opening profile", h)
-    profile, info = fetch.fetch_profile(L, h)
+    profile, info = F.fetch_profile(L, h)
     write_json_atomic(paths.PROFILES / f"{h}.json", info)
     prog.event("profile", h, followers=info["followers"], bio=info["biography"])
 
     prog.stage("listing latest posts", h)
-    posts = fetch.latest_posts(profile, limit)
-    records = [_merge_cached(fetch.post_record(p, h)) for p in posts]
+    posts = F.latest_posts(profile, limit)
+    records = [_merge_cached(F.post_record(p, h)) for p in posts]
     analyze.add_metrics(records, info["followers"])
     prog.account(h, state="studying", total=len(records))
     ctx = brand_context()
@@ -105,7 +106,7 @@ def _run_account(L, acc, limit, prog, redo_analysis):
         if not rec["media"].get("thumb"):
             prog.stage("downloading", h, sc, f"post {i + 1}/{len(records)}")
             try:
-                fetch.download_media(L, post, rec)
+                F.download_media(L, post, rec)
             except Exception as e:
                 rec["errors"]["media"] = str(e)
         _save(rec)

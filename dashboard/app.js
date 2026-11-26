@@ -706,6 +706,39 @@
     clearTimeout(toast._t);
     toast._t = setTimeout(() => (t.hidden = true), 3200);
   }
+  // ---------------------------------------------------------------- hosted scan controls
+  let scanConfirmTimer = null;
+  async function refreshStatus() {
+    if (!SERVED) return;
+    try {
+      const st = await getJSON("/api/status");
+      $("#servedBar").hidden = false;
+      const btn = $("#scanBtn");
+      btn.disabled = st.running;
+      if (st.running) { btn.textContent = "⏳ Scanning…"; btn.classList.remove("confirm"); }
+      else if (!btn.classList.contains("confirm")) btn.textContent = "▶ Scan now";
+      const bits = [];
+      if (st.last_scan) bits.push("Last scan " + new Date(st.last_scan * 1000).toLocaleString());
+      if (st.schedule_days) bits.push(`auto-scan every ${st.schedule_days} day${st.schedule_days == 1 ? "" : "s"}`);
+      const missing = Object.entries(st.keys || {}).filter(([k, v]) => !v && (k !== "apify" || st.fetcher === "apify")).map(([k]) => k);
+      if (missing.length) bits.push("⚠️ missing key: " + missing.join(", "));
+      $("#scanInfo").textContent = bits.join(" · ");
+    } catch (e) { /* offline */ }
+  }
+  function onScanClick() {
+    const btn = $("#scanBtn");
+    if (!btn.classList.contains("confirm")) {
+      btn.classList.add("confirm");
+      btn.textContent = "Click again to start a full scan (takes a few hours)";
+      clearTimeout(scanConfirmTimer);
+      scanConfirmTimer = setTimeout(() => { btn.classList.remove("confirm"); btn.textContent = "▶ Scan now"; }, 5000);
+      return;
+    }
+    clearTimeout(scanConfirmTimer);
+    btn.classList.remove("confirm");
+    startScan().then(refreshStatus);
+  }
+
   async function startScan() {
     try {
       const r = await fetch("/api/run", { method: "POST", headers: { "Content-Type": "application/json" }, body: "{}" });
@@ -782,6 +815,11 @@
 
   index();
   renderAll();
+  if (SERVED) {
+    $("#scanBtn").onclick = onScanClick;
+    refreshStatus();
+    setInterval(refreshStatus, 15000);
+  }
   if (TEAM) { Theater.idle(); }
   else if (SERVED) { refreshReport().then(() => { if (!REPORT || !REPORT.posts.length) Theater.idle(); }); pollProgress(); }
   else if (!REPORT || !REPORT.posts.length) Theater.idle();

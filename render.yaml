@@ -1,0 +1,24 @@
+# One-click deploy on Render: Dashboard -> New -> Blueprint -> pick this repo.
+services:
+  - type: web
+    name: gsc-content-scout
+    runtime: docker
+    plan: starter            # needs a paid plan for the persistent disk
+    healthCheckPath: /healthz
+    disk:
+      name: scout-data
+      mountPath: /var/data
+      sizeGB: 5
+    envVars:
+      - key: SCOUT_DATA_DIR
+        value: /var/data
+      - key: SCAN_EVERY_DAYS   # automatic re-scan; set 0 to only scan on demand
+        value: "7"
+      - key: TEAM_PASSWORD     # what your team types to open the link
+        sync: false
+      - key: APIFY_TOKEN
+        sync: false
+      - key: ELEVENLABS_API_KEY
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false

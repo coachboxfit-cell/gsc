@@ -22,12 +22,32 @@ You can watch all of this live in a colorful local dashboard.
 | 🏆 **Leaderboard** | Top posts across all brands, ranked against each brand's own median so small and big brands compare fairly. Also: which formats over-perform, the strongest hooks, and a content-pillar heatmap. |
 | ✅ **Coverage** | Proof that every account was covered: posts fetched, videos saved, transcribed and analyzed, for each brand. |
 
-## Team link
+## Put it online for the team
 
-The team dashboard lives at **https://claude.ai/artifact/CQa1GzkXFLb8cdPD67S5hM** (share it from its Share menu).
-After each scan, someone with edit access clicks **⬆ Import scan** there and picks the `data` folder.
-Teammates then browse the results, brew new ideas in the Idea Lab and ⭐ ideas onto the team shortlist.
-Source: `dashboard/team.html` + `team.js` (same `app.js`/`styles.css` as the local dashboard).
+Scout runs as a small website your whole team opens with one link and a shared password.
+**Scan now** starts a scan from the page, and the site rescans by itself every 7 days.
+Cloud servers can't read Instagram directly, so online Scout fetches posts through
+[Apify](https://apify.com)'s Instagram Scraper (pay-per-result; the free tier should cover a weekly scan).
+
+1. **Get the keys**
+   - Apify: sign up at apify.com → Settings → API & Integrations → copy the personal API token.
+   - ElevenLabs and Anthropic keys as in *Setup* below.
+2. **Deploy on Render** (render.com, about $7/month for the Starter plan + disk)
+   - New → **Blueprint** → connect GitHub → pick `coachboxfit-cell/gsc` and the branch with this code.
+   - Render reads `render.yaml` and asks for `TEAM_PASSWORD`, `APIFY_TOKEN`, `ELEVENLABS_API_KEY` and `ANTHROPIC_API_KEY`.
+   - Click **Apply**. A few minutes later you get a link like `https://gsc-content-scout.onrender.com`.
+3. **Open the link**, enter any username plus the team password, and share both with your team.
+   The first scan starts on its own right after deploy (it takes a few hours); watch it live in the Scan Theater.
+
+Check that Apify works with your account (Render → your service → **Shell**):
+
+```bash
+python -m scout check-apify magicmind
+```
+
+Settings you can change in Render → Environment: `SCAN_EVERY_DAYS` (0 = only when someone presses
+Scan now), `TEAM_PASSWORD`. Data (posts, videos, ideas) lives on the service's disk and survives restarts
+and redeploys; if the server restarts mid-scan, the scan resumes on its own.
 
 ## Setup (once)
 

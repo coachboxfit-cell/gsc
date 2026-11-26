@@ -21,6 +21,24 @@ class FetchError(Exception):
     """Account-level failure with a human-friendly reason."""
 
 
+def backend_name():
+    """Apify when APIFY_TOKEN is set (needed on cloud servers), else Instaloader."""
+    choice = os.environ.get("SCOUT_FETCHER", "").lower()
+    if choice in ("apify", "instaloader"):
+        return choice
+    return "apify" if os.environ.get("APIFY_TOKEN") else "instaloader"
+
+
+def backend():
+    """The module that fetches Instagram: make_loader, fetch_profile, latest_posts,
+    post_record, download_media."""
+    import sys
+    if backend_name() == "apify":
+        from . import fetch_apify
+        return fetch_apify
+    return sys.modules[__name__]
+
+
 def make_loader():
     L = instaloader.Instaloader(
         sleep=True,
