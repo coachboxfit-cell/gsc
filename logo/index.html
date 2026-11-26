@@ -47,13 +47,13 @@ button:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
 </section>
 
 <section><h2>Suggested bio</h2>
-<div class="bio" id="bio"><b>getshitdone</b>get shit done. daily. ☑️
-one reel a day to stop planning and start finishing
-👇 today's thing</div>
+<div class="bio" id="bio">Stories that inspire. Mindsets that move. ⚡
+Real people. Big dreams. Bigger comebacks.
+One reel a day. Stop planning, start finishing. ☑️</div>
 <button id="copy" type="button">Copy bio</button> <span class="note" id="msg" aria-live="polite"></span>
 </section>
 </main>
 <script>
-copy.addEventListener('click',()=>{const t=bio.innerText.split('\n').slice(1).join('\n');
+copy.addEventListener('click',()=>{const t=bio.innerText;
 navigator.clipboard.writeText(t).then(()=>msg.textContent='Copied').catch(()=>{const r=document.createRange();r.selectNodeContents(bio);getSelection().removeAllRanges();getSelection().addRange(r);msg.textContent='Selected, press copy'})});
 </script>
