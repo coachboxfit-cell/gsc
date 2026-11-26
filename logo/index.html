@@ -1,0 +1,59 @@
+<title>getshitdone Logo</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@500;800&display=swap">
+<style>
+/* Layout: one column, logo first, then variants, colours and bio */
+:root{--bg:#F3F6FC;--fg:#0E0E0E;--muted:#55607A;--line:#D8DEEA;--blue:#3A86FF;--ink:#0E0E0E;
+--display:'Archivo Black',Impact,'Arial Black',sans-serif;--body:'Archivo',system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0B0D12;--fg:#EEF1F7;--muted:#8E98AE;--line:#232836;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0B0D12;--fg:#EEF1F7;--muted:#8E98AE;--line:#232836;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.5}
+main{max-width:960px;margin:0 auto;padding-block:40px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:48px}
+header h1{font-family:var(--display);font-size:clamp(34px,7vw,56px);letter-spacing:-.04em;line-height:1;margin:0}
+header p{color:var(--muted);margin:8px 0 0}
+h2{font-family:var(--body);font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+figure{margin:0;display:flex;flex-direction:column;gap:10px;min-width:0}
+figure img{width:100%;display:block;border-radius:6px}
+.circ img{border-radius:50%}
+figcaption{font-size:14px;color:var(--muted)}
+.wide{display:flex;flex-direction:column;gap:20px}
+.sw{display:flex;gap:16px;flex-wrap:wrap}
+.chip{display:flex;align-items:center;gap:10px;font-variant-numeric:tabular-nums;font-size:14px}
+.chip i{width:40px;height:40px;border-radius:6px;border:1px solid var(--line)}
+.bio{border:1px solid var(--line);border-radius:8px;padding:20px;max-width:60ch;white-space:pre-line;font-size:15px}
+.bio b{display:block;font-weight:800;margin-bottom:4px}
+button{font:inherit;font-weight:800;font-size:14px;background:var(--blue);color:var(--ink);border:0;border-radius:6px;padding:10px 16px;cursor:pointer;margin-top:12px}
+button:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
+.note{font-size:14px;color:var(--muted)}
+</style>
+<main>
+<header><h1>getshitdone☑</h1><p>Logo for <strong>@getshitdone.daily</strong> on Instagram. Long-press or right-click any image to save it.</p></header>
+
+<section><h2>Profile picture · 1080 × 1080</h2>
+<div class="grid">
+<figure class="circ"><img src="profile-blue.png" alt="Stacked 'get shit done' in black on blue with a ticked box, in a circle"><figcaption>How it shows on Instagram (blue)</figcaption></figure>
+<figure class="circ"><img src="profile-black.png" alt="Stacked 'get shit done' in blue on black with a ticked box, in a circle"><figcaption>How it shows on Instagram (black)</figcaption></figure>
+<figure><img src="profile-blue.png" alt="Square blue profile picture"><figcaption>Square file to upload</figcaption></figure>
+</div></section>
+
+<section class="wide"><h2>Wordmark · 1600 × 900</h2>
+<figure><img src="wordmark-blue.png" alt="getshitdone wordmark with ticked box and @getshitdone.daily on blue"><figcaption>For reel end cards and covers</figcaption></figure>
+<figure><img src="wordmark-black.png" alt="getshitdone wordmark in blue on black"><figcaption>Dark version</figcaption></figure>
+</section>
+
+<section><h2>Colours & type</h2>
+<div class="sw"><div class="chip"><i style="background:#3A86FF"></i>Blue #3A86FF</div><div class="chip"><i style="background:#0E0E0E"></i>Ink #0E0E0E</div><div class="chip" style="font-family:var(--display)">Archivo Black</div></div>
+</section>
+
+<section><h2>Suggested bio</h2>
+<div class="bio" id="bio"><b>getshitdone</b>get shit done. daily. ☑️
+one reel a day to stop planning and start finishing
+👇 today's thing</div>
+<button id="copy" type="button">Copy bio</button> <span class="note" id="msg" aria-live="polite"></span>
+</section>
+</main>
+<script>
+copy.addEventListener('click',()=>{const t=bio.innerText.split('\n').slice(1).join('\n');
+navigator.clipboard.writeText(t).then(()=>msg.textContent='Copied').catch(()=>{const r=document.createRange();r.selectNodeContents(bio);getSelection().removeAllRanges();getSelection().addRange(r);msg.textContent='Selected, press copy'})});
+</script>
