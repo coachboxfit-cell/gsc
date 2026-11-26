@@ -188,6 +188,15 @@
     if (pct != null) el("impFill").style.width = Math.max(0, Math.min(100, pct)) + "%";
   }
 
+  function pickFrames(frames, n = 12) {
+    frames = frames || [];
+    if (frames.length <= n) return frames;
+    const cuts = frames.filter((f) => f.cut);
+    const out = new Set(cuts.slice(0, n / 2));
+    for (let k = 0; out.size < n && k < n; k++) out.add(frames[Math.round((k * (frames.length - 1)) / (n - 1))]);
+    return [...out].sort((a, b) => a.t - b.t);
+  }
+
   async function runImport(fileList) {
     const files = [...fileList];
     const byRel = {};
@@ -211,7 +220,7 @@
       if (m.thumb) wanted.add(m.thumb);
       if (withVideos && m.video) wanted.add(m.video);
       (m.slides || []).forEach((s) => { wanted.add(s.type === "video" ? s.poster || s.src : s.src); if (withVideos && s.type === "video") wanted.add(s.src); });
-      (m.frames || []).forEach((f) => wanted.add(f.src));
+      pickFrames(m.frames).forEach((f) => wanted.add(f.src));
     });
     const map = {};
     const todo = [...wanted].filter((rel) => { if (prior[rel]) { map[rel] = prior[rel]; return false; } return !!byRel[rel]; });
@@ -252,7 +261,8 @@
           slides: (m.slides || []).map((s) => (s.type === "video"
             ? (withVideos && map[s.src] ? { type: "video", src: blob(s.src), poster: blob(s.poster) } : { type: "image", src: blob(s.poster || s.src) })
             : { type: "image", src: blob(s.src) })).filter((s) => s.src),
-          frames: (m.frames || []).map((f) => ({ t: f.t, src: blob(f.src) })).filter((f) => f.src),
+          frames: pickFrames(m.frames).map((f) => ({ t: f.t, src: blob(f.src) })).filter((f) => f.src),
+          watch: (m.watch || []).map((w) => (w ? { duration: w.duration, step: w.step, cuts: w.cuts, complete: w.complete, n_frames: (w.frames || []).length } : null)),
         },
         _media_map: own,
       };

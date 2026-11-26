@@ -261,6 +261,10 @@ details.more summary { padding: 12px 18px; cursor: pointer; font-weight: 700; co
 .frame span { position: absolute; bottom: 3px; left: 3px; font: 700 10px var(--mono); background: #000b; padding: 1px 4px; border-radius: 4px; }
 .frame:hover { outline: 2px solid var(--gsc); }
 .comments { margin: 4px 0; padding-left: 18px; font-size: 14px; }
+.scenes { margin: 4px 0; padding-left: 0; list-style: none; display: grid; gap: 6px; font-size: 14px; max-height: 260px; overflow: auto; }
+.scenes em { color: var(--yellow); font-style: normal; }
+.scenes small { color: var(--muted); }
+.seek { border: 0; background: var(--panel-2); color: var(--teal); font: 700 12px var(--mono); border-radius: 6px; padding: 2px 6px; margin-right: 6px; }
 .comments small { color: var(--muted); }
 
 /* ---------- hosted scan controls */

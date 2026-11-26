@@ -5,7 +5,7 @@ It starts with **@getsmartcaffeine**, so it knows what we post today. For each p
 
 1. **downloads** the post: video, cover and carousel slides, plus likes, views and caption
 2. **transcribes** the voice in every video (ElevenLabs Scribe)
-3. **analyzes** the post with Claude, which sees the cover, every carousel slide, keyframes from the video (the first 3 seconds plus the rest), the transcript and the top comments: hook, beats, on-screen text, format, audio, tone, why it works, and what GSC can borrow
+3. **analyzes** the post with Claude, which sees the cover, every carousel slide, every video from start to finish (a frame every second plus every cut, with the speech lined up to each frame), the transcript and the top comments: hook, beats, on-screen text, format, audio, tone, why it works, and what GSC can borrow
 4. writes a **playbook** for each brand, then an **idea board** for GSC
 
 Several posts are studied at once (`SCOUT_WORKERS`, default 4), so a full scan takes about an hour.
@@ -117,8 +117,11 @@ run continues, the account shows up red in **Coverage**, and Scout prints the ex
 
 ## Rough cost per full run
 
-About 255 posts. Claude: about $10–20 (each post sends up to 4 images plus the transcript).
-ElevenLabs: about 1–2 hours of audio, which is within most plans. Re-runs only pay for new posts.
+About 255 posts, roughly 150 of them videos. Claude watches every video in full (a frame
+every second plus every cut, with the speech lined up), so analysis is the biggest cost:
+about $30–45 per full scan. ElevenLabs: about 1–2 hours of audio, which is within most plans.
+Re-runs only pay for new posts. To trade detail for cost, set `SCOUT_WATCH_FPS=0.5`
+(a frame every 2 seconds).
 
 ## How it's built
 

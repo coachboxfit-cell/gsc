@@ -22,6 +22,8 @@ def coverage(posts, target, account_state):
         "target": target,
         "fetched": len(posts),
         "videos": sum(1 for p in posts if p.get("media", {}).get("video")),
+        "watched": sum(1 for p in posts if p.get("media", {}).get("watch")
+                       and all(w and w.get("complete") for w in p["media"]["watch"])),
         "transcribed": sum(1 for p in posts if p.get("transcript") is not None),
         "analyzed": sum(1 for p in posts if p.get("analysis")),
         "state": (account_state or {}).get("state", "not run"),
@@ -72,6 +74,7 @@ def build(limit=None, model=None):
             "posts": len(out_posts),
             "competitor_posts": len(competitor),
             "videos": sum(1 for p in out_posts if p.get("media", {}).get("video")),
+            "watched": sum(a["coverage"]["watched"] for a in out_accounts),
             "transcribed": sum(1 for p in out_posts if (p.get("transcript") or {}).get("text")),
             "analyzed": sum(1 for p in out_posts if p.get("analysis")),
             "ideas": len(all_ideas),

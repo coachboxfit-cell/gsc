@@ -610,14 +610,15 @@
         <div class="card"><b>${st.analyzed}/${target}</b>posts analysed</div>
         <div class="card"><b>${st.videos}</b>videos saved</div>
         <div class="card"><b>${st.transcribed}</b>videos transcribed</div>
+        <div class="card"><b>${st.watched ?? 0}/${st.videos}</b>videos watched start to finish</div>
         <div class="card"><b>${st.ideas}</b>ideas</div></div>
-      <div class="card" style="overflow:auto"><table class="cov"><tr><th>Account</th><th>Group</th><th>Posts</th><th>Videos</th><th>Transcribed</th><th>Analysed</th><th>Status</th></tr>
+      <div class="card" style="overflow:auto"><table class="cov"><tr><th>Account</th><th>Group</th><th>Posts</th><th>Videos</th><th>Transcribed</th><th>Fully watched</th><th>Analysed</th><th>Status</th></tr>
       ${REPORT.accounts.map((a) => {
         const c = a.coverage;
         const full = c.analyzed >= c.target;
         const cls = c.state === "failed" ? "bad" : full ? "ok" : "warn";
         const status = c.state === "failed" ? "⚠️ " + (c.error || "failed") : full ? "✓ complete" : c.error || c.state;
-        return `<tr><td><b style="color:${a.color}">@${esc(a.handle)}</b></td><td>${esc(a.group_label)}</td><td>${c.fetched}/${c.target}</td><td>${c.videos}</td><td>${c.transcribed}/${c.videos}</td><td class="${cls}">${c.analyzed}/${c.target}</td><td class="${cls}">${esc(status)}</td></tr>`;
+        return `<tr><td><b style="color:${a.color}">@${esc(a.handle)}</b></td><td>${esc(a.group_label)}</td><td>${c.fetched}/${c.target}</td><td>${c.videos}</td><td>${c.transcribed}/${c.videos}</td><td class="${(c.watched ?? 0) >= c.videos ? "ok" : "warn"}">${c.watched ?? 0}/${c.videos}</td><td class="${cls}">${c.analyzed}/${c.target}</td><td class="${cls}">${esc(status)}</td></tr>`;
       }).join("")}</table>
       <p class="sub" style="margin-top:12px">Retry anything incomplete with <code>python -m scout run --only handle1 handle2</code> — finished posts are cached and skipped.</p></div>`;
   }
@@ -640,6 +641,9 @@
     };
     const t = p.transcript || {};
     const frames = ((p.media && p.media.frames) || []).filter((f) => media(f.src));
+    const scenes = Array.isArray(a.scene_by_scene) ? a.scene_by_scene : [];
+    const w0 = ((p.media && p.media.watch) || [])[0];
+    const watchNote = w0 ? `${w0.duration}s · ${w0.frames ? w0.frames.length : w0.n_frames || "?"} frames` : "of it";
     const comments = (p.top_comments || []).filter((c) => c && c.text).slice(0, 5);
     $("#modalBody").innerHTML = `<div class="pm">
       <div><div class="pm-media" id="pmMedia" style="border:3px solid ${acc.color}">${mediaHtml(0)}</div>
@@ -649,7 +653,8 @@
         <div class="who"><span style="color:${acc.color}">@${esc(p.handle)}</span><span class="tag" style="--c:${acc.color}">${esc(p.kind)}</span></div>
         <h3 style="margin:8px 0">${esc(a.emoji || "")} ${esc(a.one_liner || "")}</h3>
         <div class="statrow"><div class="stat"><b>${num(p.likes)}</b>likes</div><div class="stat"><b>${num(p.comments)}</b>comments</div>${p.views ? `<div class="stat"><b>${num(p.views)}</b>views</div>` : ""}<div class="stat"><b>${xfmt(p.metrics && p.metrics.perf_multiplier)}</b>vs usual</div><div class="stat"><b>${esc((p.date || "").slice(0, 10))}</b>posted</div></div>
-        ${frames.length ? `<div class="label">Shot by shot</div><div class="frames">${frames.map((f) => `<button class="frame" data-t="${Number(f.t) || 0}"><img src="${media(f.src)}" alt=""><span>${Number(f.t) || 0}s</span></button>`).join("")}</div>` : ""}
+        ${scenes.length ? `<div class="label">Scene by scene · Claude watched all ${esc(watchNote)}</div><ol class="scenes">${scenes.map((sc) => `<li><button class="seek" data-t="${Number(sc.t) || 0}">${(Number(sc.t) || 0).toFixed(1)}s</button> ${esc(sc.visual)}${sc.on_screen_text ? ` <em>“${esc(sc.on_screen_text)}”</em>` : ""}${sc.audio ? ` <small>🔊 ${esc(sc.audio)}</small>` : ""}</li>`).join("")}</ol>` : ""}
+        ${frames.length ? `<div class="label">Every frame Claude saw (${frames.length})</div><div class="frames">${frames.map((f) => `<button class="frame" data-t="${Number(f.t) || 0}"><img src="${media(f.src)}" alt=""><span>${Number(f.t) || 0}s</span></button>`).join("")}</div>` : ""}
         ${a.hook ? `<div class="label">Hook · ${esc(a.hook.type)} · ${a.hook.strength}/10</div><div class="hook" style="--c:${acc.color}">${esc(a.hook.text)}</div>` : ""}
         ${a.structure ? `<div class="label">Beats</div><ol class="beats">${a.structure.map((b) => `<li>${esc(b)}</li>`).join("")}</ol>` : ""}
         ${a.format ? `<dl class="kv"><dt>Format</dt><dd>${esc(a.format_label)} (${esc(a.format)})</dd><dt>Pillar</dt><dd>${esc(a.content_pillar)} · ${esc(a.topic)}</dd>
@@ -661,7 +666,7 @@
         <div class="label">Caption</div><div class="caption">${esc(p.caption || "(no caption)")}</div>
         ${comments.length ? `<div class="label">Top comments</div><ul class="comments">${comments.map((c) => `<li>${esc(c.text)} <small>♥ ${num(c.likes)}</small></li>`).join("")}</ul>` : ""}
       </div></div>`;
-    $$(".frame", $("#modalBody")).forEach((b) => (b.onclick = () => {
+    $$(".frame, .seek", $("#modalBody")).forEach((b) => (b.onclick = () => {
       const v = $("#pmMedia video");
       if (v) { v.currentTime = Number(b.dataset.t); v.play().catch(() => {}); }
     }));

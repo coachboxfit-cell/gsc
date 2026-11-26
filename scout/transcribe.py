@@ -71,6 +71,8 @@ def transcribe_file(video, session=None):
     # First ~3 seconds of speech = the hook, which matters most on Reels.
     hook_words = [w["text"] for w in words if w.get("type") == "word" and (w.get("start") or 0) <= 3.0]
     return {
+        "segments": _phrases(words),
+        "events": [{"t": w.get("start") or 0, "text": w["text"]} for w in words if w.get("type") == "audio_event"],
         "text": (body.get("text") or "").strip(),
         "language": body.get("language_code"),
         "audio_events": sorted(set(events)),
@@ -78,11 +80,33 @@ def transcribe_file(video, session=None):
     }
 
 
+def _phrases(words, gap=0.6, max_words=12):
+    """Timed phrases, so speech can be lined up with the video frames."""
+    out, cur = [], None
+    for w in words:
+        if w.get("type") != "word":
+            continue
+        start, end = w.get("start") or 0, w.get("end") or w.get("start") or 0
+        if cur and (start - cur["end"] > gap or cur["n"] >= max_words):
+            out.append({k: cur[k] for k in ("start", "end", "text")})
+            cur = None
+        if not cur:
+            cur = {"start": start, "end": end, "text": w["text"], "n": 1}
+        else:
+            cur["end"] = end
+            cur["text"] += " " + w["text"]
+            cur["n"] += 1
+    if cur:
+        out.append({k: cur[k] for k in ("start", "end", "text")})
+    return out
+
+
 def transcribe_post(video_files):
     """Transcribe every video in a post; carousel videos are joined in order."""
-    parts, langs, events, first = [], set(), set(), None
+    parts, langs, events, first, per_video = [], set(), set(), None, []
     for i, v in enumerate(video_files):
         t = transcribe_file(v)
+        per_video.append({"segments": t.get("segments") or [], "events": t.get("events") or []})
         if t.get("text"):
             parts.append(t["text"] if len(video_files) == 1 else f"[slide video {i + 1}] {t['text']}")
         if t.get("language"):
@@ -95,5 +119,6 @@ def transcribe_post(video_files):
         "languages": sorted(langs),
         "audio_events": sorted(events),
         "first_3s": first or "",
+        "videos": per_video,
         "source": "elevenlabs",
     }

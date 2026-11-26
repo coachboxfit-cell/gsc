@@ -49,6 +49,9 @@ POST_SCHEMA = _obj({
     "weaknesses": S,
     "gsc_takeaway": {"type": "string", "description": "What Get Smart Caffeine can borrow from this post, concretely"},
     "gsc_fit": {"type": "integer", "description": "1-10: how well this idea would transfer to Get Smart Caffeine"},
+    "scene_by_scene": {"type": "array", "description": "For videos: a log of the WHOLE video from first to last frame, one entry per shot or beat. Empty for photos/carousels without video.",
+                       "items": _obj({"t": {"type": "number", "description": "start time in seconds"},
+                                      "visual": S, "on_screen_text": S, "audio": S})},
 })
 
 ACCOUNT_SCHEMA = _obj({
@@ -110,7 +113,8 @@ IDEAS_SCHEMA = _obj({
 
 # ---------------------------------------------------------------- systems
 POST_SYSTEM = """You are a sharp, playful social media strategist studying Instagram posts for \
-Get Smart Caffeine (GSC). You break down exactly what a post does - the hook, the beats, the \
+Get Smart Caffeine (GSC). For videos you are shown every frame in order with the speech lined up, \
+so you watch the whole video, not just its cover. You break down exactly what a post does - the hook, the beats, the \
 format, the audio, the on-screen text - and why it does or does not perform. Base every claim on \
 the images, caption, transcript and numbers you are given; if something is not visible, say so \
 rather than guessing. Keep each field tight and specific (no generic marketing filler)."""
@@ -172,9 +176,11 @@ def post_prompt(rec, account, profile, brand_context):
     if comments:
         lines.append("\nTOP COMMENTS (audience reaction):")
         lines.extend(f"- {c['text'][:200]} ({c.get('likes') or 0} likes)" for c in comments[:10])
-    lines.append("\nThe images above are labelled: the cover, every carousel slide in order, and for videos "
-                 "frames from the first 3 seconds (the hook) and across the rest of the video. Use the frames "
-                 "for the visual hook, on-screen text, cuts and pacing.")
+    lines.append("\nThe images above are labelled: the cover, every carousel slide in order, and for each video "
+                 "EVERY frame from start to finish (one per second plus each new shot), each with its timestamp "
+                 "and what is being said at that moment. Watch the whole video this way: the hook in the first "
+                 "seconds, every cut, on-screen text, pacing, how it ends. Fill scene_by_scene for the entire "
+                 "video, first frame to last.")
     lines.append("Break this post down.")
     return "\n".join(lines)
 

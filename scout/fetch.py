@@ -6,6 +6,7 @@ account (see README) and Scout reuses that session.
 import json
 import os
 import random
+import re
 import shutil
 import subprocess
 import time
@@ -19,8 +20,12 @@ from . import paths
 
 MAX_SLIDES = 20  # Instagram's maximum carousel length, so every slide is kept
 MAX_COMMENTS = 10  # top comments read per post (audience reaction)
-FRAME_TIMES = (0.3, 1.0, 2.0, 3.0)  # the hook: first three seconds
-EXTRA_FRAMES = 6  # plus frames spread over the rest of the video
+# Watching videos: one frame per second for the whole video, plus a frame at every
+# cut. The Claude API takes up to 100 images per request, so very long videos are
+# still covered start to finish, just with a slightly wider spacing.
+WATCH_FPS = float(os.environ.get("SCOUT_WATCH_FPS") or 1)
+FRAME_WIDTH = int(os.environ.get("SCOUT_FRAME_WIDTH") or 448)
+IMAGE_BUDGET = 95  # images per analysis request (API limit is 100)
 
 
 class FetchError(Exception):
@@ -239,32 +244,82 @@ def _duration(video):
         return None
 
 
+def _scene_cuts(video, threshold=0.3):
+    """Timestamps where the picture changes shot (ffmpeg scene detection)."""
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(video), "-vf",
+                        f"select='gt(scene,{threshold})',showinfo", "-f", "null", "-"],
+                       capture_output=True, text=True)
+    return sorted({round(float(m), 2) for m in re.findall(r"pts_time:([0-9.]+)", r.stderr)})
+
+
+def _grab(video, t, dest):
+    if not dest.exists():
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", str(video),
+                        "-frames:v", "1", "-vf", f"scale={FRAME_WIDTH}:-2", "-q:v", "4", str(dest)],
+                       capture_output=True)
+    return dest.exists() and dest.stat().st_size > 0
+
+
+def watch_video(video, out_dir, prefix, budget):
+    """Frames covering the entire video: every `step` seconds from 0 to the end,
+    plus the first frame of every new shot. Returns the watch log."""
+    dur = _duration(video) or 0
+    if dur <= 0:
+        return None
+    cuts = [c for c in _scene_cuts(video) if 0.2 < c < dur - 0.1]
+    cuts = cuts[: budget // 2]
+    step = max(1.0 / WATCH_FPS, dur / max(budget - len(cuts), 1))
+    step = round(step, 2)
+    grid = []
+    t = 0.0
+    while t < dur - 0.05:
+        grid.append(round(t, 2))
+        t += step
+    times = {t: False for t in grid}
+    for c in cuts:
+        tc = round(min(c + 0.15, dur - 0.05), 2)
+        near = [g for g in grid if c <= g < c + 0.6]
+        if near:
+            times[near[0]] = True  # the regular frame already shows the new shot
+        else:
+            times[tc] = True
+    frames = []
+    for t in sorted(times):
+        dest = out_dir / f"{prefix}_{t:07.2f}s.jpg"
+        if _grab(video, t, dest):
+            frames.append({"t": t, "src": paths.media_url(dest), "cut": times[t]})
+    last = max((f["t"] for f in frames), default=0)
+    return {"duration": round(dur, 2), "step": step, "cuts": len(cuts), "frames": frames,
+            "complete": bool(frames) and last >= dur - step - 0.5}
+
+
 def extract_frames(rec):
-    """Keyframes of the post's video so Claude sees what happens on screen:
-    the first 3 seconds (the hook) plus frames spread over the rest."""
-    if rec["media"].get("frames") or not rec["media"].get("video") or not shutil.which("ffmpeg"):
-        return rec["media"].get("frames") or []
-    video = _local(rec["media"]["video"])
-    if not video.exists():
-        return []
-    dur = _duration(video) or rec.get("duration") or 0
-    times = [t for t in FRAME_TIMES if not dur or t < dur]
-    if dur > 4:
-        step = (dur - 3.5) / (EXTRA_FRAMES + 1)
-        times += [round(3.5 + step * (k + 1), 1) for k in range(EXTRA_FRAMES)]
+    """Watch every video in the post start to finish (see watch_video)."""
+    m = rec["media"]
+    videos = local_video_files(rec)
+    if not videos or not shutil.which("ffmpeg"):
+        return m.get("watch") or []
+    if m.get("watch") and len(m["watch"]) == len(videos) and all(w and w.get("complete") for w in m["watch"]):
+        return m["watch"]
     out_dir = paths.media_dir(rec["handle"]) / "frames"
     out_dir.mkdir(exist_ok=True)
-    frames = []
-    for t in times:
-        dest = out_dir / f"{rec['shortcode']}_{t:05.1f}s.jpg"
-        if not dest.exists():
-            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(t), "-i", str(video),
-                            "-frames:v", "1", "-vf", "scale=512:-2", "-q:v", "4", str(dest)],
-                           capture_output=True)
-        if dest.exists() and dest.stat().st_size > 0:
-            frames.append({"t": t, "src": paths.media_url(dest)})
-    rec["media"]["frames"] = frames
-    return frames
+    budget = IMAGE_BUDGET - 1 - len(m.get("slides") or [])
+    per_video = max(budget // len(videos), 10)
+    watch = []
+    for k, v in enumerate(videos):
+        w = watch_video(v, out_dir, f"{rec['shortcode']}_v{k}", per_video) if v.exists() else None
+        watch.append(w)
+    m["watch"] = watch
+    m["frames"] = (watch[0] or {}).get("frames", []) if watch else []
+    return watch
+
+
+def _speech_between(segments, t0, t1):
+    words = []
+    for s in segments or []:
+        if s.get("end", 0) > t0 and s.get("start", 0) < t1:
+            words.append(s.get("text", ""))
+    return " ".join(words).strip()
 
 
 def _small(path, width=768):
@@ -289,12 +344,31 @@ def analysis_images(rec):
             src = (s.get("poster") or s["src"]) if s["type"] == "video" else s["src"]
             out.append((f"Slide {k + 1}{' (video slide, poster frame)' if s['type'] == 'video' else ''}",
                         _small(_local(src))))
-    for f in m.get("frames") or []:
-        out.append((f"Video frame at {f['t']}s", _local(f["src"])))
-    return out[:30]
+    tvideos = ((rec.get("transcript") or {}).get("videos")) or []
+    watch = [w for w in (m.get("watch") or []) if w]
+    for k, w in enumerate(watch):
+        tv = tvideos[k] if k < len(tvideos) else {}
+        segs, events = tv.get("segments") or [], tv.get("events") or []
+        name = f"VIDEO {k + 1}" if len(watch) > 1 else "VIDEO"
+        frames = w["frames"]
+        for j, f in enumerate(frames):
+            t0 = f["t"]
+            t1 = frames[j + 1]["t"] if j + 1 < len(frames) else w["duration"]
+            label = f"{name} t={t0:.1f}s" + (" (new shot)" if f.get("cut") else "")
+            if j == 0:
+                label = (f"{name}: {w['duration']}s long, shown start to finish - one frame every "
+                         f"{w['step']}s plus every new shot ({len(frames)} frames).\n") + label
+            said = _speech_between(segs, t0, t1)
+            if said:
+                label += f' | said: "{said}"'
+            sounds = [e["text"] for e in events if t0 <= e.get("t", -1) < t1]
+            if sounds:
+                label += " | sound: " + ", ".join(sounds)
+            out.append((label, _local(f["src"])))
+    return out[:IMAGE_BUDGET + 4]
 
 
-def local_image_files(rec, max_images=30):
+def local_image_files(rec, max_images=IMAGE_BUDGET):
     return [p for _, p in analysis_images(rec)][:max_images]
 
 

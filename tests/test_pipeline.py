@@ -124,6 +124,9 @@ def install_fakes(scout, monkeypatch, n_posts=4, fail_handle=None):
         assert all(Path(v).exists() for v in videos)
         return {"text": "Okay so here's the thing nobody tells you about the 3pm slump. Watch this.",
                 "languages": ["en"], "audio_events": ["(upbeat music)"], "first_3s": "Okay so here's the thing",
+                "videos": [{"segments": [{"start": 0.1, "end": 0.9, "text": "Okay so here's the thing"},
+                                         {"start": 1.1, "end": 2.8, "text": "nobody tells you about the 3pm slump"}],
+                            "events": [{"t": 2.2, "text": "(upbeat music)"}]} for _ in videos],
                 "source": "elevenlabs"}
     monkeypatch.setattr(scout.transcribe, "transcribe_post", fake_transcribe)
 
@@ -141,7 +144,13 @@ def install_fakes(scout, monkeypatch, n_posts=4, fail_handle=None):
                     "visual_style": "Handheld, bright office", "on_screen_text": "POV: 3pm", "audio": "trending sound",
                     "tone": ["funny", "relatable"], "product_role": "hero", "cta": "Link in bio",
                     "why_it_works": "Instant recognition in the first second.", "weaknesses": "CTA is weak",
-                    "gsc_takeaway": "Use a 3pm-slump POV with the strip as the switch.", "gsc_fit": 9}
+                    "gsc_takeaway": "Use a 3pm-slump POV with the strip as the switch.", "gsc_fit": 9,
+                    "scene_by_scene": [{"t": 0.0, "visual": "Slumped at desk, head on keyboard", "on_screen_text": "POV: 3pm",
+                                        "audio": "Okay so here's the thing"},
+                                       {"t": 1.0, "visual": "Hand reaches for a strip", "on_screen_text": "",
+                                        "audio": "nobody tells you about the 3pm slump"},
+                                       {"t": 2.0, "visual": "Sits up, typing fast, logo end card", "on_screen_text": "Brain: back online",
+                                        "audio": "upbeat music"}]}
         if "steal_this" in props:
             calls["account"] += 1
             return {"vibe_emoji": "🔥", "positioning": "Fun focus brand", "voice": "Cheeky", "signature_formats": ["POV skits"],
@@ -271,8 +280,19 @@ def test_claude_sees_frames_slides_and_comments(scout, monkeypatch):
     reel = next(v for k, v in seen.items() if k.endswith("00"))
     labels, n_images, prompt = reel
     assert labels[0] == "Cover image:"
-    assert any(l.startswith("Video frame at 0.3s") for l in labels)  # the hook
-    assert n_images == len(labels) >= 4
+    frames = [l for l in labels if "VIDEO" in l]
+    # The 3-second test video is watched start to finish: a frame every second.
+    assert "3.0s long, shown start to finish" in frames[0]
+    times = [l.split("t=")[1].split("s")[0] for l in frames]
+    assert times[:3] == ["0.0", "1.0", "2.0"]
+    assert 'said: "Okay so here\'s the thing"' in frames[0]        # speech lined up with the frame
+    assert 'said: "nobody tells you about the 3pm slump"' in frames[1]
+    assert "sound: (upbeat music)" in frames[2]
+    assert n_images == len(labels)
     assert "need this before my 9am" in prompt
     carousel = next(v for k, v in seen.items() if k.endswith("02"))
     assert [l for l in carousel[0] if l.startswith("Slide")] == ["Slide 1:", "Slide 2:", "Slide 3:"]
+
+    rep = json.loads(scout.paths.REPORT_JSON.read_text())
+    mm = next(a for a in rep["accounts"] if a["handle"] == "magicmind")
+    assert mm["coverage"]["videos"] == 2 and mm["coverage"]["watched"] == 2
