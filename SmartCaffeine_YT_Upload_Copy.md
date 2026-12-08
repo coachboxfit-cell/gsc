@@ -11,48 +11,25 @@
 
 ## Description (copy below the line)
 ---
-Ever had one coffee and ended up with a racing heart, shaky hands and zero focus? Here's what's actually happening in your brain, and the small, slightly boring, science-backed changes that fix most of it.
+One coffee → racing heart, shaky hands, zero focus? Here's what's happening in your brain, and the simple science-backed fixes.
 
-🧠 Take the free 60-second attention test (once before you change anything, once after): [ATTENTION TEST LINK]
-☕ Smart Caffeine, 80 mg caffeine + 160 mg L-theanine mouth-melt sachets: [PRODUCT LINK]
+🧠 60-Second Concentration Check (do it before and after): https://claude.ai/artifact/RXdgvfapJGRbYpPcaBDpB8
+☕ Smart Caffeine (80 mg caffeine + 160 mg L-theanine): [PRODUCT LINK]
 
-Disclosure: I'm the founder of Smart Caffeine, so I have skin in the game. That's why this video sticks to what the research says, including the fixes that cost nothing. I'm not a doctor and this isn't medical advice. If you're pregnant, have a heart condition or take regular medication, talk to your doctor first.
+Disclosure: I'm the founder of Smart Caffeine. Not medical advice. If you're pregnant, have a heart condition or take medication, ask your doctor first.
 
-⏱️ CHAPTERS
 0:00 Why coffee makes you jittery
-0:19 Quick note before we start
-0:38 How caffeine actually works (adenosine)
-1:11 Where the jitters come from (adrenaline)
-1:25 Why some people feel it more (your genes)
-1:55 Dose: why a café coffee hits harder
-2:05 Why tea feels different (L-theanine)
-2:40 The limits of this research
-2:56 What I'd actually do (5 steps)
-3:43 Founder hat on: Smart Caffeine
-4:08 60-second attention test
+0:38 How caffeine works
+1:11 Where the jitters come from
+1:25 Your genes
+2:05 Why tea feels different
+2:56 5 fixes
+3:43 Smart Caffeine
+4:08 Concentration check
 
-✅ THE 5 FIXES
-1. Take a smaller dose than you think you need
-2. Last caffeine at least 8 hours before bed
-3. Have it with food and a glass of water, not on an empty stomach
-4. Try pairing caffeine with L-theanine (cheapest way: swap one coffee for green tea)
-5. Stay under about 400 mg of caffeine a day (the limit for healthy adults)
+📚 Studies: Alsene 2003 (ADORA2A), Cornelis 2006 (CYP1A2), Nobre 2008 & Owen 2008 (L-theanine), Rogers 2008 (blood pressure), Gardiner 2023 (sleep), EFSA 2015 (400 mg/day)
 
-📚 STUDIES MENTIONED
-• Caffeine and adenosine receptors: Fredholm et al., 1999, Pharmacological Reviews
-• ADORA2A gene and caffeine-induced anxiety: Alsene et al., 2003, Neuropsychopharmacology
-• CYP1A2 and caffeine metabolism: Cornelis et al., 2006, JAMA
-• L-theanine and alpha brain waves: Nobre, Rao & Owen, 2008, Asia Pacific Journal of Clinical Nutrition
-• Caffeine + L-theanine and attention: Owen et al., 2008, Nutritional Neuroscience; Giesbrecht et al., 2010, Nutritional Neuroscience
-• L-theanine and caffeine's blood-pressure rise: Rogers et al., 2008, Neuropsychopharmacology
-• Caffeine timing and sleep: Drake et al., 2013, Journal of Clinical Sleep Medicine; Gardiner et al., 2023, Sleep Medicine Reviews
-• Safe daily intake (400 mg): EFSA Scientific Opinion on the Safety of Caffeine, 2015
-
-💬 Try the attention test this week and tell me in the comments what moved.
-
-Music: "Wallpaper" and "Carpe Diem" by Kevin MacLeod (incompetech.com)
-Licensed under Creative Commons: By Attribution 4.0
-https://creativecommons.org/licenses/by/4.0/
+Music: "Wallpaper" & "Carpe Diem" by Kevin MacLeod (incompetech.com), CC BY 4.0
 
 #caffeine #coffee #focus
 ---
@@ -63,7 +40,7 @@ caffeine jitters, coffee jitters, why does coffee make me jittery, coffee anxiet
 ## Pinned comment
 Quick summary if you're skimming:
 1️⃣ Smaller dose 2️⃣ Last caffeine 8h before bed 3️⃣ With food + water 4️⃣ Try L-theanine (or swap one coffee for green tea) 5️⃣ Stay under ~400 mg/day
-Take the 60-second attention test before and after 👉 [ATTENTION TEST LINK]
+Take the 60-Second Concentration Check before and after 👉 https://claude.ai/artifact/RXdgvfapJGRbYpPcaBDpB8
 Which one are you trying first?
 
 ## Upload settings
