@@ -14,7 +14,7 @@
 One coffee → racing heart, shaky hands, zero focus? Here's what's happening in your brain, and the simple science-backed fixes.
 
 🧠 60-Second Concentration Check (do it before and after): https://claude.ai/artifact/RXdgvfapJGRbYpPcaBDpB8
-☕ Smart Caffeine (80 mg caffeine + 160 mg L-theanine): [PRODUCT LINK]
+☕ Smart Caffeine (80 mg caffeine + 160 mg L-theanine): https://getsmartcaffeine.com/
 
 Disclosure: I'm the founder of Smart Caffeine. Not medical advice. If you're pregnant, have a heart condition or take medication, ask your doctor first.
 
