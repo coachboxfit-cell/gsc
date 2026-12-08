@@ -1,0 +1,647 @@
+1
+00:00:00,680 --> 00:00:01,760
+You drink one coffee and
+
+2
+00:00:01,780 --> 00:00:02,840
+you get some work done,
+
+3
+00:00:02,860 --> 00:00:03,940
+and 20 minutes later,
+
+4
+00:00:03,960 --> 00:00:05,420
+your heart is racing and your
+
+5
+00:00:05,440 --> 00:00:07,080
+hands are a little shaky.
+
+6
+00:00:07,100 --> 00:00:08,180
+And instead of focusing,
+
+7
+00:00:08,200 --> 00:00:08,960
+you're refreshing your
+
+8
+00:00:08,980 --> 00:00:10,540
+phone for the fifth time.
+
+9
+00:00:10,560 --> 00:00:11,040
+So today,
+
+10
+00:00:11,060 --> 00:00:12,540
+I wanna explain what's actually happening
+
+11
+00:00:12,560 --> 00:00:14,180
+in your brain when that happens,
+
+12
+00:00:14,200 --> 00:00:16,660
+and the small, slightly boring,
+
+13
+00:00:16,680 --> 00:00:19,250
+science-backed changes that fix most of it.
+
+14
+00:00:19,820 --> 00:00:21,120
+Quick note, before we start,
+
+15
+00:00:21,140 --> 00:00:22,480
+I'm the founder of Smart Caffeine,
+
+16
+00:00:22,500 --> 00:00:23,760
+which is a focus supplement,
+
+17
+00:00:23,780 --> 00:00:25,560
+so I have skin in the game here.
+
+18
+00:00:25,580 --> 00:00:27,280
+That's exactly why I'm going to stick
+
+19
+00:00:27,300 --> 00:00:29,270
+to what the research actually says,
+
+20
+00:00:29,700 --> 00:00:30,760
+including the parts that
+
+21
+00:00:30,780 --> 00:00:32,419
+don't need any product at all.
+
+22
+00:00:32,439 --> 00:00:33,300
+Since I'm not a doctor,
+
+23
+00:00:33,320 --> 00:00:34,560
+think of this as me walking
+
+24
+00:00:34,580 --> 00:00:36,020
+you through published studies,
+
+25
+00:00:36,040 --> 00:00:37,610
+which are all linked below.
+
+26
+00:00:38,200 --> 00:00:39,700
+So here's how caffeine works.
+
+27
+00:00:39,720 --> 00:00:41,720
+From the moment you wake up,
+
+28
+00:00:41,740 --> 00:00:43,060
+your body slowly builds a
+
+29
+00:00:43,080 --> 00:00:44,540
+chemical called adenosine,
+
+30
+00:00:44,560 --> 00:00:46,080
+and the more of it piles up,
+
+31
+00:00:46,100 --> 00:00:47,580
+the sleepier you feel,
+
+32
+00:00:47,600 --> 00:00:48,440
+so it's basically your
+
+33
+00:00:48,460 --> 00:00:49,690
+brain's tiredness meter.
+
+34
+00:00:50,080 --> 00:00:51,040
+Caffeine has almost the
+
+35
+00:00:51,060 --> 00:00:52,440
+same shape as adenosine,
+
+36
+00:00:52,460 --> 00:00:53,740
+so it slips into the same
+
+37
+00:00:53,760 --> 00:00:55,900
+receptors and blocks them,
+
+38
+00:00:55,920 --> 00:00:57,040
+which means your brain can't
+
+39
+00:00:57,060 --> 00:00:58,660
+read the tiredness signal,
+
+40
+00:00:58,680 --> 00:01:00,460
+and that's why you feel awake.
+
+41
+00:01:00,480 --> 00:01:01,020
+The thing is,
+
+42
+00:01:01,040 --> 00:01:02,600
+caffeine doesn't remove the tiredness,
+
+43
+00:01:02,620 --> 00:01:03,380
+it just hides it,
+
+44
+00:01:03,400 --> 00:01:05,640
+so adenosine is still sitting in there
+
+45
+00:01:05,660 --> 00:01:07,480
+waiting for caffeine to wear off,
+
+46
+00:01:07,500 --> 00:01:09,140
+which is a big part of why so many
+
+47
+00:01:09,160 --> 00:01:10,770
+people crash in the afternoon.
+
+48
+00:01:11,320 --> 00:01:11,540
+Now,
+
+49
+00:01:11,560 --> 00:01:13,660
+the jittery part comes from a second effect,
+
+50
+00:01:13,680 --> 00:01:15,100
+because caffeine also nudges
+
+51
+00:01:15,120 --> 00:01:16,530
+your body to release some
+
+52
+00:01:16,980 --> 00:01:18,720
+more adrenaline,
+
+53
+00:01:18,740 --> 00:01:19,900
+the same hormone behind your
+
+54
+00:01:19,920 --> 00:01:20,920
+fight-or-flight response,
+
+55
+00:01:20,940 --> 00:01:22,580
+and that's where the racing heart,
+
+56
+00:01:22,600 --> 00:01:25,180
+sweaty palms, restless feeling come from.
+
+57
+00:01:25,200 --> 00:01:27,440
+How strongly you feel it is partly genetic,
+
+58
+00:01:27,460 --> 00:01:28,940
+which matters way more
+
+59
+00:01:28,960 --> 00:01:30,020
+than most people think.
+
+60
+00:01:30,040 --> 00:01:31,730
+There's a gene called ADORA2A
+
+61
+00:01:32,160 --> 00:01:34,180
+that shapes your adenosine receptors,
+
+62
+00:01:34,200 --> 00:01:35,660
+and researchers have found that
+
+63
+00:01:35,680 --> 00:01:37,200
+people with certain versions of
+
+64
+00:01:37,220 --> 00:01:39,380
+it get noticeably more anxious
+
+65
+00:01:39,400 --> 00:01:41,200
+from the same dose of caffeine.
+
+66
+00:01:41,220 --> 00:01:44,250
+There's also a liver enzyme called CYP1A2
+
+67
+00:01:44,700 --> 00:01:46,760
+that decides how fast you clear caffeine,
+
+68
+00:01:46,780 --> 00:01:47,480
+and on average,
+
+69
+00:01:47,500 --> 00:01:49,440
+caffeine's half-life is around five hours.
+
+70
+00:01:49,460 --> 00:01:50,480
+So if you have a strong
+
+71
+00:01:50,500 --> 00:01:52,640
+coffee at 4:00 in the evening,
+
+72
+00:01:52,660 --> 00:01:53,840
+a good chunk of it is still
+
+73
+00:01:53,860 --> 00:01:55,210
+working on your brain at 9:00.
+
+74
+00:01:55,600 --> 00:01:57,360
+The dose matters a lot too,
+
+75
+00:01:57,380 --> 00:01:58,770
+because a big cafe
+
+76
+00:01:59,180 --> 00:02:01,540
+coffee can easily have two or three
+
+77
+00:02:01,560 --> 00:02:03,350
+times the caffeine of a small cup
+
+78
+00:02:03,720 --> 00:02:04,970
+you make at home.
+
+79
+00:02:05,480 --> 00:02:07,560
+Here's a clue I find really interesting.
+
+80
+00:02:07,580 --> 00:02:09,840
+People who drink tea all day rarely
+
+81
+00:02:09,860 --> 00:02:11,660
+describe that same edgy feeling,
+
+82
+00:02:11,680 --> 00:02:13,120
+and part of the reason is simply
+
+83
+00:02:13,140 --> 00:02:14,840
+that tea has less caffeine.
+
+84
+00:02:14,860 --> 00:02:16,160
+But tea also contains an
+
+85
+00:02:16,180 --> 00:02:18,050
+amino acid called L-theanine.
+
+86
+00:02:18,460 --> 00:02:19,600
+In small studies,
+
+87
+00:02:19,620 --> 00:02:20,900
+L-theanine on its own
+
+88
+00:02:20,920 --> 00:02:22,540
+increased alpha brain waves,
+
+89
+00:02:22,560 --> 00:02:23,480
+the one linked with a
+
+90
+00:02:23,500 --> 00:02:25,220
+relaxed but alert state.
+
+91
+00:02:25,240 --> 00:02:27,140
+And when researchers gave people
+
+92
+00:02:27,160 --> 00:02:29,000
+caffeine and L-theanine together,
+
+93
+00:02:29,020 --> 00:02:30,280
+they did better on attention
+
+94
+00:02:30,300 --> 00:02:32,070
+tasks and got distracted less
+
+95
+00:02:32,700 --> 00:02:34,080
+than with caffeine alone.
+
+96
+00:02:34,100 --> 00:02:35,780
+One study from 2008 even
+
+97
+00:02:35,800 --> 00:02:37,300
+found that L-theanine blunted
+
+98
+00:02:37,320 --> 00:02:38,600
+the rise of blood pressure
+
+99
+00:02:38,620 --> 00:02:39,790
+that caffeine causes.
+
+100
+00:02:40,400 --> 00:02:41,980
+I want to be honest about the limits here,
+
+101
+00:02:42,000 --> 00:02:43,770
+because these studies are small studies,
+
+102
+00:02:44,200 --> 00:02:46,240
+mostly in healthy young adults,
+
+103
+00:02:46,260 --> 00:02:47,140
+which I'm assuming most
+
+104
+00:02:47,160 --> 00:02:48,170
+of this population is.
+
+105
+00:02:48,580 --> 00:02:49,700
+So it's a promising
+
+106
+00:02:49,720 --> 00:02:51,260
+pairing and not a miracle,
+
+107
+00:02:51,280 --> 00:02:53,180
+but it does explain why a cup of tea
+
+108
+00:02:53,200 --> 00:02:55,860
+feels so different from espresso.
+
+109
+00:02:55,880 --> 00:02:57,420
+So if caffeine leaves you jittery,
+
+110
+00:02:57,440 --> 00:02:58,880
+here's what I would actually do,
+
+111
+00:02:58,900 --> 00:03:00,440
+starting with the free stuff.
+
+112
+00:03:00,460 --> 00:03:00,720
+First,
+
+113
+00:03:00,740 --> 00:03:03,120
+take a smaller dose than you think you need,
+
+114
+00:03:03,140 --> 00:03:04,460
+because most of the jitters come
+
+115
+00:03:04,480 --> 00:03:06,170
+from taking too much at once.
+
+116
+00:03:06,620 --> 00:03:08,980
+Second, keep your last caffeine at least
+
+117
+00:03:09,000 --> 00:03:11,200
+eight hours before bed so it isn't
+
+118
+00:03:11,220 --> 00:03:13,220
+quietly ruining the sleep that's
+
+119
+00:03:13,240 --> 00:03:15,180
+supposed to give you energy tomorrow.
+
+120
+00:03:15,200 --> 00:03:15,610
+Third,
+
+121
+00:03:16,040 --> 00:03:17,100
+have it with food and a
+
+122
+00:03:17,120 --> 00:03:18,180
+glass of water instead
+
+123
+00:03:18,200 --> 00:03:19,800
+of an empty stomach first
+
+124
+00:03:19,820 --> 00:03:20,550
+thing in the morning.
+
+125
+00:03:21,160 --> 00:03:21,650
+Fourth,
+
+126
+00:03:22,200 --> 00:03:24,220
+if you want, try L-theanine pairing.
+
+127
+00:03:24,240 --> 00:03:25,440
+The cheapest way is simply
+
+128
+00:03:25,460 --> 00:03:27,450
+swapping one of your coffees for
+
+129
+00:03:27,900 --> 00:03:28,370
+green tea.
+
+130
+00:03:28,940 --> 00:03:29,780
+And finally,
+
+131
+00:03:29,800 --> 00:03:33,100
+keep your total under about 400 milligrams,
+
+132
+00:03:33,120 --> 00:03:35,140
+which is the limit health authorities
+
+133
+00:03:35,160 --> 00:03:36,550
+give us for healthy adults, right?
+
+134
+00:03:37,000 --> 00:03:38,060
+So if you are pregnant,
+
+135
+00:03:38,080 --> 00:03:39,140
+have a heart condition,
+
+136
+00:03:39,160 --> 00:03:40,320
+or take regular medication,
+
+137
+00:03:40,340 --> 00:03:41,480
+please talk to your doctor before
+
+138
+00:03:41,500 --> 00:03:43,760
+trying anything that I've said here.
+
+139
+00:03:43,780 --> 00:03:44,090
+Okay,
+
+140
+00:03:44,480 --> 00:03:45,550
+founder hat on,
+
+141
+00:03:45,940 --> 00:03:47,190
+and for 30 seconds,
+
+142
+00:03:47,860 --> 00:03:49,440
+this research is the reason I built
+
+143
+00:03:49,460 --> 00:03:51,580
+Smart Caffeine around this exact pairing.
+
+144
+00:03:51,600 --> 00:03:52,800
+So each sachet has 80
+
+145
+00:03:52,820 --> 00:03:54,700
+milligrams of caffeine and 160
+
+146
+00:03:54,720 --> 00:03:56,540
+milligrams of L-theanine that
+
+147
+00:03:56,560 --> 00:03:58,560
+melts on your tongue in seconds.
+
+148
+00:03:58,580 --> 00:04:00,440
+It's made in a GMP-certified facility,
+
+149
+00:04:00,460 --> 00:04:01,320
+and I'm not gonna tell you
+
+150
+00:04:01,340 --> 00:04:02,580
+it'll change your life,
+
+151
+00:04:02,600 --> 00:04:03,880
+but if you like the idea of this
+
+152
+00:04:03,900 --> 00:04:06,180
+combination without brewing tea every time,
+
+153
+00:04:06,200 --> 00:04:08,150
+the link is in the description below.
+
+154
+00:04:08,580 --> 00:04:10,140
+And if you want to see whether any
+
+155
+00:04:10,160 --> 00:04:11,760
+of this actually changes your focus,
+
+156
+00:04:11,780 --> 00:04:12,680
+there's a 60-second
+
+157
+00:04:12,700 --> 00:04:14,070
+attention test linked below.
+
+158
+00:04:14,660 --> 00:04:16,580
+So take it once this week
+
+159
+00:04:16,600 --> 00:04:17,960
+before you change anything,
+
+160
+00:04:17,980 --> 00:04:19,780
+and once again after.
+
+161
+00:04:19,800 --> 00:04:21,559
+Tell me in the comments what moved.
+
+162
+00:04:21,579 --> 00:04:22,810
+I'll see you in the next one.
