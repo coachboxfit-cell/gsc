@@ -12,7 +12,7 @@ About 6.5 min (~1,100 words). Before each take say: "Section N, take N", then cl
 Maine ₹10,000 sirf AI tokens pe uda diye. Kyun? Kyunki mujhe ek question ka answer chahiye tha. Padhai shuru karne se pehle aisa kya karein ki next 4 ghante focus na toote?  
 Maine AI ko poora internet chhanwa diya. Research papers, Harvard, Stanford, toppers ke videos, Reddit threads, sab kuch. Hazaaron pages.  
 Aur jo nikla, woh sirf 5 minute ka routine hai. Bas 5 minute, padhai se pehle.  
-Aur usmein ek step aisa hai jo sunke tum bologe, "Bhai, pagal ho gaya hai kya?" Tumhe deewar ko dekhna hai. Seriously.  
+Aur usmein ek step aisa hai jo pehli baar mein bilkul ulta lagega. Tumhe deewar ko dekhna hai. Seriously.  
 Toh chalo, ek ek step karke dekhte hain.
 
 ---
@@ -32,7 +32,7 @@ Isliye focus padhai ke beech mein nahi banta. Focus padhai se pehle set hota hai
 ## SECTION 4: STEP 1 — PHONE OUT (30 SECONDS)
 Step 1, aur yeh sabse important hai. Phone silent pe, ulta karke desk pe rakhna enough nahi hai. Usko doosre room mein rakho.  
 Ek study mein pata chala ki sirf notification aana, even if you don't check it, itna kaafi tha ki log attention test mein zyaada mistakes karne lage. Matlab buzz hua, aur brain ka ek part wahan chala gaya.  
-Bonus trick: phone ki screen black and white kar do. Settings mein "grayscale" option hota hai. Ek study mein students ne yeh kiya, aur unka screen time roz around 38 minute kam ho gaya. Instagram colourful na ho, toh utna maza hi nahi aata.
+Bonus trick: phone ki screen black and white kar do. Settings mein "grayscale" option hota hai. Ek study mein students ne yeh kiya, aur unka screen time roz around 38 minute kam ho gaya. Jab app colourful nahi hota, toh usmein woh pull nahi rehta.
 
 ---
 
@@ -46,12 +46,12 @@ Research mein pata chala ki jab log apne pending kaam ka clear plan bana lete ha
 ## SECTION 6: STEP 3 — TARGET AUR IF-THEN RULE (1 MINUTE)
 Step 3. Usi page pe likho ki aaj ke session mein exactly kya khatam karna hai. Be realistic. Ek chapter, 10 questions, jo bhi ho. Clear target hoga toh brain ko pata hoga ki finish line kahan hai.  
 Aur saath mein ek "if-then" rule likh do. Jaise: "If I open Instagram, toh turant band karke ek question solve karunga."  
-Sounds silly, par research mein yeh if-then plans kaafi strongly kaam karte hain, kyunki decision pehle se ho chuka hota hai. Jab distraction aayega, tumhe sochna nahi padega.
+Simple lagta hai, par research mein yeh if-then plans kaafi strongly kaam karte hain, kyunki decision pehle se ho chuka hota hai. Jab distraction aayega, tumhe sochna nahi padega.
 
 ---
 
 ## SECTION 7: STEP 4 — THE WALL HACK (2 MINUTES)
-Step 4, aur yeh hai woh crazy wala. Timer lagao, deewar ke saamne baitho, aur bas deewar ko dekho. No music, no phone, nothing.  
+Step 4, aur yeh woh step hai jo sabse ajeeb lagta hai. Timer lagao, deewar ke saamne baitho, aur bas deewar ko dekho. No music, no phone, nothing.  
 Ab yeh suno. Ek research mein logon ko 15 minute ek empty room mein akele bithaya gaya, saath mein ek button jo halka sa electric shock deta tha. Aur 67 percent men ne bore hone ke bajaye khud ko shock dena choose kiya. Humara brain boredom se itna darta hai.  
 Deewar ko dekhke tum brain ko sikha rahe ho ki bore hona normal hai, koi emergency nahi hai. Aur deewar ke baad padhai utni boring nahi lagti.  
 Par main tumse jhooth nahi bolunga. Wall staring pe direct koi study abhi tak nahi hui hai. Yeh idea internet pe viral hua hai, aur ek expert jo boredom pe research karte hain, unka kehna hai ki yeh help kar sakta hai, but only if you do it regularly. Toh 2 minute se start karo, aur dheere dheere 10 tak le jao.
@@ -75,11 +75,11 @@ Aur haan, neend compromise mat karo. Raat bhar jaag ke jo padha, uska aadha toh 
 
 ---
 
-## SECTION 10: FOUNDER SEGMENT (SPONSORED)
-Chalo, 30 second ke liye founder wali topi pehen leta hoon.  
-Smart Caffeine ek sachet hai jismein 80 milligram caffeine aur 160 milligram L-theanine hai. L-theanine ek amino acid hai jo naturally chai mein milta hai. Yeh tongue pe kuch hi seconds mein melt ho jaata hai, aur GMP-certified facility mein banta hai.  
-Yeh un dino ke liye hai jab padhai ya kaam ke liye thodi extra help chahiye. Par yeh upar wale routine ko replace nahi kar sakta, aur poor sleep, low iron ya apnea bhi fix nahi kar sakta. Koi bhi caffeine ho, din ke pehle half mein lo, taaki raat ki neend kharab na ho.  
-Try karna hai toh link description mein hai.
+## SECTION 10: FOUNDER NOTE (SPONSORED)
+Ek short note, as a founder. Shuru mein maine bataya tha ki main Smart Caffeine banata hoon, toh yeh part usi ke baare mein hai.  
+Smart Caffeine ek sachet hai, jismein 80 milligram caffeine aur 160 milligram L-theanine hai. L-theanine ek amino acid hai jo naturally chai mein milta hai. Yeh tongue pe kuch seconds mein melt ho jaata hai, aur ek GMP-certified facility mein banta hai.  
+Isko routine ka replacement mat samjho. Yeh un dino ke liye hai jab thoda extra support chahiye. Aur yeh poor sleep, low iron ya apnea fix nahi kar sakta. Caffeine koi bhi ho, din ke pehle half mein lo, taaki raat ki neend pe asar na pade.  
+Agar try karna chaho, link description mein hai.
 
 ---
 
