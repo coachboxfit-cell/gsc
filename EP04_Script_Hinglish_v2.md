@@ -23,11 +23,11 @@ Johns Hopkins mein ek study hui thi. Baasath healthy log teen raat ek lab mein s
 
 Ab guess karo, kaun zyaada bura feel kar raha tha? Jinko baar baar jagaya gaya. Doosri raat ke baad unka positive mood lagbhag ikattees percent gir gaya. Der se sone walon ka sirf baarah percent.
 
-Kyun? Kyunki deep sleep, jo sabse zyaada recharge karti hai, raat ke pehle hisse mein aati hai, aur woh tab aati hai jab neend bina toote chalti hai. Har baar jab aap jaagte ho, woh chain toot jaati hai.
+Kyun? Kyunki sabse zyaada recharge karne wali deep sleep tabhi aati hai jab neend bina toote chalti hai.
 
 Toh garam kamra, kharraate lene wala partner, ya raat do baje phone ka buzz, yeh sab clock se zyaada nuksaan kar sakte hain.
 
-Haan, yeh chhoti study thi, aur isne mood naapa tha, focus nahi. Par isse samajh aata hai ki wahi aath ghante har raat alag kyun lagte hain.
+Haan, yeh chhoti study thi, aur isne mood naapa tha, focus nahi. Par point clear hai.
 
 ---
 
@@ -35,9 +35,9 @@ Haan, yeh chhoti study thi, aur isne mood naapa tha, focus nahi. Par isse samajh
 
 Doosri cheez: aap kab sote ho.
 
-Body clock ko sirf yeh nahi dikhta ki aap kitna soye, yeh bhi dikhta hai ki kab soye. Munich ke researchers isko "social jet lag" bolte hain. Matlab weekdays pe aap gyaarah baje sote ho, aur weekend pe do teen baje. Unke surveys mein jinka yeh gap zyaada tha, unki neend bhi kharab thi aur woh overall kam achha feel karte the.
+Body clock ke liye timing bhi matter karti hai. Munich ke researchers isko "social jet lag" bolte hain. Matlab weekdays pe aap gyaarah baje sote ho, aur weekend pe do teen baje. Unke surveys mein jinka yeh gap zyaada tha, unki neend bhi kharab thi aur woh overall kam achha feel karte the.
 
-Wake-up time ki baat maine pichhle episode mein ki thi. Par late night bhi matter karti hai. Saturday raat teen baje soye, toh Sunday gyaarah baje tak sone se bhi clock wapas set nahi hoti.
+Saturday raat teen baje soye, toh Sunday gyaarah baje tak sone se bhi clock wapas set nahi hoti.
 
 Aur ek cheez hai jise sleep inertia bolte hain. Woh bhaari, dhundhla feeling jo alarm ke turant baad hota hai. 2006 ki ek chhoti study mein, log uthne ke pehle kuch minute mein simple maths mein usse bhi zyaada galti kar rahe the, jitni ek poora din bina soye karte.
 
@@ -51,11 +51,11 @@ Teesri cheez: sone se pehle ke aakhri do ghante.
 
 Harvard ki ek study mein logon ne sone se pehle chaar ghante iPad pe padha. Printed book ke comparison mein unhe neend aane mein lagbhag das minute zyaada lage, melatonin kam bana, aur agli subah woh kam alert the.
 
-Ab honestly, woh ek lab tha, ghanton tak bright screen thi. Aapka phone shayad itna asar nahi karta. Toh main bas itna bolunga: aakhri ghante mein screen aur lights thodi dim kar do.
+Honestly, woh lab mein ghanton ki bright screen thi, phone shayad itna asar nahi karta. Phir bhi, aakhri ghante mein screen aur lights dim kar do.
 
 Alcohol thoda chalak hai. Bees studies ke ek review mein mila ki alcohol se neend jaldi aati hai, par raat ka doosra hissa kharab ho jaata hai. Isliye do drinks ke baad poori raat soke bhi neend "patli" lagti hai.
 
-Aur late raat bhaari khaana? Iska evidence sabse kamzor hai, zyaadatar chhoti studies, jaise Brazil ki ek study. Par thoda jaldi khaana khaake dekhna ek easy test hai.
+Late raat bhaari khaane ka evidence sabse kamzor hai, par jaldi khaana khaake dekhna ek easy test hai.
 
 ---
 
@@ -71,7 +71,7 @@ Toh agar thakaan kuch hafton se lagbhag roz hai, doctor se blood tests ke baare 
 
 Aur agar koi bole ki aap zor se kharraate lete ho, ya neend mein aapki saans rukti hai, toh doctor ko zaroor batao. Yeh sleep apnea ke signs ho sakte hain. 2019 ke ek estimate ke hisaab se duniya mein lagbhag sau crore adults ko yeh hai.
 
-Aur agar thakaan ke saath hafton se mann bhi down hai, toh woh bhi doctor ko batao, kyunki mood aur energy ka bahut gehra connection hai.
+Aur agar hafton se mann bhi down hai, toh woh bhi batao. Mood aur energy ka gehra connection hai.
 
 ---
 
