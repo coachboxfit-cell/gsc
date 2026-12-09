@@ -35,9 +35,7 @@ Haan, yeh chhoti study thi, aur isne mood naapa tha, focus nahi. Par point clear
 
 Doosri cheez: aap kab sote ho.
 
-Body clock ke liye timing bhi matter karti hai. Munich ke researchers isko "social jet lag" bolte hain. Matlab weekdays pe aap gyaarah baje sote ho, aur weekend pe do teen baje. Unke surveys mein jinka yeh gap zyaada tha, unki neend bhi kharab thi aur woh overall kam achha feel karte the.
-
-Saturday raat teen baje soye, toh Sunday gyaarah baje tak sone se bhi clock wapas set nahi hoti.
+Body clock ke liye timing bhi matter karti hai. Munich ke researchers isko "social jet lag" bolte hain. Matlab weekdays pe aap gyaarah baje sote ho, aur weekend pe do teen baje. Unke surveys mein jinka yeh gap zyaada tha, unki neend bhi kharab thi aur woh overall kam achha feel karte the. Simple example: Saturday raat teen baje soye, toh Sunday gyaarah baje tak sone se bhi clock wapas set nahi hoti.
 
 Aur ek cheez hai jise sleep inertia bolte hain. Woh bhaari, dhundhla feeling jo alarm ke turant baad hota hai. 2006 ki ek chhoti study mein, log uthne ke pehle kuch minute mein simple maths mein usse bhi zyaada galti kar rahe the, jitni ek poora din bina soye karte.
 
