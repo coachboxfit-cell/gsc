@@ -10,15 +10,15 @@ About 6.5 min (~1,100 words). Before each take say: "Section N, take N", then cl
 
 ## SECTION 1: HOOK
 Maine ₹10,000 sirf AI tokens pe uda diye. Kyun? Kyunki mujhe ek question ka answer chahiye tha. Padhai shuru karne se pehle aisa kya karein ki next 4 ghante focus na toote?  
-Maine AI ko poora internet chhanwa diya. Research papers, Harvard, Stanford, toppers ke videos, Reddit threads, sab kuch. Hazaaron pages.  
+Maine AI se poora internet scan karwaya. Research papers, Harvard, Stanford, toppers ke videos, Reddit threads, sab kuch. Hazaaron pages.  
 Aur jo nikla, woh sirf 5 minute ka routine hai. Bas 5 minute, padhai se pehle.  
-Aur usmein ek step aisa hai jo pehli baar mein bilkul ulta lagega. Tumhe deewar ko dekhna hai. Seriously.  
+Aur usmein ek step aisa hai jo pehli baar sunke ajeeb lagega. Tumhe deewar ko dekhna hai. Seriously.  
 Toh chalo, ek ek step karke dekhte hain.
 
 ---
 
 ## SECTION 2: DISCLOSURE
-Pehle ek baat clear kar doon. Main Rahul, maine Smart Caffeine start kiya hai, jo ek focus supplement hai, toh is topic pe main fully neutral nahi hoon. Aur main doctor bhi nahi hoon. Main bas research ko simple language mein explain kar raha hoon, saari studies ke links description mein hain.
+Pehle ek baat clear kar doon. Main Rahul Kaul, Smart Caffeine ka founder hoon, jo ek focus supplement hai, toh is topic pe main fully neutral nahi hoon. Aur main doctor bhi nahi hoon. Main bas research ko simple language mein explain kar raha hoon, saari studies ke links description mein hain.
 
 ---
 
@@ -30,9 +30,9 @@ Isliye focus padhai ke beech mein nahi banta. Focus padhai se pehle set hota hai
 ---
 
 ## SECTION 4: STEP 1 — PHONE OUT (30 SECONDS)
-Step 1, aur yeh sabse important hai. Phone silent pe, ulta karke desk pe rakhna enough nahi hai. Usko doosre room mein rakho.  
-Ek study mein pata chala ki sirf notification aana, even if you don't check it, itna kaafi tha ki log attention test mein zyaada mistakes karne lage. Matlab buzz hua, aur brain ka ek part wahan chala gaya.  
-Bonus trick: phone ki screen black and white kar do. Settings mein "grayscale" option hota hai. Ek study mein students ne yeh kiya, aur unka screen time roz around 38 minute kam ho gaya. Jab app colourful nahi hota, toh usmein woh pull nahi rehta.
+Step 1, aur yeh sabse important hai. Phone ko silent karke, face down desk pe rakhna enough nahi hai. Usko doosre room mein rakho.  
+Ek study mein pata chala ki sirf notification aana, even if you don't check it, itna kaafi tha ki log attention test mein zyaada mistakes karne lage. Matlab phone vibrate hua, aur attention ka ek hissa wahin chala gaya.  
+Bonus trick: phone ki screen black and white kar do. Settings mein "grayscale" option hota hai. Ek study mein students ne yeh kiya, aur unka screen time roz around 38 minute kam ho gaya. Jab apps colourful nahi hote, toh woh utne addictive nahi lagte.
 
 ---
 
@@ -46,7 +46,7 @@ Research mein pata chala ki jab log apne pending kaam ka clear plan bana lete ha
 ## SECTION 6: STEP 3 — TARGET AUR IF-THEN RULE (1 MINUTE)
 Step 3. Usi page pe likho ki aaj ke session mein exactly kya khatam karna hai. Be realistic. Ek chapter, 10 questions, jo bhi ho. Clear target hoga toh brain ko pata hoga ki finish line kahan hai.  
 Aur saath mein ek "if-then" rule likh do. Jaise: "If I open Instagram, toh turant band karke ek question solve karunga."  
-Simple lagta hai, par research mein yeh if-then plans kaafi strongly kaam karte hain, kyunki decision pehle se ho chuka hota hai. Jab distraction aayega, tumhe sochna nahi padega.
+Simple lagta hai, par research mein yeh if-then plans consistently kaam karte hain, kyunki decision pehle se ho chuka hota hai. Jab distraction aayega, tumhe sochna nahi padega.
 
 ---
 
@@ -60,23 +60,23 @@ Par main tumse jhooth nahi bolunga. Wall staring pe direct koi study abhi tak na
 
 ## SECTION 8: STEP 5 — DESK SETUP (30 SECONDS)
 Last step. Desk pe sirf ek subject ki cheezein. Baaki sab hatao. Paani ki bottle rakho, taaki uthne ka bahana na mile.  
-Music chahiye toh bina lyrics wala lagao. Lyrics aur padhai, dono words wale kaam hain, dono clash karte hain.  
+Music chahiye toh bina lyrics wala lagao. Kyunki lyrics sunna aur padhna, dono mein brain ko words process karne padte hain, aur dono clash karte hain.  
 Aur yaad rakho, ek time pe sirf ek kaam. Lecture bhi sun rahe ho aur WhatsApp bhi dekh rahe ho, woh multitasking nahi, switching hai. Stanford ki ek study mein jo log bahut zyaada multitask karte the, woh distractions ignore karne mein actually worse nikle.  
-Mere saath gym mein yeh hota hai. Jab main sirf workout pe focused hota hoon, 1 ghanta kab nikal jaata hai pata hi nahi chalta. That's flow. Aur flow tabhi aata hai jab tum ek hi cheez mein poori tarah ho.
+Mere saath gym mein yeh hota hai. Jab main sirf workout pe focused hota hoon, 1 ghanta kab nikal jaata hai pata hi nahi chalta. That's flow. Aur flow tabhi aata hai jab tumhara poora attention ek hi cheez pe ho.
 
 ---
 
-## SECTION 9: 4 GHANTE KAISE CHALAYE
-Ab 5 minute ho gaye, routine done. Par 4 ghante ek saath mat baitho.  
+## SECTION 9: NEXT 4 HOURS
+Ab 5 minute ho gaye, routine done. Par 4 ghante lagataar mat baitho.  
 40 minute padho, phir 10 minute break. Aur break mein reels mat kholo, warna wapas aana mushkil hoga. Window ke bahar dekho, ya koi plant. Ek study mein sirf 40 second greenery dekhne ke baad log attention task mein kam mistakes kar rahe the.  
-Padhte waqt baar baar padhna aur highlight karna chhodo. Research mein yeh sabse weak methods mein aate hain. Ek page padho, book band karo, copy mein likho jitna yaad hai, phir check karo.  
+Aur revise karne ka tarika badlo. Same page baar baar padhna aur highlight karna chhodo. Research mein yeh sabse weak methods mein aate hain. Ek page padho, book band karo, copy mein likho jitna yaad hai, phir check karo.  
 Aur session khatam hone ke baad, 10 minute aankhein band karke chup chaap baith jao, phone nahi. Research ke hisaab se isse jo abhi padha woh better yaad rehta hai.  
-Aur haan, neend compromise mat karo. Raat bhar jaag ke jo padha, uska aadha toh next day yaad hi nahi rehta.
+Aur haan, neend compromise mat karo. Raat bhar jaag ke jo padha, uska bada hissa next day yaad hi nahi rehta.
 
 ---
 
 ## SECTION 10: FOUNDER NOTE (SPONSORED)
-Ek short note, as a founder. Shuru mein maine bataya tha ki main Smart Caffeine banata hoon, toh yeh part usi ke baare mein hai.  
+Ek short note, as a founder. Shuru mein maine bataya tha ki main Smart Caffeine ka founder hoon, toh yeh part usi ke baare mein hai.  
 Smart Caffeine ek sachet hai, jismein 80 milligram caffeine aur 160 milligram L-theanine hai. L-theanine ek amino acid hai jo naturally chai mein milta hai. Yeh tongue pe kuch seconds mein melt ho jaata hai, aur ek GMP-certified facility mein banta hai.  
 Isko routine ka replacement mat samjho. Yeh un dino ke liye hai jab thoda extra support chahiye. Aur yeh poor sleep, low iron ya apnea fix nahi kar sakta. Caffeine koi bhi ho, din ke pehle half mein lo, taaki raat ki neend pe asar na pade.  
 Agar try karna chaho, link description mein hai.
@@ -85,7 +85,7 @@ Agar try karna chaho, link description mein hai.
 
 ## SECTION 11: OUTRO
 Toh recap. Phone out. Brain dump. Target aur if-then rule. 2 minute deewar. Clean desk. Bas 5 minute.  
-Is week 7 din yeh try karo, aur Day 7 pe comments mein aake batao ki kya change hua. Aur agar tumhara koi dost hai jo har 5 minute mein phone uthata hai, usko yeh video bhej do. See you in the next episode.
+Next 7 din yeh try karo, aur Day 7 pe comments mein batao ki kya change hua. Aur agar tumhara koi dost hai jo har 5 minute mein phone uthata hai, usko yeh video bhej do. See you in the next episode.
 
 ---
 
