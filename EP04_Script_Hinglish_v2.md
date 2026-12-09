@@ -51,7 +51,7 @@ Harvard ki ek study mein logon ne sone se pehle chaar ghante iPad pe padha. Prin
 
 Honestly, woh lab mein ghanton ki bright screen thi, phone shayad itna asar nahi karta. Phir bhi, aakhri ghante mein screen aur lights dim kar do.
 
-Alcohol thoda chalak hai. Bees studies ke ek review mein mila ki alcohol se neend jaldi aati hai, par raat ka doosra hissa kharab ho jaata hai. Isliye do drinks ke baad poori raat soke bhi neend "patli" lagti hai.
+Alcohol thoda chalak hai. Bees studies ke ek review mein mila ki alcohol se neend jaldi aati hai, par raat ka doosra hissa kharab ho jaata hai. Isliye do drinks ke baad poori raat soke bhi subah fresh feel nahi hota, kyunki neend ki quality kharab ho jaati hai.
 
 Late raat bhaari khaane ka evidence sabse kamzor hai, par jaldi khaana khaake dekhna ek easy test hai.
 
