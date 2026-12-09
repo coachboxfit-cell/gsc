@@ -1,18 +1,19 @@
-# EP05: Focus Hacks — 10 minute deewar ko dekho, padhai mein mann lagega?
+# EP05: The 5-Minute Focus Hack — padhai se pehle yeh karo
 About 6.5 min (~1,100 words). Before each take say: "Section N, take N", then clap.  
 **Title options (pick one):**  
-1. **Focus Hacks: 10 Minute Deewar Dekho, Padhai Mein Mann Lagega** ← my pick  
-2. The 10-Minute Wall Hack + 5 Focus Hacks That Actually Work  
-3. Focus Hacks for Students: Padhai Mein Baar Baar Distract Hote Ho?  
-**Thumbnail text:** "STARE AT A WALL?" (keep it off Rahul's face)
+1. **5-Minute Focus Hack: Padhai Se Pehle Yeh Karo, 4 Ghante Focus** ← my pick  
+2. I Spent ₹10,000 on AI to Find the Best Focus Hacks  
+3. Focus Hacks: Padhai Se Pehle Ke 5 Minute Sab Badal Denge  
+**Thumbnail text:** "₹10,000 FOCUS HACK" (keep it off Rahul's face)
 
 ---
 
 ## SECTION 1: HOOK
-Ek kaam karo. Kal padhai start karne se pehle, phone doosre room mein rakho… aur 10 minute tak bas deewar ko dekho. No music, no phone, nothing.  
-Sounds crazy, right? Ab yeh suno. Ek research mein logon ko 15 minute ek empty room mein akele bithaya gaya. Saath mein ek button tha jo unhe halka sa electric shock deta tha. Aur 67 percent men ne, 15 minute bore hone ke bajaye, khud ko shock dena choose kiya.  
-Socho. Humara brain boredom se itna darta hai. Aur honestly, yahi reason hai ki tum padhai pe focus nahi kar paate.  
-Toh aaj main tumhe bataunga ki yeh wall hack actually kya karta hai, kya nahi karta, aur saath mein 5 aur focus hacks jo research mein sach mein kaam karte hain.
+Maine ₹10,000 sirf AI tokens pe uda diye. Kyun? Kyunki mujhe ek question ka answer chahiye tha. Padhai shuru karne se pehle aisa kya karein ki next 4 ghante focus na toote?  
+Maine AI ko poora internet chhanwa diya. Research papers, Harvard, Stanford, toppers ke videos, Reddit threads, sab kuch. Hazaaron pages.  
+Aur jo nikla, woh sirf 5 minute ka routine hai. Bas 5 minute, padhai se pehle.  
+Aur usmein ek step aisa hai jo sunke tum bologe, "Bhai, pagal ho gaya hai kya?" Tumhe deewar ko dekhna hai. Seriously.  
+Toh chalo, ek ek step karke dekhte hain.
 
 ---
 
@@ -21,70 +22,80 @@ Pehle ek baat clear kar doon. Main Rahul, maine Smart Caffeine start kiya hai, j
 
 ---
 
-## SECTION 3: HACK 1 — THE WALL HACK
-Dekho, pehle ek cheez samjho. Agar padhte time tumhara mind wander karta hai, toh tum akele nahi ho. Harvard ki ek study mein 2,250 logon ko track kiya gaya, aur pata chala ki humara mind around 47 percent time kuch aur hi soch raha hota hai. Almost half the day. Toh khud ko blame mat karo. That's just how the human brain works.  
-Ab problem kya hai? Phone pe har 2 second mein kuch naya aata hai. Reel, notification, game. Brain ko habit ho jaati hai ki bore hote hi kuch naya milega. Phir jab tum physics ka chapter kholte ho, toh woh chapter compete hi nahi kar sakta. Woh har baar haarega.  
-Yahan aata hai wall hack. Jab tum 10 minute deewar ko dekhte ho, tum apne brain ko sikha rahe ho ki bore hona normal hai, koi emergency nahi hai. Aur deewar ke baad padhai utni boring nahi lagti.  
-Ab main tumse jhooth nahi bolunga. Wall staring pe direct koi study abhi tak nahi hui hai. Yeh idea internet pe viral hua hai. Ek expert jo boredom pe research karte hain, unka kehna hai ki yeh help kar sakta hai, but only if you do it regularly.  
-Par ek related cheez pe solid research hai. Padhne ke turant baad agar 10 minute aankhein band karke chup chaap baith jao, phone nahi uthao, toh jo abhi padha woh better yaad rehta hai. Toh isko do baar karo: padhai se pehle 10 minute, aur padhai ke baad 10 minute.  
-Kaise karna hai? Timer lagao, deewar ke saamne baitho, and that's it. Mind idhar udhar jayega, jaane do. Pehle din 10 minute 1 ghante jaise lagenge. Day 3 tak easy ho jayega.
+## SECTION 3: PEHLE YEH SAMJHO
+Ek cheez pehle samjho. Agar padhte time tumhara mind wander karta hai, toh tum akele nahi ho. Harvard ki ek study mein 2,250 logon ko track kiya gaya, aur pata chala ki humara mind around 47 percent time kuch aur hi soch raha hota hai. Almost half the day. Toh khud ko blame mat karo. That's just how the human brain works.  
+Problem yeh hai ki phone pe har 2 second mein kuch naya aata hai. Reel, notification, game. Brain ko habit ho jaati hai ki bore hote hi kuch naya milega. Phir jab tum physics ka chapter kholte ho, toh woh chapter compete hi nahi kar sakta.  
+Isliye focus padhai ke beech mein nahi banta. Focus padhai se pehle set hota hai. Toh yeh raha 5-minute routine.
 
 ---
 
-## SECTION 4: HACK 2 — PHONE OUT OF THE ROOM
-Hack number 2, aur yeh sabse important hai. Phone silent pe, ulta karke desk pe rakhna enough nahi hai. Usko doosre room mein rakho.  
+## SECTION 4: STEP 1 — PHONE OUT (30 SECONDS)
+Step 1, aur yeh sabse important hai. Phone silent pe, ulta karke desk pe rakhna enough nahi hai. Usko doosre room mein rakho.  
 Ek study mein pata chala ki sirf notification aana, even if you don't check it, itna kaafi tha ki log attention test mein zyaada mistakes karne lage. Matlab buzz hua, aur brain ka ek part wahan chala gaya.  
-Aur ek simple trick: apne phone ki screen black and white kar do. Settings mein "grayscale" option hota hai. Ek study mein students ne yeh kiya, aur unka screen time roz around 38 minute kam ho gaya. Instagram colourful na ho, toh utna maza hi nahi aata.
+Bonus trick: phone ki screen black and white kar do. Settings mein "grayscale" option hota hai. Ek study mein students ne yeh kiya, aur unka screen time roz around 38 minute kam ho gaya. Instagram colourful na ho, toh utna maza hi nahi aata.
 
 ---
 
-## SECTION 5: HACK 3 — BRAIN DUMP AUR DAY PLAN
-Hack number 3. Kabhi aisa hua hai ki padh rahe ho aur beech mein yaad aata hai, "arre, woh form bharna hai", "mummy ne sabzi laane ko bola tha"? Yeh pending kaam dimaag mein ghoomte rehte hain.  
-Solution: padhai se pehle ek page lo, aur jo bhi dimaag mein chal raha hai sab likh do. Aur saath mein likho kab karoge. "Form, 6 PM." Research mein pata chala ki jab log apne pending kaam ka clear plan bana lete hain, toh woh thoughts beech mein disturb karna kaafi kam kar dete hain.  
-Aur din start karte hi decide karo ki aaj shaam tak kitna khatam karna hai. Be realistic. Ek chapter, 10 questions, jo bhi ho. Deadline hogi toh kaam usmein fit ho jayega.  
-Saath mein ek "if-then" rule bana lo. Jaise: "If I open Instagram, toh turant band karke ek question solve karunga." Sounds silly, par research mein yeh if-then plans kaafi strongly kaam karte hain, kyunki decision pehle se ho chuka hota hai.
+## SECTION 5: STEP 2 — BRAIN DUMP (1 MINUTE)
+Step 2. Kabhi aisa hua hai ki padh rahe ho aur beech mein yaad aata hai, "arre, woh form bharna hai", "mummy ne sabzi laane ko bola tha"? Yeh pending kaam dimaag mein ghoomte rehte hain.  
+Toh padhai se pehle ek page lo, aur jo bhi dimaag mein chal raha hai sab likh do. Aur saath mein likho kab karoge. "Form, 6 PM."  
+Research mein pata chala ki jab log apne pending kaam ka clear plan bana lete hain, toh woh thoughts beech mein disturb karna kaafi kam kar dete hain. Dimaag ko bas itna chahiye ki "haan, yeh note ho gaya."
 
 ---
 
-## SECTION 6: HACK 4 — ONE THING AT A TIME
-Hack number 4: ek time pe sirf ek kaam.  
-Tum sochte ho ki lecture bhi sun raha hoon, WhatsApp bhi dekh raha hoon, multitasking ho rahi hai. Bhai, woh multitasking nahi hai, woh switching hai. Stanford ki ek study mein jo log bahut zyaada multitask karte the, woh distractions ignore karne mein actually worse nikle.  
-Mere saath gym mein yeh hota hai. Jab main sirf workout pe focused hota hoon, 1 ghanta kab nikal jaata hai pata hi nahi chalta. Isko bolte hain flow. Aur flow tabhi aata hai jab tum ek hi cheez mein poori tarah ho.  
-Toh chhote sessions banao. 40 minute sirf ek subject, phir 10 minute ka break. Aur break mein reels mat kholo, warna wapas aana mushkil hoga. Window ke bahar dekho, ya koi plant. Ek study mein sirf 40 second greenery dekhne ke baad log attention task mein kam mistakes kar rahe the.  
-Aur music chahiye toh bina lyrics wala lagao. Lyrics aur padhai, dono words wale kaam hain, dono clash karte hain.
+## SECTION 6: STEP 3 — TARGET AUR IF-THEN RULE (1 MINUTE)
+Step 3. Usi page pe likho ki aaj ke session mein exactly kya khatam karna hai. Be realistic. Ek chapter, 10 questions, jo bhi ho. Clear target hoga toh brain ko pata hoga ki finish line kahan hai.  
+Aur saath mein ek "if-then" rule likh do. Jaise: "If I open Instagram, toh turant band karke ek question solve karunga."  
+Sounds silly, par research mein yeh if-then plans kaafi strongly kaam karte hain, kyunki decision pehle se ho chuka hota hai. Jab distraction aayega, tumhe sochna nahi padega.
 
 ---
 
-## SECTION 7: HACK 5 — PADHNE KA TARIKA BADLO
-Hack number 5, aur yeh bahut log miss karte hain. Kabhi kabhi problem focus ki nahi, padhne ke tarike ki hoti hai.  
-Baar baar padhna aur highlight karna achha feel hota hai, par research mein yeh sabse weak methods mein aate hain. Jo sabse effective hai, woh hai khud ko test karna.  
-Toh ek page padho, book band karo, aur copy mein likho jitna yaad hai. Phir check karo. Aur ek din mein sab ratne ke bajaye, wahi topic 2-3 din baad phir se revise karo.  
-Aur last cheez, neend compromise mat karo. Raat bhar jaag ke jo padha, uska aadha toh next day yaad hi nahi rehta.
+## SECTION 7: STEP 4 — THE WALL HACK (2 MINUTES)
+Step 4, aur yeh hai woh crazy wala. Timer lagao, deewar ke saamne baitho, aur bas deewar ko dekho. No music, no phone, nothing.  
+Ab yeh suno. Ek research mein logon ko 15 minute ek empty room mein akele bithaya gaya, saath mein ek button jo halka sa electric shock deta tha. Aur 67 percent men ne bore hone ke bajaye khud ko shock dena choose kiya. Humara brain boredom se itna darta hai.  
+Deewar ko dekhke tum brain ko sikha rahe ho ki bore hona normal hai, koi emergency nahi hai. Aur deewar ke baad padhai utni boring nahi lagti.  
+Par main tumse jhooth nahi bolunga. Wall staring pe direct koi study abhi tak nahi hui hai. Yeh idea internet pe viral hua hai, aur ek expert jo boredom pe research karte hain, unka kehna hai ki yeh help kar sakta hai, but only if you do it regularly. Toh 2 minute se start karo, aur dheere dheere 10 tak le jao.
 
 ---
 
-## SECTION 8: FOUNDER SEGMENT (SPONSORED)
+## SECTION 8: STEP 5 — DESK SETUP (30 SECONDS)
+Last step. Desk pe sirf ek subject ki cheezein. Baaki sab hatao. Paani ki bottle rakho, taaki uthne ka bahana na mile.  
+Music chahiye toh bina lyrics wala lagao. Lyrics aur padhai, dono words wale kaam hain, dono clash karte hain.  
+Aur yaad rakho, ek time pe sirf ek kaam. Lecture bhi sun rahe ho aur WhatsApp bhi dekh rahe ho, woh multitasking nahi, switching hai. Stanford ki ek study mein jo log bahut zyaada multitask karte the, woh distractions ignore karne mein actually worse nikle.  
+Mere saath gym mein yeh hota hai. Jab main sirf workout pe focused hota hoon, 1 ghanta kab nikal jaata hai pata hi nahi chalta. That's flow. Aur flow tabhi aata hai jab tum ek hi cheez mein poori tarah ho.
+
+---
+
+## SECTION 9: 4 GHANTE KAISE CHALAYE
+Ab 5 minute ho gaye, routine done. Par 4 ghante ek saath mat baitho.  
+40 minute padho, phir 10 minute break. Aur break mein reels mat kholo, warna wapas aana mushkil hoga. Window ke bahar dekho, ya koi plant. Ek study mein sirf 40 second greenery dekhne ke baad log attention task mein kam mistakes kar rahe the.  
+Padhte waqt baar baar padhna aur highlight karna chhodo. Research mein yeh sabse weak methods mein aate hain. Ek page padho, book band karo, copy mein likho jitna yaad hai, phir check karo.  
+Aur session khatam hone ke baad, 10 minute aankhein band karke chup chaap baith jao, phone nahi. Research ke hisaab se isse jo abhi padha woh better yaad rehta hai.  
+Aur haan, neend compromise mat karo. Raat bhar jaag ke jo padha, uska aadha toh next day yaad hi nahi rehta.
+
+---
+
+## SECTION 10: FOUNDER SEGMENT (SPONSORED)
 Chalo, 30 second ke liye founder wali topi pehen leta hoon.  
 Smart Caffeine ek sachet hai jismein 80 milligram caffeine aur 160 milligram L-theanine hai. L-theanine ek amino acid hai jo naturally chai mein milta hai. Yeh tongue pe kuch hi seconds mein melt ho jaata hai, aur GMP-certified facility mein banta hai.  
-Yeh un dino ke liye hai jab padhai ya kaam ke liye thodi extra help chahiye. Par yeh upar wale hacks ko replace nahi kar sakta, aur poor sleep, low iron ya apnea bhi fix nahi kar sakta. Koi bhi caffeine ho, din ke pehle half mein lo, taaki raat ki neend kharab na ho.  
+Yeh un dino ke liye hai jab padhai ya kaam ke liye thodi extra help chahiye. Par yeh upar wale routine ko replace nahi kar sakta, aur poor sleep, low iron ya apnea bhi fix nahi kar sakta. Koi bhi caffeine ho, din ke pehle half mein lo, taaki raat ki neend kharab na ho.  
 Try karna hai toh link description mein hai.
 
 ---
 
-## SECTION 9: OUTRO
-Toh is week ka challenge. 7 din. Padhai se pehle 10 minute deewar, phone doosre room mein, aur start karne se pehle woh ek page brain dump.  
-Day 7 pe comments mein aake batao ki kya change hua. Aur agar tumhara koi dost hai jo har 5 minute mein phone uthata hai, usko yeh video bhej do. See you in the next episode.
+## SECTION 11: OUTRO
+Toh recap. Phone out. Brain dump. Target aur if-then rule. 2 minute deewar. Clean desk. Bas 5 minute.  
+Is week 7 din yeh try karo, aur Day 7 pe comments mein aake batao ki kya change hua. Aur agar tumhara koi dost hai jo har 5 minute mein phone uthata hai, usko yeh video bhej do. See you in the next episode.
 
 ---
 
 ## Notes for the shoot
-- **Section 8:** say only what's written. Don't add "FDA approved", "our own facility", "all natural", "no side effects", "boosts energy", or L-tyrosine (it's in the reference ad, but it's not an approved claim).
-- **Kept out on purpose** (from the reference clips): "1000x brain efficiency", the odd/even two-hand writing "fixes ADHD", and "cheap dopamine". None of these hold up, and commenters will catch them.
+- **Hook:** the ₹10,000 line should match roughly what was actually spent (or say "almost ₹10,000"). If a viewer asks, it should hold up.
+- **Section 10:** say only what's written. Don't add "FDA approved", "our own facility", "all natural", "no side effects", "boosts energy", or L-tyrosine.
+- **Kept out on purpose:** "1000x brain efficiency", "fixes ADHD", "cheap dopamine". None of these hold up.
 - **Numbers:** all in English. Read them the way you'd normally say them in English.
-- **Pronunciation:**
-  - L-theanine = "el-THEE-uh-neen"
-  - grayscale = "GRAY-skayl"
-- **B-roll ideas:** Rahul actually staring at a wall with a timer, a phone being carried out of the room, the grayscale toggle on screen, a brain-dump page close-up.
+- **Pronunciation:** L-theanine = "el-THEE-uh-neen", grayscale = "GRAY-skayl".
+- **B-roll ideas:** screen recording of AI searching / tabs flying (for the hook), a ₹ counter going up, a phone being carried out of the room, the grayscale toggle, a brain-dump page close-up, Rahul staring at a wall with a timer, an on-screen step counter "STEP 1/5".
 
 ---
 
