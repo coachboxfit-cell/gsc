@@ -9,10 +9,10 @@ About 6.5 min (~1,100 words). Before each take say: "Section N, take N", then cl
 ---
 
 ## SECTION 1: HOOK
-Maine ₹10,000 sirf AI tokens pe uda diye. Kyun? Kyunki mujhe ek question ka answer chahiye tha. Padhai shuru karne se pehle aisa kya karein ki next 4 ghante focus na toote?  
-Maine AI se poora internet scan karwaya. Research papers, Harvard, Stanford, toppers ke videos, Reddit threads, sab kuch. Hazaaron pages.  
-Aur jo nikla, woh sirf 5 minute ka routine hai. Bas 5 minute, padhai se pehle.  
-Aur usmein ek step aisa hai jo pehli baar sunke ajeeb lagega. Tumhe deewar ko dekhna hai. Seriously.  
+Maine poora internet chhaan maara. Research papers, Harvard, Stanford, toppers ke videos, Reddit threads, sab kuch. Literally ₹10,000 sirf AI tokens pe kharch kar diye.  
+Sirf ek cheez dhoondhne ke liye: padhai shuru karne se pehle aisa kya karein, jo sirf 5 minute le, aur next 4 hours tumhe focused aur productive rakhe.  
+And this is what I found.  
+Ek 5-minute routine. Aur usmein ek step aisa hai jo pehli baar sunke ajeeb lagega. Tumhe deewar ko dekhna hai. Seriously.  
 Toh chalo, ek ek step karke dekhte hain.
 
 ---
