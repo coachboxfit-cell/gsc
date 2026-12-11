@@ -229,7 +229,7 @@ aur design se zyaada jeeti jaati hai.
 Phone ko mushkil banao,
 ya boring banao.
 
-Aur agar lagta hai ki phone pe control bilkul nahi hai,
+Agar lagta hai ki phone pe control nahi hai,
 aur neend, padhai ya relationships kharab ho rahe hain,
 toh doctor ya counsellor se baat karo.
 
