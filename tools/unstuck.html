@@ -1,0 +1,261 @@
+<title>Unstuck plan builder</title>
+<meta name="claude:search" content="An interactive flowchart tool that walks you through questions to get unstuck on a problem: are you working on it, a victim-mindset check, nine planning questions and bonus questions. Bright, colourful question cards with a route map of stations, optional AI nudges, and a final plan with your next step. Similar to a coaching worksheet, goal-setting wizard or WOOP planner.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, playful coaching tool
+   IDEA the flowchart from the video turned into a bus route: each question is a station you pass
+   PICTURE big coloured question card + the route map of stations lighting up as you go
+   COLOUR white/night ground, ink #14142b, sun #ffc83d, tomato #ff5a36, electric blue #2d5bff, mint, pink
+   TYPE Baloo 2 800 display + Inter text
+   LAYOUT laptop: sun band with title, then card (left, wide) and sticky route map (right); phone: title, slim track, card */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#11111d);--ink:light-dark(#14142b,#f5f3ff);--muted:light-dark(#55557a,#b9b7da);--card:light-dark(#ffffff,#1b1b2c);--line:light-dark(#e7e5f3,#2e2c47);--soft:light-dark(#f5f4fb,#191928);--sun:#ffc83d;--tomato:#ff5a36;--blue:#2d5bff;--mint:#1fc98a;--pink:#ff4fa3;--violet:#7b5cff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.pad{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.top{background:var(--sun);color:#14142b;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 28px);padding-bottom:26px;position:relative;overflow:hidden}
+.top .in{max-width:1240px;margin:0 auto;display:flex;gap:24px;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;position:relative}
+h1{font:800 clamp(34px,5vw,52px)/1.02 'Baloo 2',system-ui,sans-serif;letter-spacing:-.02em;margin:0}
+.top p{margin:6px 0 0;font-size:17px;max-width:46ch}
+.dots{position:absolute;right:-30px;top:-40px;width:260px;height:260px;opacity:.9}
+.reset{background:#14142b;color:#fff;border:0;border-radius:999px;padding:10px 18px;font:600 14px Inter,sans-serif;cursor:pointer;min-height:44px}
+.wrap{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px;padding-block:28px 48px}
+.card{border-radius:28px;overflow:hidden;background:var(--card);border:2px solid var(--ink);box-shadow:8px 8px 0 var(--ink)}
+.head{padding:22px 26px 20px;color:#14142b}
+.step{font:700 14px Inter,sans-serif;display:flex;justify-content:space-between;gap:12px}
+.q{font:800 clamp(26px,3.4vw,38px)/1.08 'Baloo 2',system-ui,sans-serif;letter-spacing:-.015em;margin:8px 0 0}
+.body{padding:22px 26px 26px}
+.hint{color:var(--muted);margin:0 0 14px}
+textarea{width:100%;min-height:150px;font:16px/1.5 Inter,sans-serif;color:var(--ink);background:var(--soft);border:2px solid var(--line);border-radius:16px;padding:14px 16px;resize:vertical}
+textarea:focus{outline:none;border-color:var(--blue)}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;align-items:center}
+.btn{border:2px solid var(--ink);background:var(--card);color:var(--ink);border-radius:999px;padding:11px 20px;font:700 15px Inter,sans-serif;cursor:pointer;min-height:46px;transition:transform .12s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(1px)}
+.btn:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.btn.go{background:var(--ink);color:var(--bg)}
+.btn.ai{background:var(--violet);color:#fff;border-color:var(--violet)}
+.btn[disabled]{opacity:.5;cursor:default;transform:none}
+.spacer{flex:1}
+.choice{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.choice button{border:2px solid var(--ink);border-radius:22px;padding:20px;text-align:left;cursor:pointer;font:800 26px/1.1 'Baloo 2',sans-serif;color:#14142b;min-height:110px;transition:transform .12s}
+.choice button:hover{transform:translateY(-3px) rotate(-.5deg)}
+.choice small{display:block;font:500 15px/1.4 Inter,sans-serif;margin-top:6px}
+.voice{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.voice span{background:var(--soft);border:2px dashed var(--line);border-radius:999px;padding:6px 14px;font-weight:600}
+.nudge{margin-top:16px;background:color-mix(in srgb,var(--violet) 12%,var(--card));border-left:5px solid var(--violet);border-radius:12px;padding:14px 16px;white-space:pre-wrap}
+.map{position:sticky;top:20px;align-self:start;border:2px solid var(--ink);border-radius:24px;padding:18px 18px 10px;background:var(--card)}
+.map h2{font:800 22px/1 'Baloo 2',sans-serif;margin:0 0 12px}
+.map ol{list-style:none;margin:0;padding:0;position:relative}
+.map ol::before{content:"";position:absolute;left:11px;top:10px;bottom:14px;width:4px;background:var(--line);border-radius:4px}
+.map li{display:flex;align-items:center;gap:12px;padding:2px 0;font-size:15px;position:relative;font-weight:500;color:var(--muted);cursor:default}
+.map li i{width:26px;height:26px;border-radius:50%;border:3px solid var(--line);background:var(--card);flex:none;display:grid;place-items:center;font:800 13px Inter,sans-serif;font-style:normal;color:#14142b}
+.map li.done{color:var(--ink);cursor:pointer}
+.map li.done i{background:var(--c);border-color:var(--ink)}
+.map li.now{color:var(--ink);font-weight:700}
+.map li.now i{background:var(--c);border-color:var(--ink);transform:scale(1.18);box-shadow:0 0 0 5px color-mix(in srgb,var(--c) 35%,transparent)}
+.track{display:none}
+.plan{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:8px}
+.pc{border:2px solid var(--ink);border-radius:20px;padding:16px 18px;background:var(--card)}
+.pc b{display:inline-block;font:800 15px Inter,sans-serif;color:#14142b;background:var(--c);border-radius:999px;padding:3px 12px;margin-bottom:8px}
+.pc p,.pc ul{margin:0;white-space:pre-wrap}
+.pc ul{padding-left:20px;white-space:normal}
+.pc.wide{grid-column:1/-1}
+.close{margin-top:22px;background:var(--blue);color:#fff;border-radius:24px;padding:24px 26px;font:800 clamp(24px,3vw,32px)/1.15 'Baloo 2',sans-serif}
+.close span{display:block;font:500 16px/1.5 Inter,sans-serif;margin-bottom:8px;opacity:.95}
+.status{color:var(--muted);font-weight:600}
+.foot{max-width:1240px;margin:0 auto;padding-bottom:36px;color:var(--muted);font-size:14px}
+@media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}.map{display:none}.track{display:flex;gap:4px;margin-bottom:14px}.track span{flex:1;height:10px;border-radius:6px;background:var(--line)}.track span.on{background:var(--c)}.track span.now{outline:2px solid var(--ink)}}
+@media(max-width:600px){.choice,.plan{grid-template-columns:minmax(0,1fr)}.card{box-shadow:5px 5px 0 var(--ink)}.head,.body{padding-left:18px;padding-right:18px}.dots{width:170px;height:170px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<header class="top pad">
+  <svg class="dots" viewBox="0 0 260 260" aria-hidden="true"><circle cx="190" cy="80" r="70" fill="#ff5a36"/><circle cx="110" cy="150" r="44" fill="#2d5bff"/><circle cx="215" cy="195" r="30" fill="#1fc98a"/><circle cx="70" cy="60" r="18" fill="#ff4fa3"/></svg>
+  <div class="in">
+    <div>
+      <h1>Stuck? Let's get you unstuck.</h1>
+      <p>The flowchart from the video, one question at a time. Answer honestly and walk away with a plan.</p>
+    </div>
+    <button class="reset" id="resetBtn" type="button">Start over</button>
+  </div>
+</header>
+
+<main class="wrap pad">
+  <section>
+    <div class="track" id="track"></div>
+    <div class="card" id="card"></div>
+  </section>
+  <aside class="map"><h2>Your route</h2><ol id="map"></ol></aside>
+</main>
+<p class="foot pad">From the video "If I Felt Stuck in Life, This Is the System I'd Follow" by Rahul Kaul, Smart Caffeine. Your answers stay in this browser. The AI nudges and plan use your own Claude account, and only run when you tap them.</p>
+
+<script>
+{
+const COLORS=['#ffc83d','#ff5a36','#2d5bff','#1fc98a','#ff4fa3','#7b5cff'];
+const Q={
+ start:{label:'Your problem',q:'What problem are you stuck on?',hint:'One problem. Write it the way you would say it to a friend.',ph:'e.g. I want to start my YouTube channel but I keep putting it off'},
+ working:{label:'Check-in',q:'Are you actually working on it?',hint:'Thinking is not working. Planning is not working. Did something happen this week?'},
+ victim:{label:'Victim check',q:'Is a victim voice talking?',hint:'Be honest. Does your head say things like this?'},
+ v1:{label:'What if',q:'What if it were possible?',hint:'Describe it as if it is already happening.'},
+ v2:{label:'Easy win',q:'What is the stupidest, easiest thing you could do to make even a little progress?',hint:'Smaller than you think. Small wins are what keep motivation alive.'},
+ v3:{label:'So sure?',q:'Why are you so sure you won\'t succeed?',hint:'Write the reasons. Then look at them like a stranger would.'},
+ now:{label:'Now',q:'What are you doing right now about it?',hint:'Facts only. Even "nothing" is a useful answer.'},
+ goal:{label:'Goal',q:'In 12 months, what would you celebrate with a friend?',hint:'Paint the scene. Which place, which friend, what are you telling them?'},
+ why:{label:'Why',q:'Why do you want this?',hint:'Keep asking "why" until the answer feels true.'},
+ problem:{label:'Problem',q:'What is in the way? What might make you procrastinate?',hint:'Name the roadblock in detail. A goal plus its obstacle drives far more action than the goal alone.'},
+ solutions:{label:'Ideas',q:'What ideas could possibly work?',hint:'Not good ideas. Possible ideas. List as many as you can.'},
+ plan:{label:'Plan',q:'Pick the easiest or most-liked idea. What is a rough plan?',hint:'Rough, not perfect. And add about half again to the time you expect it to take.'},
+ next:{label:'Next step',q:'What is the immediate next step?',hint:'Write it as: "When ___, I will ___." Plans with a when and where get done far more often.',ph:'When I finish chai tomorrow at 7am, I will…'},
+ help:{label:'Help',q:'Who or what could fill the gaps?',hint:'People say yes to direct requests far more often than we expect. Who will you ask?'},
+ env:{label:'Environment',q:'How will you set up your people and space?',hint:'Make the right thing easy and the wrong thing hard. Motivation up, temptations out.'},
+ w1:{label:'The win',q:'Describe the world after you have succeeded.',hint:'In detail. What is different on a normal Tuesday?'},
+ w2:{label:'The link',q:'How does what you are doing now connect to your plan and your goal?',hint:'Busy is not the same as progress. Draw the line from today to the goal.'},
+ b1:{label:'Bonus: time',q:'If this takes 1.5 times longer than you think, what changes?',hint:'Bonus question. Most plans run late, so plan for it now.',bonus:1},
+ b2:{label:'Bonus: ask',q:'Who have you not asked yet?',hint:'Bonus question. One name is enough.',bonus:1},
+ b3:{label:'Bonus: "bad" idea',q:'Which "bad" idea have you been dismissing that could work?',hint:'Bonus question. People underrate odd plans that could work and overrate the "safe" ones.',bonus:1},
+ done:{label:'Your plan',q:'Your unstuck plan'}
+};
+const NINE=['now','goal','why','problem','solutions','plan','next','help','env'];
+const BONUS=['b1','b2','b3'];
+let S={problem:'',working:null,victim:null,a:{},i:0,plan:null};
+try{const s=JSON.parse(localStorage.getItem('unstuck')||'null');if(s&&typeof s==='object')S=Object.assign(S,s)}catch(e){}
+const save=()=>{try{localStorage.setItem('unstuck',JSON.stringify(S))}catch(e){}};
+const steps=()=>{const s=['start','working'];if(S.working===true)return s.concat(['w1','w2'],BONUS,['done']);s.push('victim');if(S.victim===true)s.push('v1','v2','v3');return s.concat(NINE,BONUS,['done'])};
+const col=id=>COLORS[steps().indexOf(id)%COLORS.length];
+const el=(t,a={},...k)=>{const e=document.createElement(t);for(const[n,v]of Object.entries(a)){if(n==='class')e.className=v;else if(n.startsWith('on'))e.addEventListener(n.slice(2),v);else e.setAttribute(n,v)}for(const c of k)if(c!=null)e.append(c);return e};
+let sampleFn=null;
+const go=n=>{const st=steps();S.i=Math.max(0,Math.min(st.length-1,n));save();render();document.getElementById('card').scrollIntoView({block:'nearest',behavior:'smooth'})};
+const answered=()=>steps().filter(id=>Q[id]&&!['start','working','victim','done'].includes(id)&&(S.a[id]||'').trim());
+
+function renderMap(){
+ const st=steps(),map=document.getElementById('map'),tr=document.getElementById('track');
+ map.replaceChildren();tr.replaceChildren();
+ st.forEach((id,k)=>{
+  const cls=k<S.i?'done':k===S.i?'now':'';
+  const li=el('li',{class:cls,style:'--c:'+col(id)},el('i',{},String(k+1)),Q[id].label);
+  if(k<S.i)li.addEventListener('click',()=>go(k));
+  map.append(li);
+  tr.append(el('span',{class:(k<=S.i?'on ':'')+(k===S.i?'now':''),style:'--c:'+col(id)}));
+ });
+}
+
+function head(id){
+ const st=steps(),k=steps().indexOf(id);
+ return el('div',{class:'head',style:'background:'+col(id)},el('div',{class:'step'},el('span',{},Q[id].label),el('span',{},(k+1)+' / '+st.length)),el('h2',{class:'q'},Q[id].q));
+}
+
+function render(){
+ renderMap();
+ const id=steps()[S.i],card=document.getElementById('card');
+ card.replaceChildren(head(id));
+ const body=el('div',{class:'body'});card.append(body);
+ if(id==='working'||id==='victim'){
+  body.append(el('p',{class:'hint'},Q[id].hint));
+  if(id==='victim')body.append(el('div',{class:'voice'},el('span',{},'"Mere saath hi kyun?"'),el('span',{},'"Kuch nahi ho sakta."'),el('span',{},'"It\'s not my fault."')));
+  const yes=id==='working'?['Yes, I am','Show me how to connect it to the goal.']:['Yes, a bit','Let\'s break that voice first.'];
+  const no=id==='working'?['Not really','Let\'s find out why and fix it.']:['No, I\'m fine','Straight to the 9 questions.'];
+  const pick=v=>{if(id==='working')S.working=v;else S.victim=v;go(S.i+1)};
+  body.append(el('div',{class:'choice'},
+   el('button',{type:'button',style:'background:var(--mint)',onclick:()=>pick(true)},yes[0],el('small',{},yes[1])),
+   el('button',{type:'button',style:'background:var(--tomato)',onclick:()=>pick(false)},no[0],el('small',{},no[1]))));
+  body.append(el('div',{class:'row'},el('button',{class:'btn',type:'button',onclick:()=>go(S.i-1)},'Back')));
+  return;
+ }
+ if(id==='done'){renderDone(body);return}
+ body.append(el('p',{class:'hint'},Q[id].hint));
+ const ta=el('textarea',{id:'ans-'+id,placeholder:Q[id].ph||'Type your answer…','aria-label':Q[id].q});
+ ta.value=id==='start'?S.problem:(S.a[id]||'');
+ ta.addEventListener('input',()=>{if(id==='start')S.problem=ta.value;else S.a[id]=ta.value;save();nextB.disabled=id==='start'&&!ta.value.trim()});
+ body.append(ta);
+ const nudge=el('div',{class:'nudge',hidden:''});
+ const nextB=el('button',{class:'btn go',type:'button',onclick:()=>go(S.i+1)},id==='start'?'Let\'s go':'Next');
+ nextB.disabled=id==='start'&&!S.problem.trim();
+ const row=el('div',{class:'row'});
+ if(S.i>0)row.append(el('button',{class:'btn',type:'button',onclick:()=>go(S.i-1)},'Back'));
+ if(id!=='start'&&sampleFn){
+  const aiB=el('button',{class:'btn ai',type:'button'},'Stuck? Get a nudge');
+  aiB.addEventListener('click',async()=>{
+   aiB.disabled=true;nudge.hidden=false;nudge.textContent='Thinking…';
+   const prompt='You are a warm, direct coach helping someone answer one question from a "get unstuck" flowchart.\nTheir problem: '+S.problem.slice(0,800)+'\nThe question: '+Q[id].q+'\nWhat they have written so far: '+(ta.value.slice(0,800)||'(nothing yet)')+'\nGive one short nudge (max 50 words) that helps them answer, then one example answer that fits their problem. No headings. Reply in the same language style they used (English, Hindi or Hinglish).';
+   try{await sampleFn(prompt,{modelTier:'quick',onText:({text})=>{nudge.textContent=text}})}
+   catch(e){nudge.textContent=e&&e.text?e.text:(e&&e.code==='not_granted'?'AI nudges are off for this page. You can still answer on your own.':'Could not get a nudge right now. Try again in a bit.')}
+   aiB.disabled=false;
+  });
+  row.append(aiB);
+ }
+ row.append(el('span',{class:'spacer'}));
+ if(id!=='start')row.append(el('button',{class:'btn',type:'button',onclick:()=>go(S.i+1)},'Skip'));
+ row.append(nextB);
+ body.append(row,nudge);
+ if(window.matchMedia('(min-width:900px)').matches)setTimeout(()=>ta.focus({preventScroll:true}),0);
+}
+
+function planText(){
+ const L=['MY UNSTUCK PLAN','Problem: '+S.problem];
+ answered().forEach(id=>L.push(Q[id].label+': '+S.a[id].trim()));
+ if(S.plan){L.push('','AI PLAN',S.plan.headline||'');for(const[k,v]of Object.entries(S.plan))if(k!=='headline')L.push(k+': '+(Array.isArray(v)?v.join('; '):v))}
+ L.push('','Free yourself from the requirement that your ideas must be good. All that matters is that they\'re possible. It could work.');
+ return L.join('\n');
+}
+
+function renderDone(body){
+ const ids=answered();
+ body.append(el('p',{class:'hint'},ids.length?'Here is everything you wrote. Turn it into a clear plan, then do the next step today.':'You skipped every question. Go back and answer a few, even short ones.'));
+ const grid=el('div',{class:'plan'});
+ grid.append(pc('Problem',S.problem,'#ffc83d',true));
+ ids.forEach(id=>grid.append(pc(Q[id].label,S.a[id].trim(),col(id))));
+ body.append(grid);
+ const out=el('div',{});
+ const status=el('span',{class:'status'});
+ const row=el('div',{class:'row'});
+ row.append(el('button',{class:'btn',type:'button',onclick:()=>go(S.i-1)},'Back'));
+ if(sampleFn&&ids.length){
+  const b=el('button',{class:'btn ai',type:'button'},S.plan?'Rebuild my plan':'Build my plan with AI');
+  b.addEventListener('click',async()=>{
+   b.disabled=true;status.textContent='Building your plan…';
+   const lines=ids.map(id=>Q[id].q+'\n→ '+S.a[id].trim().slice(0,600)).join('\n\n');
+   const prompt='You are a warm, sharp coach. Using ONLY what this person wrote, turn it into a short, concrete plan. Keep their words where you can. Use the same language style they used (English, Hindi or Hinglish).\n\nProblem: '+S.problem.slice(0,800)+'\n\n'+lines+'\n\nReply with only a JSON object: {"headline": one punchy line (max 12 words), "goal": the goal in one sentence, "roadblock": the main obstacle in one sentence, "plan": array of 3 short steps, "nextStep": one "When ___, I will ___." sentence, "askFor": who to ask for help and what to ask, "environment": one change to their space or people, "pep": one encouraging line that ends with "It could work."}';
+   try{
+    const p=await sampleFn.json(prompt,{cache:false});
+    if(!p||typeof p!=='object')throw{code:'invalid_json'};
+    S.plan=p;save();status.textContent='';showPlan(out);b.textContent='Rebuild my plan';
+   }catch(e){status.textContent=e&&e.code==='not_granted'?'AI is off for this page. Your answers above are your plan.':'Could not build the plan right now. Try again in a bit.'}
+   b.disabled=false;
+  });
+  row.append(b);
+ }
+ const copy=el('button',{class:'btn go',type:'button'},'Copy my plan');
+ copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(planText());status.textContent='Copied. Paste it in your notes.'}catch(e){status.textContent='Copy did not work here. Take a screenshot instead.'}});
+ row.append(copy,status);
+ body.append(row,out);
+ if(S.plan)showPlan(out);
+ body.append(el('div',{class:'close'},el('span',{},'Remember: people underrate "bad" plans that could work, and overrate the sure things.'),'Free yourself from the requirement that your ideas must be good. All that matters is that they\'re possible. It could work.'));
+}
+
+function pc(t,v,c,wide){return el('div',{class:'pc'+(wide?' wide':''),style:'--c:'+c},el('b',{},t),el('p',{},v||''))}
+
+function showPlan(out){
+ const p=S.plan||{},s=v=>v==null?'':String(v);
+ const g=el('div',{class:'plan',style:'margin-top:20px'});
+ g.append(el('div',{class:'pc wide',style:'--c:#7b5cff;background:color-mix(in srgb,#7b5cff 10%,var(--card))'},el('b',{style:'color:#fff'},'Your AI plan'),el('p',{style:'font:800 24px/1.15 \'Baloo 2\',sans-serif'},s(p.headline))));
+ g.append(pc('Goal',s(p.goal),'#1fc98a'),pc('Roadblock',s(p.roadblock),'#ff5a36'));
+ const ul=el('ul');(Array.isArray(p.plan)?p.plan:[p.plan]).filter(Boolean).forEach(x=>ul.append(el('li',{},s(x))));
+ g.append(el('div',{class:'pc wide',style:'--c:#ffc83d'},el('b',{},'Plan'),ul));
+ g.append(pc('Next step',s(p.nextStep),'#2d5bff',true),pc('Ask for help',s(p.askFor),'#ff4fa3'),pc('Environment',s(p.environment),'#1fc98a'),pc('Remember',s(p.pep),'#ffc83d',true));
+ out.replaceChildren(g);
+}
+
+document.getElementById('resetBtn').addEventListener('click',()=>{
+ const b=document.getElementById('resetBtn');
+ if(b.dataset.armed){S={problem:'',working:null,victim:null,a:{},i:0,plan:null};save();b.textContent='Start over';delete b.dataset.armed;render()}
+ else{b.dataset.armed='1';b.textContent='Tap again to clear';setTimeout(()=>{if(b.dataset.armed){delete b.dataset.armed;b.textContent='Start over'}},3000)}
+});
+
+if(S.i>=steps().length)S.i=0;
+render();
+if(window.claude&&window.claude.use){window.claude.use('sample').then(f=>{if(f){sampleFn=f;render()}}).catch(()=>{})}
+}
+</script>
