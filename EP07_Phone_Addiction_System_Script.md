@@ -73,6 +73,15 @@ Research bhi yahi kehti hai.
 Jin logon ko boredom zyaada bura lagta hai,
 woh phone bhi zyaada use karte hain.
 
+London School of Economics ki 2021 ki study mein,
+logon ka daily phone use record kiya gaya.
+
+Lagbhag 10 mein se 9 baar,
+phone bina kisi notification ke uthaya gaya.
+
+Matlab phone tumhe nahi bulata.
+Tum khud usko uthate ho.
+
 Toh phone problem nahi hai.
 Phone ek symptom hai.
 Asli cheez woh feeling hai.
@@ -116,9 +125,29 @@ Phone ko grayscale pe daalo.
 Aur Do Not Disturb on rakho,
 jab tak kisi important call ka wait na ho.
 
+Aur notifications ko batch karo.
+
+India mein 2019 ki ek study mein,
+Dan Ariely aur unki team ne
+notifications din mein sirf 3 baar deliver kiye.
+
+2 hafte baad log
+zyaada attentive, zyaada productive,
+aur kam stressed feel kar rahe the.
+
+Par jinke notifications poori tarah band the,
+unhe miss out karne ki anxiety hone lagi.
+
+Toh total silence nahi.
+Din mein 3 fixed check-ins.
+
 Grayscale pe ek study mein,
 students ka screen time
 roz lagbhag 38 minute kam ho gaya.
+
+Par log phone utni hi baar unlock kar rahe the.
+Toh grayscale help karta hai,
+par akele habit nahi todta.
 
 Aur University of Pennsylvania ki ek study mein,
 students ne Instagram, Facebook aur Snapchat,
@@ -182,15 +211,27 @@ meri life better kar raha hai?"
 Agar jawab nahi hai,
 phone neeche.
 
-Yaad rakho,
-in apps ka business model hi
-tumhara time aur attention hai.
+Aur slip hota kyun hai?
+
+1950s mein psychologist B. F. Skinner ne dikhaya,
+jab reward kabhi kabhi milta hai,
+aur pata nahi kab milega,
+
+toh habit aur bhi pakki ho jaati hai.
+
+Feed bilkul aise hi kaam karti hai.
+Zyaadatar scroll mein kuch nahi milta.
+Par kabhi kabhi, kuch achha mil jaata hai.
 
 Toh yeh fight willpower se kam,
 aur design se zyaada jeeti jaati hai.
 
 Phone ko mushkil banao,
 ya boring banao.
+
+Aur agar lagta hai ki phone pe control bilkul nahi hai,
+aur neend, padhai ya relationships kharab ho rahe hain,
+toh doctor ya counsellor se baat karo.
 
 ---
 
@@ -249,6 +290,7 @@ IS THIS IMPROVING MY LIFE RIGHT NOW?
 
 ## Notes for the shoot
 - **Section 8:** say only what's written. Don't add "all natural", "no jitters", "no crash", "lasts for hours", "FDA approved", "no side effects" or L-tyrosine.
+- **Pronunciation:** Dan Ariely = "dan ah-ree-EL-ee", B. F. Skinner = "B F SKIN-er".
 - **Section 1:** hold the phone up on "iski wajah se hoga".
 - **B-roll:** hand reaching for the phone then stopping, charger outside the bedroom door, phone in a gym locker, the grayscale toggle, deleting an app, a notebook where the phone was, push-ups.
 
@@ -259,4 +301,7 @@ IS THIS IMPROVING MY LIFE RIGHT NOW?
 - UCSF / ABCD study (~9,400 11–12 year-olds): phones out of the bedroom linked to more and better sleep (observational)
 - Holte & Ferraro 2020, *The Social Science Journal*: grayscale cut screen time by ~38 min a day
 - Hunt et al. 2018, *J. Social and Clinical Psychology*: limiting social media to ~30 min a day reduced loneliness and depression
+- Heitmayer & Lahlou 2021, London School of Economics: ~9 in 10 phone pickups started without a notification
+- Fitz, Ariely et al. 2019, *Computers in Human Behavior* (India): notifications batched 3 times a day improved attention and wellbeing
+- Ferster & Skinner 1957: variable reward schedules make habits harder to stop
 - Wood, Tam & Guerrero Witt 2005; Quinn, Pascoe, Wood & Neal 2010: habits are tied to cues and hard to erase

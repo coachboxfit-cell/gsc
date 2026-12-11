@@ -190,12 +190,19 @@ Mujhe farak nahi padta
 tum kitne disciplined ho.
 Phone bahar.
 
-Ek study mein,
-sirf notification aane se,
-bina phone check kiye,
+Florida State University ki ek study mein,
+students ke phone pe chupke se
+calls aur texts bheje gaye.
 
-log attention test mein
-zyaada mistakes karne lage.
+Kisi ne phone uthaya nahi.
+Dekha bhi nahi.
+
+Phir bhi jinhone sirf buzz suna,
+unhone attention test mein
+zyaada mistakes ki.
+
+Aur yeh nuksaan lagbhag utna hi tha,
+jitna call uthane ka.
 
 Toh desk pe face down rakha phone bhi
 kaam kar raha hai.
@@ -312,5 +319,5 @@ LOCK IN CHECKLIST
 - Parkinson 1955, *The Economist*: "Parkinson's Law"
 - Rubinstein, Meyer & Evans 2001, *J. Exp. Psychology: HPP*: executive control in task switching
 - Leroy 2009, *OBHDP*: attention residue; Leroy & Glomb 2018, *Organization Science*: ready-to-resume plans
-- Stothart et al. 2015: the attentional cost of receiving a phone notification
+- Stothart, Mitchum & Yehnert 2015, Florida State University: the attentional cost of receiving a phone notification
 - Gloria Mark, UC Irvine: average attention on one screen ≈ 47 seconds
