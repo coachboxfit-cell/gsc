@@ -1,0 +1,115 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;font:13px/1.45 Inter,"Liberation Sans",sans-serif;color:#14142b;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;padding:0 40px;page-break-after:always;background:#fff}
+.page:last-child{page-break-after:auto}
+.top{background:#ffc83d;margin:0 -40px;padding:34px 40px 24px;position:relative;overflow:hidden}
+.top svg{position:absolute;right:-20px;top:-30px;width:210px;height:210px}
+h1{font:800 44px/1 'Baloo 2',sans-serif;margin:0;letter-spacing:-.02em;position:relative}
+.top p{margin:8px 0 0;font-size:14px;max-width:440px;position:relative}
+.how{display:flex;gap:10px;margin-top:14px;position:relative}
+.how span{background:#14142b;color:#fff;border-radius:999px;padding:5px 12px;font-weight:600;font-size:12px}
+.band{display:flex;align-items:center;gap:12px;margin:22px 0 10px}
+.band b{font:800 22px/1 'Baloo 2',sans-serif;color:#14142b;padding:7px 16px 4px;border-radius:14px;border:2px solid #14142b}
+.band span{color:#55557a;font-size:12.5px}
+.q{margin-bottom:12px}
+.ql{display:flex;gap:10px;align-items:flex-start}
+.n{flex:none;width:28px;height:28px;border-radius:50%;border:2px solid #14142b;display:grid;place-items:center;font:800 13px Inter,sans-serif}
+.qt{font-weight:700;font-size:14px;line-height:1.3;padding-top:4px}
+.qt small{display:block;font-weight:400;color:#55557a;font-size:11.5px;margin-top:2px}
+.box{margin:7px 0 0 38px;border:2px solid #14142b;border-radius:12px;background:#fff repeating-linear-gradient(#fff 0 23px,#e4e2f0 23px 24px);background-position:0 6px}
+.flow{border:2px solid #14142b;border-radius:18px;padding:14px 16px;margin-top:16px;box-shadow:5px 5px 0 #14142b}
+.flow h3{font:800 20px/1 'Baloo 2',sans-serif;margin:0 0 10px}
+.fr{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:10px;align-items:stretch;margin-bottom:8px}
+.fq{background:#f3f2fa;border-radius:12px;padding:9px 12px;font-weight:700}
+.fq small{display:block;font-weight:400;color:#55557a;font-size:11px}
+.fo{border-radius:12px;padding:9px 12px;display:flex;gap:9px;align-items:center;font-size:12px;color:#14142b}
+.fo b{display:block;font-size:13px}
+.cb{flex:none;width:18px;height:18px;border:2px solid #14142b;border-radius:4px;background:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:7px 0 0 38px}
+.two .box{margin:0}
+.lab{font-weight:700;font-size:12px;margin:0 0 4px 2px}
+.rem{background:#2d5bff;color:#fff;border-radius:18px;padding:18px 22px;margin-top:16px}
+.rem p{margin:0 0 6px;font-size:12.5px}
+.rem div{font:800 22px/1.15 'Baloo 2',sans-serif}
+.foot{position:absolute;left:40px;right:40px;bottom:18px;display:flex;justify-content:space-between;color:#55557a;font-size:10.5px;border-top:1.5px solid #e4e2f0;padding-top:8px}
+.cont{margin-top:30px}
+</style></head><body>
+
+<!-- PAGE 1 -->
+<section class="page">
+ <div class="top">
+  <svg viewBox="0 0 210 210"><circle cx="150" cy="70" r="62" fill="#ff5a36"/><circle cx="78" cy="138" r="38" fill="#2d5bff"/><circle cx="170" cy="168" r="26" fill="#1fc98a"/><circle cx="42" cy="54" r="15" fill="#ff4fa3"/></svg>
+  <h1>Get Unstuck Sheet</h1>
+  <p>The flowchart from "If I Felt Stuck in Life, This Is the System I'd Follow". Answer one question at a time, and finish with a plan.</p>
+  <div class="how"><span>1. Write your problem</span><span>2. Follow the arrows</span><span>3. Do the next step today</span></div>
+ </div>
+
+ <div class="band"><b style="background:#ffc83d">My problem</b><span>One problem. Write it the way you'd say it to a friend.</span></div>
+ <div class="box" data-f="problem" style="height:74px;margin-left:0"></div>
+
+ <div class="flow">
+  <h3>Which way do you go?</h3>
+  <div class="fr">
+   <div class="fq">Am I actually working on it?<small>Thinking and planning don't count. Did something happen this week?</small></div>
+   <div class="fo" style="background:#c9f3e2"><i class="cb" data-c="working_yes"></i><div><b>Yes</b>Go to Section C, page 4</div></div>
+   <div class="fo" style="background:#ffd5cb"><i class="cb" data-c="working_no"></i><div><b>No</b>Answer the next question</div></div>
+  </div>
+  <div class="fr" style="margin-bottom:0">
+   <div class="fq">Is a victim voice talking?<small>"Mere saath hi kyun?" "Kuch nahi ho sakta."</small></div>
+   <div class="fo" style="background:#ffd5cb"><i class="cb" data-c="victim_yes"></i><div><b>Yes</b>Start with Section A, below</div></div>
+   <div class="fo" style="background:#d6e0ff"><i class="cb" data-c="victim_no"></i><div><b>No</b>Go to Section B, page 2</div></div>
+  </div>
+ </div>
+
+ <div class="band"><b style="background:#ff5a36;color:#fff">Section A</b><span>Break the victim voice. Then go to Section B.</span></div>
+ <div class="q"><div class="ql"><span class="n" style="background:#ff5a36;color:#fff">A1</span><div class="qt">What if it were possible?<small>Describe it as if it is already happening.</small></div></div><div class="box" data-f="a1" style="height:72px"></div></div>
+ <div class="q"><div class="ql"><span class="n" style="background:#ff5a36;color:#fff">A2</span><div class="qt">What is the stupidest, easiest thing I could do to make even a little progress?<small>Small wins are what keep motivation alive.</small></div></div><div class="box" data-f="a2" style="height:72px"></div></div>
+ <div class="q"><div class="ql"><span class="n" style="background:#ff5a36;color:#fff">A3</span><div class="qt">Why am I so sure I won't succeed?<small>Write the reasons. Then read them like a stranger would.</small></div></div><div class="box" data-f="a3" style="height:72px"></div></div>
+ <div class="foot"><span>Get Unstuck Sheet · Rahul Kaul, Smart Caffeine</span><span>Page 1 of 4</span></div>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page"><div class="cont"></div>
+ <div class="band"><b style="background:#2d5bff;color:#fff">Section B</b><span>The 9 questions. Write short, honest answers.</span></div>
+ <div class="q"><div class="ql"><span class="n" style="background:#ffc83d">1</span><div class="qt">Now. What am I doing right now about it?<small>Facts only. Even "nothing" is a useful answer.</small></div></div><div class="box" data-f="b1_now" style="height:72px"></div></div>
+ <div class="q"><div class="ql"><span class="n" style="background:#1fc98a">2</span><div class="qt">Goal. In 12 months, what would I celebrate with a friend?<small>Paint the scene: which place, which friend, what are you telling them?</small></div></div><div class="box" data-f="b2_goal" style="height:120px"></div></div>
+ <div class="q"><div class="ql"><span class="n" style="background:#ff4fa3">3</span><div class="qt">Why. Why do I want this?<small>Keep asking "why" until the answer feels true.</small></div></div><div class="box" data-f="b3_why" style="height:96px"></div></div>
+ <div class="q"><div class="ql"><span class="n" style="background:#ff5a36;color:#fff">4</span><div class="qt">Problem. What is in the way? What might make me procrastinate?<small>Name the roadblock in detail. A goal plus its obstacle drives far more action than the goal alone.</small></div></div><div class="box" data-f="b4_problem" style="height:120px"></div></div>
+ <div class="q"><div class="ql"><span class="n" style="background:#7b5cff;color:#fff">5</span><div class="qt">Ideas. What ideas could possibly work?<small>Not good ideas. Possible ideas. List as many as you can.</small></div></div><div class="box" data-f="b5_ideas" style="height:230px"></div></div>
+ <div class="foot"><span>Get Unstuck Sheet · Rahul Kaul, Smart Caffeine</span><span>Page 2 of 4</span></div>
+</section>
+
+<!-- PAGE 3 -->
+<section class="page"><div class="cont"></div>
+ <div class="band"><b style="background:#2d5bff;color:#fff">Section B</b><span>continued</span></div>
+ <div class="q"><div class="ql"><span class="n" style="background:#ffc83d">6</span><div class="qt">Plan. Pick the easiest or most-liked idea. What is a rough plan?<small>Rough, not perfect. And add about half again to the time you expect it to take.</small></div></div><div class="box" data-f="b6_plan" style="height:230px"></div></div>
+ <div class="q"><div class="ql"><span class="n" style="background:#1fc98a">7</span><div class="qt">Next step. What is the immediate next step?<small>Plans with a "when" and "where" get done far more often. Fill both boxes.</small></div></div>
+  <div class="two"><div><p class="lab">When…</p><div class="box" data-f="b7_when" style="height:76px"></div></div><div><p class="lab">I will…</p><div class="box" data-f="b7_will" style="height:76px"></div></div></div></div>
+ <div class="q"><div class="ql"><span class="n" style="background:#ff4fa3">8</span><div class="qt">Help. Who or what could fill the gaps?<small>People say yes to direct requests far more often than we expect. Name them.</small></div></div><div class="box" data-f="b8_help" style="height:140px"></div></div>
+ <div class="q"><div class="ql"><span class="n" style="background:#7b5cff;color:#fff">9</span><div class="qt">Environment. How will I set up my people and my space?<small>Make the right thing easy and the wrong thing hard. Motivation up, temptations out.</small></div></div><div class="box" data-f="b9_environment" style="height:180px"></div></div>
+ <div class="foot"><span>Get Unstuck Sheet · Rahul Kaul, Smart Caffeine</span><span>Page 3 of 4</span></div>
+</section>
+
+<!-- PAGE 4 -->
+<section class="page"><div class="cont"></div>
+ <div class="band"><b style="background:#1fc98a">Section C</b><span>Already working on it? Answer these two.</span></div>
+ <div class="q"><div class="ql"><span class="n" style="background:#1fc98a">C1</span><div class="qt">What does the world look like after I have succeeded?<small>In detail. What is different on a normal Tuesday?</small></div></div><div class="box" data-f="c1" style="height:84px"></div></div>
+ <div class="q"><div class="ql"><span class="n" style="background:#1fc98a">C2</span><div class="qt">How does what I'm doing now connect to my plan and my goal?<small>Busy is not the same as progress. Draw the line from today to the goal.</small></div></div><div class="box" data-f="c2" style="height:84px"></div></div>
+
+ <div class="band"><b style="background:#ff4fa3;color:#fff">Bonus</b><span>For everyone. Extra questions that make the plan stronger.</span></div>
+ <div class="q"><div class="ql"><span class="n" style="background:#ff4fa3;color:#fff">+1</span><div class="qt">If this takes 1.5 times longer than I think, what changes?</div></div><div class="box" data-f="bonus1" style="height:52px"></div></div>
+ <div class="q"><div class="ql"><span class="n" style="background:#ff4fa3;color:#fff">+2</span><div class="qt">Who have I not asked for help yet?</div></div><div class="box" data-f="bonus2" style="height:52px"></div></div>
+ <div class="q"><div class="ql"><span class="n" style="background:#ff4fa3;color:#fff">+3</span><div class="qt">Which "bad" idea have I been dismissing that could work?</div></div><div class="box" data-f="bonus3" style="height:52px"></div></div>
+
+ <div class="band"><b style="background:#ffc83d">My plan in one line</b><span>Goal + next step. Stick this somewhere you'll see it.</span></div>
+ <div class="box" data-f="oneline" style="height:52px;margin-left:0"></div>
+
+ <div class="rem"><p>Remember: people underrate "bad" plans that could work, and overrate the sure things.</p><div>Free yourself from the requirement that your ideas must be good. All that matters is that they're possible. It could work.</div></div>
+ <div class="foot"><span>Get Unstuck Sheet · Rahul Kaul, Smart Caffeine</span><span>Page 4 of 4</span></div>
+</section>
+</body></html>
