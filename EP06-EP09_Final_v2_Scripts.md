@@ -1,0 +1,1382 @@
+# EP06–EP09 final scripts
+
+## EP06: If I Felt Stuck in Life, This Is the System I'd Follow
+
+### Section 1: Hook
+
+Ek problem hai jiske baare mein tum roz sochte ho.  
+Shower mein. Raat ko bed pe.  
+Par uspe ek din bhi kaam nahi kiya.
+
+Aur yeh tumhari galti nahi hai.  
+50 saal ki research ke baad,  
+science ne pata lagaya,  
+haar maan lena brain ka default hai.
+
+Toh agar kal main uthun,  
+aur poori tarah stuck feel karun,  
+toh yeh 9 sawaal hain jo main follow karunga.
+
+Aur end mein woh test hai,  
+jiske baad Jeff Bezos ne apni job chhodi,  
+aur Amazon shuru kiya.
+
+Toh end tak ruko.
+
+### Section 2: Who I am
+
+Main Rahul Kaul hoon.  
+Smart Caffeine ka founder.
+
+Maine 2 successful businesses banaye hain.  
+Roz workout karta hoon.  
+Aur roz lock in karta hoon.
+
+Har point ke peeche research hai.  
+Links description mein hain.
+
+### Section 3: The real villain
+
+Pehle samjho, agency kya hai.
+
+Agency matlab,  
+apna goal clearly dekhna,  
+aur wahan tak pahunchne ka raasta dhoondhna.
+
+Duniya jaisi hai,  
+usko waise hi accept karna.  
+Complain kiye bina.
+
+Ab science.
+
+1967 mein psychologist Martin Seligman ne,  
+jinhe positive psychology ka father kaha jaata hai,  
+learned helplessness discover kiya.
+
+Ki baar baar haarne ke baad,  
+hum koshish karna chhod dete hain.
+
+Par 2016 mein,  
+Seligman aur Steven Maier ne  
+apni hi 50 saal purani theory palat di.
+
+Brain research ne dikhaya,  
+haar maan lena hum seekhte nahi.  
+Woh brain ka default hai.
+
+Jo seekhna padta hai,  
+woh yeh hai,  
+ki control tumhare haath mein hai.
+
+Matlab agency talent nahi hai.  
+Skill hai.  
+Aur skill seekhi jaati hai.
+
+Toh shuru karte hain  
+ek simple sawaal se.
+
+### Section 4: Question 1, are you working on it?
+
+Apni problem ko dekho.  
+Aur khud se poocho,  
+kya main iss pe actually kaam kar raha hoon?
+
+Sochna kaam nahi hai.  
+Plan banana bhi kaam nahi hai.  
+Kaam matlab, is hafte kuch hua?
+
+Agar jawab nahi hai,  
+toh agla sawaal thoda chubhega.
+
+### Section 5: The victim check
+
+Kya main victim mindset mein hoon?
+
+Victim mindset ki ek awaaz hoti hai.  
+"Mere saath hi kyun."  
+"Kuch nahi ho sakta."
+
+Agar yeh awaaz sunai de rahi hai,  
+toh yeh 3 sawaal poocho.
+
+Pehla.  
+Agar yeh possible hota,  
+toh kaisa dikhta?
+
+Doosra.  
+Sabse stupid, sabse easy step kya hai,  
+jo thodi si bhi progress de?
+
+Teesra.  
+Tum itne sure kyun ho  
+ki tum fail hi hoge?
+
+Ab doosre sawaal pe ek research.
+
+Harvard ki professor Teresa Amabile ne  
+7 companies ke 238 logon ki  
+lagbhag 12,000 daily diaries padhi.
+
+Sabse zyaada motivation kis din tha?  
+Bonus wale din nahi.  
+Jis din chhoti si bhi progress hui.
+
+Toh woh stupid easy step  
+stupid nahi hai.  
+Woh engine start karta hai.
+
+Par victim mindset se bahar aana  
+sirf aadha kaam hai.  
+Ab aata hai asli system.
+
+### Section 6: Now, goal, why
+
+Ab 9 sawaal.  
+Aur tumhe yeh yaad rakhne ki zaroorat nahi.
+
+Maine tumhare liye ek sheet banayi hai.  
+Usmein yeh saare sawaal hain,  
+aur kuch bonus sawaal bhi.
+
+Usko download karo, bharo,  
+aur apna plan khud bana lo.  
+Link description mein hai.
+
+Ek. Now.  
+Abhi tum actually kya kar rahe ho?
+
+Do. Goal.  
+12 mahine baad,  
+tum dost ke saath kya celebrate karoge?
+
+Detail mein likho.  
+Kaunsi jagah, kaunsa dost,  
+aur tum kya bol rahe ho.
+
+Teen. Why.  
+Yeh tumhe chahiye kyun?
+
+Par yahan ek trap hai.
+
+NYU ki psychologist Gabriele Oettingen ne  
+weight loss program mein  
+women ko ek saal track kiya.
+
+Jo sabse positive sapne dekhti thi,  
+unka weight sabse kam ghata.
+
+Kyunki dimaag ko lagta hai  
+goal mil hi gaya.  
+Aur energy gir jaati hai.
+
+Isiliye sapne ke saath,  
+agla sawaal zaroori hai.
+
+### Section 7: Problem, solutions, plan
+
+Chaar. Problem.  
+Raaste mein kya rok raha hai?  
+Kya cheez tumse procrastinate karwayegi?
+
+Oettingen isko mental contrasting kehti hain.  
+Pehle goal.  
+Phir uske saamne khada obstacle.
+
+Unki research mein,  
+yeh combination sirf sapne dekhne se  
+kahin zyaada action karwata hai.
+
+Paanch. Solutions.  
+Woh saare ideas likho  
+jo kaam kar sakte hain.
+
+Achhe ideas nahi.  
+Possible ideas.  
+Yeh farak yaad rakhna.
+
+Chhe. Plan.  
+Jo idea sabse easy ya sabse pasand hai,  
+uska rough plan.
+
+Rough. Perfect nahi.
+
+Aur plan banate waqt,  
+ek cheez yaad rakhna.
+
+1994 mein Canada mein 37 students se poocha,  
+thesis kitne din mein khatam hogi?
+
+Average jawab, 34 din.  
+Actual laga, 55 din.
+
+Toh jo time socha hai,  
+usme lagbhag aadha aur jodo.
+
+### Section 8: Next step, help, environment
+
+Saat. Next step.  
+Aaj, abhi,  
+kaunsa ek kaam?
+
+Aur usko aise likho.  
+"Kal subah 7 baje,  
+chai ke baad, main yeh karunga."
+
+Isko implementation intention kehte hain.  
+94 studies.  
+8,000 se zyaada log.
+
+Jinhone kab, kahan aur kaise likha,  
+unke goals poore hone ke chances  
+kaafi zyaada the.
+
+Aath. Help.  
+Kaun ya kya  
+tumhare gaps bhar sakta hai?
+
+Hum help maangne se darte hain.  
+Lagta hai log mana kar denge.
+
+Stanford aur Columbia ki research mein,  
+logon ne 50% tak underestimate kiya  
+ki kitne log haan bolenge.
+
+Toh poocho.  
+Zyaadatar log haan hi bolenge.
+
+Nau. Environment.
+
+Aise log aur aisi jagah chuno  
+jo motivation badhaye,  
+aur temptation door rakhe.
+
+USC ki psychologist Wendy Wood ke hisaab se,  
+hum roz jo karte hain,  
+uska lagbhag 43% bina soche hota hai.
+
+Toh environment set karo.  
+Phir environment tumhare liye kaam karega.
+
+Par agar tum already kaam kar rahe ho?  
+Toh tumhare liye 2 sawaal aur hain.
+
+### Section 9: If you're already working on it
+
+Ek.  
+Jab tum jeet jaoge,  
+toh life kaisi dikhegi? Detail mein.
+
+Do.  
+Jo tum aaj kar rahe ho,  
+uska tumhare goal se connection kya hai?
+
+Kyunki busy hona  
+aur progress karna  
+ek cheez nahi hai.
+
+### Section 10: The Bezos test
+
+Ab woh test,  
+jiske liye maine kaha tha end tak ruko.
+
+1994 mein Jeff Bezos  
+Wall Street pe ek badi job kar rahe the.  
+Unke paas ek idea tha. Internet pe books bechna.
+
+Unhe khud lagta tha,  
+success ke chances sirf 30% hain.
+
+Toh unhone khud se ek sawaal poocha.  
+"Jab main 80 saal ka hounga,  
+kya mujhe try karne ka regret hoga?"
+
+Jawab tha, nahi.  
+Regret hoga try na karne ka.  
+Toh job chhodi. Aur Amazon shuru kiya.
+
+Bezos isko regret minimization kehte hain.  
+Aur science bhi yahi kehti hai.
+
+Cornell ke psychologist Thomas Gilovich ne  
+logon se unke sabse bade regrets poochhe.
+
+4 mein se 3 logon ka regret  
+woh tha jo unhone kiya hi nahi.
+
+Galat kaam ka nahi.  
+Na kiye kaam ka.
+
+Hum "bure" plans ko underestimate karte hain,  
+jo actually kaam kar sakte hain.  
+Aur "pakke" plans ka wait karte rehte hain.
+
+Woh "bura" idea  
+jo tumne try hi nahi kiya,  
+wahi sabse zyaada chubhta hai.
+
+### Section 11: Founder note
+
+Ek short note, as a founder.
+
+Jab tum next step pe baithte ho,  
+kuch din extra push chahiye hota hai.  
+Uske liye maine Smart Caffeine banaya.
+
+Ismein 80 milligram caffeine hai,  
+aur 160 milligram L-theanine.
+
+L-theanine ek amino acid hai,  
+jo naturally chai mein milta hai.
+
+Yeh tongue pe seconds mein melt ho jaata hai,  
+aur GMP-certified facility mein banta hai.
+
+Pehle system.  
+Phir Smart Caffeine.
+
+Din ke pehle half mein lo.  
+Link description mein hai.
+
+### Section 12: Outro
+
+Toh agar kal main uthun,  
+aur stuck feel karun,  
+toh yahi system.
+
+Kya main kaam kar raha hoon?  
+Kahin victim mindset mein toh nahi?  
+Aur 9 sawaal, ek sheet pe.
+
+Yaad hai, shuru mein maine kaha tha,  
+haar maan lena brain ka default hai.
+
+Par default, final nahi hai.
+
+Toh aaj apne ideas ko  
+achha hone ki zaroorat se azaad kar do.
+
+Bas itna kaafi hai  
+ki woh possible hain.
+
+It could work.
+
+Aur jab doubt ho,  
+toh Bezos wala sawaal poocho.  
+80 saal ki umar mein, kya regret hoga?
+
+Sheet download karo.  
+Link description mein hai.  
+Aur aaj hi apni ek problem pe bharo.
+
+Comments mein likho,  
+tumhari woh ek problem kya hai,  
+aur uska sabse stupid, easy first step.
+
+Milte hain next video mein.
+
+## EP07: If I Was Addicted to My Phone, This Is the System I'd Follow
+
+### Section 1: Hook
+
+Tum din mein 70 se 80 baar phone uthate ho.  
+Aur aadhi baar,  
+tumhe pata bhi nahi hota kyun.
+
+BCG ne India mein 1,000 se zyaada logon ka  
+phone data ek mahine tak track kiya.  
+Har click. Har swipe.
+
+Yeh guess nahi hai.  
+Yeh data hai.
+
+Google ke former design ethicist Tristan Harris  
+kehte hain,  
+tumhari jeb mein ek slot machine hai.
+
+Toh agar kal main uthun,  
+aur phone ka buri tarah addict ho jaaun,  
+toh yeh 5 steps hain jo main follow karunga.
+
+Aur step 4 mein ek cheez hai  
+jo willpower se zyaada kaam karti hai.
+
+Kyunki agar hum woh life nahi jee paaye  
+jo hum actually chahte hain,  
+toh woh iski wajah se hoga.
+
+Toh dhyan se suno.
+
+### Section 2: Who I am
+
+Main Rahul Kaul hoon.  
+Smart Caffeine ka founder.
+
+Maine 2 successful businesses banaye hain.  
+Mera poora kaam hi focus ke around hai.
+
+Har step ke peeche research hai.  
+Links description mein hain.
+
+### Section 3: Step 1, catch the reach
+
+Step number 1.  
+Reach ko pakdo.
+
+Jaise hi haath phone ki taraf jaaye,  
+ruko.
+
+Aur khud se poocho,  
+main abhi actually feel kya kar raha hoon?
+
+Zyaadatar time jawab hoga,  
+bore ho raha hoon.  
+Ya tension hai.
+
+Ya kisi kaam se bhaag raha hoon.
+
+Alag alag countries ki studies mein,  
+yeh pattern baar baar mila hai.
+
+Jin logon ko boredom zyaada bura lagta hai,  
+woh phone bhi zyaada use karte hain.
+
+London School of Economics ki 2021 ki study mein,  
+logon ne camera pehen ke  
+apna asli phone use record kiya.
+
+1,000 se zyaada baar phone uthaya gaya.  
+Aur 10 mein se 9 baar,  
+koi notification aaya hi nahi tha.
+
+Matlab phone tumhe nahi bulata.  
+Tum khud usko uthate ho.
+
+Toh phone problem nahi hai.  
+Phone ek symptom hai.  
+Asli cheez woh feeling hai.
+
+Par feeling pakadna kaafi nahi hai.  
+Kyunki phone aksar wahin pada hota hai,  
+jahan tum sabse weak ho.
+
+### Section 4: Step 2, find your leaky spots
+
+Step number 2.  
+Apne leaky spots dhoondo.
+
+EY ki 2025 report ke hisaab se,  
+India mein average insaan  
+roz lagbhag 5 ghante phone pe hai.
+
+Yeh time kahin na kahin se  
+leak ho raha hai.
+
+Tum sabse zyaada scroll kahan karte ho?
+
+Agar bed mein,  
+toh charger room ke bahar lagao.
+
+UCSF ne 653 adults ka  
+30 din ka phone data track kiya.
+
+Jo log sone ke time phone chalate the,  
+unhe neend aane mein zyaada time laga,  
+aur unki neend bhi kharab thi.
+
+Agar desk pe,  
+toh phone apni reach se door rakho.
+
+Agar gym mein,  
+toh locker mein chhod do.
+
+Par agar phone haath mein aa hi gaya,  
+toh usko itna boring bana do  
+ki tum khud hi rakh do.
+
+### Section 5: Step 3, make it boring
+
+Step number 3.  
+Phone ko boring bana do.
+
+Jo apps kaam ki nahi,  
+delete.
+
+Phone ko grayscale pe daalo.
+
+2020 mein 161 college students pe study hui.  
+Phone grayscale karte hi,  
+screen time roz lagbhag 38 minute kam ho gaya.
+
+Phir notifications.  
+Do Not Disturb on rakho,  
+aur notifications ko batch karo.
+
+2019 mein Dan Ariely ki team ne  
+237 logon pe ek experiment kiya.  
+Notifications din mein sirf 3 baar aaye.
+
+2 hafte baad log  
+zyaada focused aur productive the,  
+aur phone pe zyaada control feel karte the.
+
+Par jinke notifications poori tarah band the,  
+unhe miss out karne ki anxiety hone lagi.
+
+Toh total silence nahi.  
+Din mein 3 fixed check-ins.
+
+Aur social media pe time limit lagao.
+
+University of Pennsylvania ki study mein,  
+143 students ne Instagram, Facebook aur Snapchat,  
+har app ko 10 minute roz tak limit kiya.
+
+Sirf 3 hafte mein,  
+unki loneliness aur depression  
+kam ho gaye.
+
+Aur yeh wallpaper  
+apni home screen pe laga lo.  
+Abhi screenshot le lo.
+
+Par phone boring ho gaya,  
+toh ek khaali jagah ban jaati hai.  
+Aur woh jagah bharni padegi.
+
+### Section 6: Step 4, replace, don't resist
+
+Step number 4.  
+Replace karo, resist nahi.
+
+Yahi hai woh cheez  
+jo willpower se zyaada kaam karti hai.
+
+Habits ko hum delete nahi kar sakte.  
+Unhe sirf replace kar sakte hain.
+
+USC ki psychologist Wendy Wood ke hisaab se,  
+hum roz jo karte hain,  
+uska lagbhag 43% habit hai. Bina soche.
+
+Jo kaam karta hai,  
+woh hai environment badalna,  
+aur same trigger pe ek naya kaam.
+
+Toh jahan phone rakhte the,  
+wahan ek notebook rakho.
+
+Ya jab scroll karne ka mann ho,  
+toh 5 push-ups.
+
+Main roz workout karta hoon,  
+toh mere liye yeh sabse easy swap hai.
+
+Par tum slip karoge.  
+Pakka.  
+Aur isiliye step 5 hai.
+
+### Section 7: Step 5, when you slip
+
+Step number 5.  
+Jab slip karo,  
+toh pehle samjho, slip hota kyun hai.
+
+Yaad hai, woh slot machine?
+
+1950s mein psychologist B. F. Skinner ne dikhaya,  
+jab reward kabhi kabhi milta hai,  
+aur pata nahi kab milega,
+
+toh habit aur bhi pakki ho jaati hai.
+
+Slot machine aise hi kaam karti hai.  
+Aur Tristan Harris ke hisaab se,  
+tumhari feed bhi.
+
+Har baar neeche khinch ke refresh karte ho,  
+tum lever kheench rahe ho.
+
+Zyaadatar scroll mein kuch nahi milta.  
+Par kabhi kabhi, kuch achha mil jaata hai.  
+Aur wahi tumhe wapas laata hai.
+
+Toh slip pe khud ko blame mat karo.  
+Bas ek sawaal poocho.
+
+"Kya yeh abhi  
+meri life better kar raha hai?"
+
+Agar jawab nahi hai,  
+phone neeche.
+
+Yeh fight willpower se kam,  
+aur design se zyaada jeeti jaati hai.
+
+Agar lagta hai ki phone pe control nahi hai,  
+aur neend, padhai ya relationships kharab ho rahe hain,  
+toh doctor ya counsellor se baat karo.
+
+### Section 8: Founder note
+
+Ek short note, as a founder.
+
+Jab phone hata ke kaam pe baithte ho,  
+kuch din thoda extra support chahiye hota hai.  
+Uske liye maine Smart Caffeine banaya.
+
+Ismein 80 milligram caffeine hai,  
+aur 160 milligram L-theanine.
+
+L-theanine ek amino acid hai,  
+jo naturally chai mein milta hai.
+
+Yeh tongue pe seconds mein melt ho jaata hai,  
+aur GMP-certified facility mein banta hai.
+
+Pehle system.  
+Phir Smart Caffeine.
+
+Aur achhi neend ka koi replacement nahi.  
+Koi bhi caffeine ho,  
+din ke pehle half mein lo.
+
+Link description mein hai.
+
+### Section 9: Outro
+
+Toh agar kal main uthun,  
+aur phone ka addict ho jaaun,  
+toh yahi 5 steps.
+
+Reach ko pakdo.  
+Leaky spots dhoondo.  
+Phone ko boring banao.
+
+Replace karo, resist nahi.  
+Aur slip pe, ek sawaal.
+
+Slot machine tumhari jeb mein hai.  
+Par lever kheenchna hai ya nahi,  
+yeh decision tumhara hai.
+
+Is video ko sirf save mat karo.  
+Use karo.
+
+Wallpaper lagao.  
+Aur comments mein likho,  
+tumhara sabse bada leaky spot kaunsa hai.
+
+Milte hain next video mein.
+
+## EP08: If My Problems Kept Coming Back, This Is the System I'd Follow
+
+### Section 1: Hook
+
+Socho tumhari salary  
+50,000 se 60,000 ho gayi.
+
+Tum decide karte ho,  
+ab har mahine 10,000 save karunga.
+
+Ek saal baad?  
+Savings zero.
+
+Salary badli.  
+Result nahi badla.
+
+Aur yeh sirf paison ki baat nahi hai.  
+Weight ghata, phir wapas aa gaya.  
+Wahi fight, har mahine.
+
+Kyunki problem tum nahi the.  
+Problem system tha.
+
+Toh agar meri problems baar baar wapas aati,  
+toh yeh 5 steps hain  
+jo main follow karunga.
+
+Aur step 5 mein ek change hai,  
+jo ek baar karo,  
+aur hamesha kaam karta rahega.
+
+Toh end tak ruko.
+
+### Section 2: Who I am
+
+Main Rahul Kaul hoon.  
+Smart Caffeine ka founder.
+
+Maine 2 successful businesses banaye hain.  
+Roz workout karta hoon.  
+Aur roz lock in karta hoon.
+
+Har point ke peeche research hai.  
+Links description mein hain.
+
+### Section 3: Step 1, look below the surface
+
+Step number 1.  
+Surface ke neeche dekho.
+
+Ek iceberg socho.
+
+Upar jo dikhta hai, woh event hai.  
+Mahine ke end mein paise khatam.
+
+Uske neeche pattern hai.  
+Har mahine paise khatam.
+
+Aur sabse neeche structure hai.  
+Woh setup jo yeh pattern banata hai.
+
+Jaise saare paise ek hi account mein,  
+aur jo aaya, woh kharch.
+
+Zyaadatar log effort event pe lagate hain.  
+Wahan effort sabse kam kaam karta hai.
+
+Toh rule simple hai.  
+Agar same problem 2 baar ho,  
+toh sirf fix mat karo. Cause dhoondo.
+
+Par cause mil gaya,  
+toh pata kaise chale ki kya badalna hai?
+
+### Section 4: Step 2, watch the tap, not the tank
+
+Step number 2.  
+Tank nahi, tap dekho.
+
+Ek bathtub socho.  
+Jo paani bhara hai, woh stock hai.
+
+Tap se paani aata hai.  
+Drain se paani jaata hai.  
+Yeh flows hain.
+
+Savings ek stock hai.  
+Fitness ek stock hai.  
+Skills bhi stock hain.
+
+Stock ko tum directly badal nahi sakte.  
+Sirf tap aur drain badal sakte ho.
+
+Isiliye ek achha mahina  
+bank balance mein dikhta bhi nahi.  
+Aur log yahin give up karte hain.
+
+Roz total check karte hain,  
+jab control sirf flow pe hai.
+
+Toh likho,  
+kya add karta hai, kya kam karta hai.  
+Aur sirf un do cheezon pe kaam karo.
+
+Par kuch flows  
+khud ko hi bada karte rehte hain.
+
+### Section 5: Step 3, spot the loops
+
+Step number 3.  
+Loops pehchaano.
+
+Savings pe interest milta hai.  
+Interest savings mein judta hai.  
+Agle saal aur zyaada interest.
+
+Isko reinforcing loop kehte hain.  
+Jitna zyaada, utni tez growth.
+
+Par yahi loop ulta bhi chalta hai.
+
+Mahine ke end mein paise kam pade,  
+toh credit card se gap bhar diya.
+
+Agle mahine normal bills,  
+plus card ka bill,  
+plus interest.
+
+Gap aur bada.  
+Card phir se nikla.
+
+Isko kehte hain fix that fails.  
+Aaj relief, kal bada problem.
+
+Simple test.  
+Agar ek fix baar baar chahiye,  
+toh woh fix hi problem hai.
+
+Par loop pehchaan liya.  
+Ab push kahan karna hai?
+
+### Section 6: Step 4, find the bottleneck
+
+Step number 4.  
+Bottleneck dhoondo.
+
+Ek restaurant kitchen socho.  
+Har order 5 steps se guzarta hai.
+
+4 steps ek ghante mein 40 orders karte hain.  
+Grill sirf 15.
+
+Toh kitchen ek ghante mein  
+sirf 15 orders deta hai.
+
+Faster waiter rakh lo.  
+Kuch nahi badlega.  
+Har order grill pe ruka hai.
+
+Isko Theory of Constraints kehte hain.  
+Eliyahu Goldratt ne 1984 mein  
+apni book The Goal mein samjhaya.
+
+Tumhari life mein bhi aisa hi hai.
+
+Ek designer roz 9 ghante kaam karti hai.  
+Par har project client approval pe atka hai.  
+Approval mein ek hafta lagta hai.
+
+Extra design hours se  
+bas line lambi hoti hai.
+
+Toh apne goal ke saare steps likho.  
+Sabse slow step dhoondo.  
+Sirf usko fix karo.
+
+Aur fix hote hi,  
+koi aur step sabse slow hoga.  
+Toh phir se check karo.
+
+Ab aata hai woh step  
+jo maine shuru mein promise kiya tha.
+
+### Section 7: Step 5, push where it counts
+
+Step number 5.  
+Sahi jagah push karo.
+
+Har system mein kuch jagah hoti hain  
+jahan chhota sa push,  
+bada result deta hai.
+
+Inhe leverage points kehte hain.  
+MIT ki scientist Donella Meadows ne  
+inki poori list banayi.
+
+Simple words mein,  
+4 levels hain.  
+Weak se strong.
+
+Level 1. Amounts.  
+Thoda zyaada, thoda kam.
+
+Effort sabse zyaada yahin jaata hai.  
+Result sabse kam.
+
+Level 2. Habits.  
+Jo tum roz bina soche karte ho.
+
+Level 3. Rules.  
+Decision jo ek baar lo,  
+aur phir kabhi lena hi na pade.
+
+"Bedroom mein phone nahi."  
+Bas. Roz ka decision khatam.
+
+Level 4. Aim.  
+Poora system kis cheez ke liye hai?
+
+Jo busy dikhne ke liye kaam karta hai,  
+aur jo kaam khatam karne ke liye,  
+dono ka din alag dikhta hai.
+
+Ab woh salary wala case yaad karo.
+
+Har shaam decide karna ki kam kharch karunga,  
+roz effort leta hai.  
+Aur aksar fail hota hai.
+
+Uski jagah ek rule.  
+Salary aate hi,  
+10,000 automatic savings mein.
+
+Ek baar setup.  
+Phir har mahine, bina effort.
+
+Nobel Prize winner economist Richard Thaler  
+aur Shlomo Benartzi ne  
+ek company mein yahi system lagaya.
+
+Savings automatic badhti gayi.  
+Logon ka saving rate  
+3.5% se 13.6% ho gaya.
+
+Lagbhag 4 saal mein.
+
+Wahi log. Wahi salary.  
+Bas system alag.
+
+Aur ek rule yaad rakho.  
+Koi change 2 baar fail ho,  
+toh ek level upar jao.
+
+### Section 8: Setup beats willpower
+
+Ek last cheez.
+
+Jab koi galat kaam karta hai,  
+hum kehte hain, lazy hai.
+
+Par zyaadatar,  
+behaviour setup se aata hai.  
+Character se nahi.
+
+Psychologist Wilhelm Hofmann aur Roy Baumeister ki team ne  
+205 logon pe ek study ki.
+
+Ek hafte tak, din mein kai baar,  
+unse unki temptations poochi gayi.
+
+Jinka self-control strong tha,  
+unhone willpower zyaada use nahi ki.
+
+Unki life mein temptations hi kam thi.  
+Kyunki unka setup aisa tha.
+
+Toh jo karna hai, usko easy banao.  
+Jo nahi karna, usko door rakho.
+
+Aur change ke baad, time do.  
+Result turant nahi dikhega.
+
+UCL ki research mein,  
+ek nayi habit ko automatic banne mein  
+average 66 din lage.
+
+Toh shuru mein result mat dekho.  
+Bas dekho, kiya ya nahi kiya.
+
+### Section 9: Founder note
+
+Ek short note, as a founder.
+
+Naya system shuru karna,  
+pehle kuch din mushkil lagta hai.  
+Uske liye maine Smart Caffeine banaya.
+
+Ismein 80 milligram caffeine hai,  
+aur 160 milligram L-theanine.
+
+L-theanine ek amino acid hai,  
+jo naturally chai mein milta hai.
+
+Yeh tongue pe seconds mein melt ho jaata hai,  
+aur GMP-certified facility mein banta hai.
+
+Pehle system.  
+Phir Smart Caffeine.
+
+Din ke pehle half mein lo.  
+Link description mein hai.
+
+### Section 10: Outro
+
+Toh wapas us salary pe chalte hain.  
+50,000 se 60,000.  
+Aur savings zero.
+
+Ab tumhe pata hai kyun.  
+Problem tum nahi the.  
+Problem system tha.
+
+Surface ke neeche dekho.  
+Tank nahi, tap dekho.  
+Loops pehchaano.
+
+Bottleneck dhoondo.  
+Aur sahi jagah push karo.
+
+James Clear ne Atomic Habits mein likha,  
+tum apne goals ke level tak nahi uthte.  
+Tum apne system ke level tak girte ho.
+
+Toh aaj ek kaam karo.  
+Apni ek problem lo,  
+jo baar baar wapas aati hai.
+
+Aur comments mein likho,  
+uske neeche ka system kya hai.
+
+Milte hain next video mein.
+
+## EP09: If I Wanted a Healthy Gut (and a Calmer Mind), This Is the System I'd Follow
+
+### Section 1: Hook
+
+Tumhare pet mein 100 million neurons hain.  
+Itne,  
+ki scientists isko second brain kehte hain.
+
+Aur tumhare body ka 95% serotonin  
+dimaag mein nahi,  
+pet mein hota hai.
+
+Matlab "gut feeling" sirf ek phrase nahi hai.  
+Woh biology hai.
+
+Toh agar kal main uthun,  
+aur mera pet aur mera mood,  
+dono kharab hon,
+
+toh yeh 5 steps hain jo main follow karunga.
+
+Aur step 3 mein ek desi cheez hai,  
+jo tumhari kitchen mein already hai,  
+aur jo Stanford ki study mein jeet gayi.
+
+Toh end tak ruko.
+
+### Section 2: Who I am
+
+Main Rahul Kaul hoon.  
+Smart Caffeine ka founder.
+
+Maine 2 successful businesses banaye hain.  
+Roz workout karta hoon.  
+Aur roz lock in karta hoon.
+
+Yeh video based hai  
+Dr Prateek Sharma ke article pe.
+
+Gut ke world-famous doctor.  
+University of Kansas mein professor.  
+Aur 2026 mein unhe Padma Shri mila.
+
+Har point ke peeche research hai.  
+Links description mein hain.
+
+### Section 3: The second brain
+
+Pehle samjho, yeh second brain hai kya.
+
+Columbia University ke Dr Michael Gershon ne  
+1998 mein ek book likhi.  
+Naam tha, The Second Brain.
+
+Unhone dikhaya,  
+pet ki deewaron mein neurons ka ek jaal hai.  
+Lagbhag 100 million.
+
+Aur pet aur dimaag  
+roz baat karte hain.
+
+Nerves se.  
+Hormones se.  
+Aur pet ke bacteria se.
+
+Inke beech ek lambi nerve hai.  
+Vagus nerve.
+
+Aur research kehti hai,  
+iske lagbhag 80% wires  
+pet se dimaag ki taraf signal le jaate hain.
+
+Matlab pet zyaada bolta hai.  
+Dimaag zyaada sunta hai.
+
+Toh sawaal yeh hai,  
+tumhara pet roz dimaag ko kya bol raha hai?
+
+Dr Sharma ke hisaab se,  
+healthy gut ke 3 signs hain.
+
+Variety. Stability.  
+Aur bounce back karne ki power.
+
+Aur yeh 5 steps  
+teeno banate hain.
+
+### Section 4: Step 1, eat on a rhythm
+
+Step number 1.  
+Rhythm pe khao.
+
+Dr Sharma kehte hain,  
+gut ko rhythm pasand hai.
+
+Roz same time pe khana.  
+Same time pe sona.  
+Paani. Movement. Thoda calm.
+
+Aur kaise khaate ho,  
+woh bhi matter karta hai.
+
+5 minute mein bhaag ke khaaya salad,  
+aur aaram se baith ke khaaya salad,  
+pet ke liye same nahi hai.
+
+Toh phone side mein.  
+Baith ke khao.  
+Dhire khao.
+
+Par rhythm sirf time hai.  
+Plate mein kya hai,  
+woh agla step hai.
+
+### Section 5: Step 2, eat 30 plants a week
+
+Step number 2.  
+Hafte mein 30 plants.
+
+Sunne mein zyaada lagta hai.  
+Par isme sab count hota hai.
+
+Sabzi. Fruit. Dal.  
+Nuts. Seeds.  
+Aur masale bhi.
+
+American Gut Project ne  
+15,000 se zyaada samples check kiye.
+
+Jo log hafte mein 30 ya zyaada plants khaate the,  
+unke gut mein bacteria ki variety  
+kahin zyaada thi.
+
+Aur variety hi  
+healthy gut ka pehla sign hai.
+
+Ek cheez yaad rakhna.  
+Fibre tabhi kaam karta hai,  
+jab saath mein paani bhi piyo.
+
+Aur good news.  
+Tumhara taste bhi badalta hai.
+
+Dr Sharma kehte hain,  
+jo tum baar baar khaate ho,  
+tumhari zubaan wahi pasand karne lagti hai.
+
+Toh shuru mein mushkil lagega.  
+Phir aadat ban jaayegi.
+
+Par plants pet ke bacteria ka khana hain.  
+Ab bacteria khud kahan se aayein?
+
+### Section 6: Step 3, go desi fermented
+
+Step number 3.  
+Desi fermented food khao.
+
+Aur yahi hai woh cheez  
+jo tumhari kitchen mein already hai.
+
+2021 mein Stanford ke scientists ne  
+36 adults ko 10 hafte tak study kiya.
+
+Ek group ne roz fermented food khaaya.  
+Dahi. Kefir. Kimchi.
+
+Unke gut mein bacteria ki variety badhi.
+
+Aur body mein inflammation ke  
+19 signals kam ho gaye.
+
+Doosre group ne sirf fibre badhaya.  
+Unki variety 10 hafte mein nahi badli.
+
+Ab socho, hamare paas kya hai.
+
+Dahi. Idli. Dosa.  
+Dhokla. Kanji.  
+Panta bhaat.
+
+Dr Sharma kehte hain,  
+yeh packaged supplements se behtar hain.
+
+Toh roz ek fermented cheez.  
+Bas itna.
+
+Par sirf khaana kaafi nahi.  
+Khane ke baad kya karte ho,  
+woh bhi matter karta hai.
+
+### Section 7: Step 4, walk after meals
+
+Step number 4.  
+Khane ke baad walk.
+
+2023 mein German researchers ne  
+8 studies ko combine kiya.
+
+Khane ke baad walk,  
+khane se pehle walk se  
+sugar spike pe zyaada kaam karti hai.
+
+Aur jitni jaldi chalo,  
+utna better.
+
+Aur doosri research kehti hai,  
+2 se 5 minute ki halki walk bhi  
+sugar spike kam karti hai.
+
+Toh lunch ke baad  
+seedha chair pe mat baitho.
+
+10 minute walk.  
+Phone pe baat karni hai?  
+Chalte chalte karo.
+
+Par tum sab kuch sahi karo,  
+aur phir bhi pet kharab ho,  
+toh culprit plate mein nahi, dimaag mein hai.
+
+### Section 8: Step 5, break the stress loop
+
+Step number 5.  
+Stress loop todo.
+
+Yaad hai, vagus nerve?  
+Woh road dono taraf chalti hai.
+
+Stress hota hai,  
+toh pet kharab hota hai.
+
+Pet kharab hota hai,  
+toh stress aur badhta hai.
+
+Dr Sharma isko vicious cycle kehte hain.
+
+Exam se pehle pet mein gadbad.  
+Presentation se pehle bathroom.  
+Yeh coincidence nahi hai.
+
+Toh loop ko kahin se todo.
+
+Khane se pehle 5 deep breaths.  
+Raat ko 7 se 8 ghante neend.  
+Aur roz thoda movement.
+
+Main roz workout karta hoon.  
+Mere liye yahi sabse bada stress breaker hai.
+
+Par ek sawaal bachta hai.  
+Kya kabhi pizza khaana mana hai?
+
+### Section 9: Patterns, not events
+
+Nahi.
+
+Dr Sharma kehte hain,  
+gut patterns pe react karta hai.  
+Ek din pe nahi.
+
+Kabhi kabhi junk theek hai.  
+Problem tab hai,  
+jab woh daily habit ban jaaye.
+
+Aur iska proof hai.
+
+NIH ke scientist Kevin Hall ne  
+20 logon ko 4 hafte lab mein rakha.
+
+2 hafte ultra-processed khana.  
+2 hafte real khana.
+
+Ultra-processed pe,  
+log roz lagbhag 500 calories zyaada khaa gaye.
+
+Aur sirf 2 hafte mein,  
+lagbhag 1 kilo weight badh gaya.
+
+Toh perfect mat bano.  
+Consistent bano.
+
+### Section 10: Your decade plan
+
+Aur umar ke saath,  
+focus thoda badalta hai.
+
+20s mein.  
+Base banao.  
+Fibre aur variety.
+
+30s mein.  
+Stress control karo.  
+Time pe khao.
+
+40s mein.  
+Protein plus fibre.  
+Aur khane ke baad walk.
+
+50s mein.  
+Paani piyo.  
+Constipation ko ignore mat karo.
+
+Acidity baar baar ho,  
+toh doctor ko dikhao.
+
+60 ke baad.  
+Chalte raho.
+
+Aur kisi bhi umar mein,  
+yeh 3 cheezein kabhi ignore mat karna.
+
+Bina wajah weight girna.  
+Bleeding.  
+Ya khana nigalne mein dikkat.
+
+Inmein se kuch bhi ho,  
+toh seedha doctor.
+
+### Section 11: Founder note
+
+Ek short note, as a founder.
+
+Rhythm ki baat ki.  
+Mera rhythm hai workout, kaam,  
+aur din ke pehle half mein focus.
+
+Uske liye maine Smart Caffeine banaya.
+
+Ismein 80 milligram caffeine hai,  
+aur 160 milligram L-theanine.
+
+L-theanine ek amino acid hai,  
+jo naturally chai mein milta hai.
+
+Yeh tongue pe seconds mein melt ho jaata hai,  
+aur GMP-certified facility mein banta hai.
+
+Pehle system.  
+Phir Smart Caffeine.
+
+Din ke pehle half mein lo.  
+Link description mein hai.
+
+### Section 12: Outro
+
+Toh yaad hai,  
+100 million neurons.  
+Second brain.
+
+Agar kal main uthun,  
+aur pet aur mood dono kharab hon,  
+toh yahi 5 steps.
+
+Rhythm pe khao.  
+Hafte mein 30 plants.  
+Roz ek desi fermented cheez.
+
+Khane ke baad walk.  
+Aur stress loop todo.
+
+Tumhara pet roz dimaag se baat karta hai.  
+Toh pet ka khayal rakhna,  
+dimaag ka khayal rakhna hai.
+
+Aaj ek kaam karo.  
+Comments mein likho,  
+tumhari favourite desi fermented cheez kaunsi hai.
+
+Milte hain next video mein.
