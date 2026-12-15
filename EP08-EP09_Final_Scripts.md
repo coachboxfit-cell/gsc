@@ -4,116 +4,153 @@
 
 ### Section 1: Hook
 
-Your salary went from 50,000 to 60,000, but you're still broke before the 25th, and the reason is not you, it's your system.  
-Income 10,000 badhi aur kharch bhi 10,000 badh gaya, isko lifestyle creep kehte hain.  
-Aur yahi pattern weight mein bhi dikhta hai, jab diet ke baad weight kam hota hai aur phir wapas aa jaata hai.  
-Aur jo mistake hum sab karte hain, woh hai har baar event ko fix karna, us system ko nahi jo event banata hai.
+Your salary went from 50,000 to 60,000, but you're still broke before the 25th.  
+And the reason is not you, the reason is your system.  
+Income 10,000 badhi aur kharch bhi 10,000 badh gaya, isko lifestyle creep kehte hain.
+
+Weight mein bhi yahi pattern hai, diet ke baad weight kam hota hai aur phir wapas aa jaata hai.  
+Aur mistake yeh hai ki hum har baar event fix karte hain, system nahi.
 
 ### Section 2: The turn and who I am
 
-Is video mein main tumhe systems thinking ke 5 tools dunga, jo engineers aur economists complex problems samajhne ke liye use karte hain.  
-Aur step 5 mein ek experiment hai, jisme ek simple rule se logon ka saving rate 3.5% se 13.6% ho gaya.  
+Is video mein main tumhe systems thinking ke 5 tools dunga.  
+Engineers aur economists yahi tools complex problems samajhne ke liye use karte hain.  
+Aur step 5 mein ek rule hai, jisse logon ka saving rate 3.5% se 13.6% ho gaya.
+
 Main Rahul Kaul hoon, Smart Caffeine ka founder, aur maine 2 successful businesses banaye hain.  
-Main opinion pe nahi, science pe rely karta hoon, isliye har point ka source description mein hai.
+Main opinion pe nahi, science pe rely karta hoon, isliye har source description mein hai.
 
 ### Section 3: Step 1, the iceberg model
 
 Step 1 hai iceberg model, jo kehta hai ki har problem ke 3 levels hote hain.  
-Sabse upar event hai, jaise "is mahine paise khatam ho gaye", jo ek baar hota hai aur sabko dikhta hai.  
-Uske neeche pattern hai, jaise "har mahine 25 tareekh tak paise khatam", jo baar baar hota hai.
+Sabse upar event hai, jaise "is mahine paise khatam ho gaye", jo sabko dikhta hai.  
+Uske neeche pattern hai, jaise "har mahine 25 tareekh tak paise khatam".
 
-Aur sabse neeche structure hai, woh setup jo yeh pattern banata hai.  
-Jaise saari salary ek hi account mein aana, koi limit na hona, aur jo bacha wahi savings maanna.  
-Event fix karne se sirf aaj ki problem solve hoti hai, par structure badalne se pattern badalta hai.
+Aur sabse neeche structure hai, matlab woh setup jo yeh pattern banata hai.  
+Jaise saari salary ek account mein, koi limit nahi, aur jo bacha wahi savings.  
+Event fix karne se aaj ki problem jaati hai, par structure badalne se pattern badalta hai.
 
-Toh rule simple hai: agar same event 2 baar ho, toh woh pattern hai, aur tumhe structure dhoondhna hai.
+Toh rule simple hai: same event 2 baar ho, toh structure dhoondo.
 
 ### Section 4: Step 2, stocks and flows
 
-Step 2 hai stock aur flow, jisko Donella Meadows ne apni book Thinking in Systems mein bathtub se samjhaya.  
-Tub mein jo paani bhara hai woh stock hai, tap se jo aata hai woh inflow hai, aur drain se jo jaata hai woh outflow hai.  
-Tumhari savings stock hai, salary inflow hai, aur kharch outflow hai.
+Step 2 hai stock aur flow, jo Donella Meadows ne Thinking in Systems mein samjhaya.  
+Ek bathtub socho, jisme bhara hua paani stock hai.  
+Tap se aane wala paani inflow hai, aur drain se jaane wala paani outflow hai.
 
-Pehla rule yeh hai ki stock sirf flows se badalta hai, usko tum directly badal nahi sakte.  
-Doosra rule yeh hai ki flow badalne ka asar stock mein der se dikhta hai, aur isko delay kehte hain.  
-Weight, fitness aur skills, sab mein yeh delay hota hai, isliye log results dikhne se pehle hi chhod dete hain.
+Tumhari savings stock hai, salary inflow hai, aur kharch outflow hai.  
+Pehla rule: stock sirf flows se badalta hai, usko tum directly badal nahi sakte.  
+Doosra rule: flow badlo, toh stock mein asar der se dikhta hai, aur isko delay kehte hain.
 
-Isliye roz bank balance check karna galat metric hai, kyunki woh lagbhag roz same dikhega.  
-Sahi metric flow hai, matlab is mahine kitna paisa aaya aur kitna gaya.  
+Weight, fitness aur skills, sab mein delay hota hai, isliye log result dikhne se pehle chhod dete hain.  
+Toh sirf bank balance dekhna kaafi nahi, kyunki stock ka asar der se dikhta hai.  
+Sahi metric flow hai, matlab is mahine kitna aaya aur kitna gaya.
+
 Par kuch flows khud ko hi feed karte hain, aur yahan se loops shuru hote hain.
 
 ### Section 5: Step 3, feedback loops
 
 Step 3 hai feedback loops, aur yeh 2 type ke hote hain.  
-Pehla hai reinforcing loop, jisme output wapas input ban jaata hai, jaise savings pe interest, jo agle saal aur interest kamata hai.  
-Doosra hai balancing loop, jo system ko ek level pe rok ke rakhta hai, jaise AC ka thermostat jo room ko ek temperature pe rakhta hai.
+Pehla reinforcing loop hai, jisme output wapas input ban jaata hai.  
+Jaise savings pe interest milta hai, aur woh interest agle saal aur interest kamata hai.
 
-Ab hook wala salary case dekho, wahan ek balancing loop chal raha hai.  
+Doosra balancing loop hai, jo system ko ek level pe rok ke rakhta hai.  
+Jaise AC ka thermostat, jo room ko ek fixed temperature pe rakhta hai.  
+Hook wale salary case mein bhi ek balancing loop chal raha hai.
+
 Income badhi toh kharch bhi badha, aur savings wapas zero pe aa gayi.  
-Jab tak yeh loop nahi badlega, tab tak salary badhne se result nahi badlega.
+Jaise thermostat room ko ek temperature pe rakhta hai, waise yeh loop savings ko zero pe rakhta hai.  
+Jab tak yeh loop nahi badlega, salary badhne se result nahi badlega.
 
-MIT ke Peter Senge ne apni book The Fifth Discipline mein ek aur common pattern bataya, jiska naam hai fixes that fail.  
-Mahine ke end mein paise kam pade toh credit card se gap bhar diya, aur agle mahine bills ke saath card ka bill aur interest bhi aa gaya.  
-Gap pehle se bada ho gaya aur card phir se use hua, toh test yeh hai ki jo fix baar baar lagana pade, woh khud problem ka part hai.
+MIT ke Peter Senge ne The Fifth Discipline mein ek aur pattern bataya, fixes that fail.  
+Mahine ke end mein paise kam pade, toh credit card se gap bhar diya.  
+Agle mahine poora bill nahi bhara, toh normal bills ke saath card ka bill aur interest bhi aa gaya.
+
+Gap pehle se bada ho gaya, aur card phir se nikla.  
+Toh test yeh hai: jo fix baar baar lagana pade, woh khud problem ka part hai.
 
 ### Section 6: Step 4, the bottleneck
 
-Step 4 hai bottleneck, aur isko samajhne ke liye ek restaurant kitchen socho jahan har order 5 steps se guzarta hai.  
-4 steps ek ghante mein 40 orders kar sakte hain, par grill sirf 15 orders kar sakta hai.  
-Toh poore kitchen ka output 15 orders per hour hai, 40 nahi, kyunki system ka output uske sabse slow step ke barabar hota hai.
+Step 4 hai bottleneck, aur iske liye ek restaurant kitchen socho.  
+Har order 5 steps se guzarta hai, aur 4 steps har ghante 40 orders handle kar sakte hain.  
+Par 5th step, grill, ek ghante mein sirf 15 orders kar sakta hai.
 
-Isko Theory of Constraints kehte hain, aur Eliyahu Goldratt ne 1984 mein apni book The Goal mein yeh rule diya.  
-Faster waiter rakhne se kuch nahi badlega, bas grill ke aage line lambi ho jaayegi.
+Toh poore kitchen ka output 15 orders per hour hai, 40 nahi.  
+Kyunki kisi bhi system ka output uske sabse slow step ke barabar hota hai.  
+Eliyahu Goldratt ne 1984 mein The Goal mein isko Theory of Constraints kaha.
 
-Kaam mein bhi yahi hota hai, jaise ek designer jo roz 9 ghante kaam karti hai, par har project client approval pe 7 din atka rehta hai.  
+Faster waiter rakhne se kuch nahi badlega, bas grill ke aage line lambi hogi.  
+Kaam mein bhi yahi hota hai, jaise ek designer jo roz 9 ghante kaam karti hai.  
+Par har project client approval pe 7 din atka rehta hai.
+
 Wahan extra design hours se output nahi badhega, approval ka time kam karna padega.  
-Toh apne goal ke saare steps likho, sabse slow step dhoondo, sirf usko fix karo, aur phir dobara measure karo kyunki ab koi aur step bottleneck hoga.
+Toh apne goal ke saare steps likho, aur sabse slow step dhoondo.  
+Sirf usko fix karo, phir dobara measure karo, kyunki ab koi aur step bottleneck hoga.
 
 ### Section 7: Step 5, leverage points
 
-Step 5 hai leverage points, matlab system mein woh jagah jahan change karne se sabse zyaada asar hota hai.  
-1999 mein Donella Meadows ne ek essay likha, Places to Intervene in a System, jisme 12 leverage points the.  
+Step 5 hai leverage points, matlab woh jagah jahan change ka sabse zyaada asar hota hai.  
+1999 mein Donella Meadows ne ek essay mein aise 12 points ki list banayi.  
 Simple rakhne ke liye main inhe 4 levels mein rakhta hoon, weak se strong.
 
-Level 1 numbers hai, jaise budget 10% kam karna, aur Meadows ne khud likha ki numbers list mein sabse neeche hain.  
-Level 2 information hai, matlab kaunsa data tumhe kab dikhta hai.  
-Meadows ek example deti hain jahan Netherlands ke ek jaise gharon mein, jinka bijli meter front hall mein tha, unka bijli ka use lagbhag 30% kam tha.
+Level 1 numbers hai, jaise budget 10% kam karna.  
+Meadows ne khud likha ki numbers list mein sabse neeche hain.  
+Level 2 information hai, matlab kaunsa data tumhe kab dikhta hai.
+
+Meadows ek example deti hain, Netherlands ke kuch ek jaise gharon ka.  
+Jin gharon mein bijli ka meter front hall mein tha, wahan bijli ka use lagbhag 30% kam tha.  
+Same ghar, same log, bas data roz dikhne laga.
 
 Level 3 rules hai, matlab ek decision jo pehle se fix hai aur roz lena nahi padta.  
 Level 4 goal hai, matlab poora system actually kis cheez ko optimize kar raha hai.
 
-Ab salary case pe wapas chalo, jahan level 1 ka fix hai har din decide karna ki "is mahine kam kharch karunga".  
-Level 3 ka fix ek rule hai, aur Nobel Prize winner Richard Thaler aur Shlomo Benartzi ne yahi kiya, Save More Tomorrow program mein.  
-Employees ne pehle hi commit kiya ki har future raise ka ek hissa automatic savings mein jaayega, paisa haath mein aane se pehle.
+Ab salary case pe wapas chalo.  
+Level 1 ka fix hai har mahine willpower se kharch ka number kam karne ki koshish.  
+Level 3 ka fix ek rule hai, jo decision ko roz ki willpower se bahar nikaal deta hai.
 
-4 raises ke baad average saving rate 3.5% se 13.6% ho gaya, same log aur same company mein, sirf rule alag tha.  
-Aur ek practical rule yaad rakho, agar kisi level pe change 2 baar fail ho, toh ek level upar jao.
+Nobel Prize winner Richard Thaler aur Shlomo Benartzi ne Save More Tomorrow program banaya.  
+Employees ne pehle hi commit kiya ki har future raise ka ek hissa savings mein jaayega.  
+Aur yeh paisa haath mein aane se pehle hi automatic save ho jaata tha.
+
+Jinhone join kiya, unka average saving rate 4 raises ke baad 3.5% se 13.6% ho gaya.  
+Yeh exactly hook wali problem ka fix hai, kyunki raise kharch tak pahunchne se pehle save ho jaata tha.  
+Aur ek practical rule yaad rakho: kisi level pe change 2 baar fail ho, toh ek level upar jao.
 
 ### Section 8: Structure beats willpower
 
-Jab koi baar baar fail hota hai toh hum kehte hain ki woh lazy hai, par data kuch aur kehta hai.  
-Wilhelm Hofmann aur Roy Baumeister ki team ne 205 adults ko ek hafte tak track kiya, aur din mein kai baar phone pe unki temptations poochi.  
-7,000 se zyaada responses mein dikha ki jinka self-control strong tha, woh willpower zyaada use nahi kar rahe the, unke din mein temptations hi kam thi.
+Jab koi baar baar fail hota hai, toh hum kehte hain ki woh lazy hai.  
+Par Wilhelm Hofmann aur Roy Baumeister ki team ka data kuch aur kehta hai.  
+Unhone 205 adults ko ek hafta track kiya, aur din mein kai baar unki temptations poochi.
 
-Matlab unka structure aisa tha, isliye jo karna hai usko easy banao aur jo nahi karna usko door rakho.  
-Aur change ke baad result turant nahi aayega, kyunki yaad hai, har system mein delay hota hai.  
-UCL ki study mein nayi habit ko automatic banne mein average 66 din lage, aur range 18 se 254 din thi.  
-Toh pehle 2 mahine result measure mat karo, sirf yeh dekho ki kaam hua ya nahi.
+7,000 se zyaada responses mein ek pattern dikha.  
+Jinka self-control strong tha, woh willpower zyaada use hi nahi kar rahe the.  
+Unke din mein temptations hi kam thi, kyunki unka structure aisa tha.
+
+Toh jo karna hai usko easy banao, aur jo nahi karna usko door rakho.  
+Aur yaad rakho, har system mein delay hota hai, toh result turant nahi aayega.  
+UCL ki study mein nayi habit ko automatic banne mein average 66 din lage.
+
+Aur range 18 din se 254 din tak thi.  
+Toh pehle 2 mahine result mat dekho, sirf yeh dekho ki kaam hua ya nahi.
 
 ### Section 9: Founder note
 
-Ek short note as a founder: naya system shuru karna pehle kuch din mushkil lagta hai, aur uske liye maine Smart Caffeine banaya.  
-Ismein 80 milligram caffeine aur 160 milligram L-theanine hai, jo ek amino acid hai aur naturally chai mein milta hai.  
-Yeh tongue pe seconds mein melt ho jaata hai aur GMP-certified facility mein banta hai.  
-Pehle system, phir Smart Caffeine, isse din ke pehle half mein lo, aur link description mein hai.
+Ek short note as a founder: naya system pehle kuch din mushkil lagta hai.  
+Uske liye maine Smart Caffeine banaya, jisme 80 milligram caffeine aur 160 milligram L-theanine hai.  
+L-theanine ek amino acid hai, jo naturally chai mein milta hai.
+
+Yeh tongue pe seconds mein melt ho jaata hai, aur GMP-certified facility mein banta hai.  
+Pehle system, phir Smart Caffeine, din ke pehle half mein lo, aur link description mein hai.
 
 ### Section 10: Payoff and close
 
-Toh wapas us salary pe, jahan 50,000 se 60,000 hone ke baad bhi savings zero thi.  
-Event tha paise khatam hona, pattern tha har mahine, structure tha ek balancing loop, aur fix tha level 3 ka ek rule.  
+Toh wapas us salary pe, jahan 60,000 hone ke baad bhi savings zero thi.  
+Event tha paise khatam hona, aur pattern tha har mahine wahi hona.  
+Structure tha ek balancing loop, aur fix tha level 3 ka ek rule.
+
 Yeh the 5 tools: iceberg model, stock aur flow, feedback loops, bottleneck, aur leverage points.  
-Toh mistake yeh thi ki hum har baar event fix karte rahe, aur structure wahi raha.  
-Systems thinking ka basic rule hai ki behaviour structure se aata hai, toh agli baar willpower nahi, structure badlo.
+Mistake yeh thi ki hum har baar event fix karte rahe, aur structure wahi raha.  
+Behaviour structure se aata hai, toh agli baar willpower nahi, structure badlo.
 
 Comments mein bas ek cheez likho: tumhari kaunsi problem baar baar wapas aati hai.  
 Milte hain next video mein.
@@ -123,110 +160,167 @@ Milte hain next video mein.
 ### Section 1: Hook
 
 Why does your stomach go bad before every exam ya badi presentation se pehle?  
-Kyunki tumhare pet mein 100 million neurons hain, aur woh roz tumhare brain se baat karte hain.  
-Toh agar mujhe healthy gut aur calmer mind chahiye hota, toh yeh 5-step system hai jo main follow karta.
+Kyunki tumhara pet aur brain directly connected hain, aur pet mein khud 100 million neurons hain.  
+Toh agar mujhe healthy gut aur calmer mind chahiye hota, toh yeh 5-step system follow karta.
 
 ### Section 2: The turn and who I am
 
-Is video mein main pehle samjhaunga ki pet aur dimaag connected kaise hain, aur phir 5 steps, har ek ke peeche ka science.  
+Is video mein pehle samjhenge ki pet aur dimaag connected kaise hain.  
+Phir 5 steps, aur har step ke peeche ka science.
+
 Main Rahul Kaul hoon, Smart Caffeine ka founder, aur maine 2 successful businesses banaye hain.  
-Main opinion pe nahi, science pe rely karta hoon, isliye har point ka source description mein hai.  
-Yeh video Padma Shri Dr Prateek Sharma ke article pe based hai, jo University of Kansas mein gastroenterology ke professor hain.
+Main opinion pe nahi, science pe rely karta hoon, isliye har source description mein hai.  
+Yeh video Padma Shri Dr Prateek Sharma ke article pe based hai.
+
+Dr Sharma University of Kansas mein gastroenterology ke professor hain.
 
 ### Section 3: The gut-brain axis
 
-1998 mein Columbia University ke Dr Michael Gershon ne ek book likhi, jiska naam tha The Second Brain.  
-Unhone dikhaya ki pet ki deewaron mein lagbhag 100 million neurons hain, jo digestion ko khud control kar sakte hain.  
-Science isko enteric nervous system kehti hai, aur pet aur dimaag ke connection ko gut-brain axis.
+1998 mein Columbia University ke Dr Michael Gershon ne ek book likhi, The Second Brain.  
+Unhone dikhaya ki pet ki deewaron mein lagbhag 100 million neurons hain.  
+Yeh neurons digestion ko khud control kar sakte hain, dimaag ke bina bhi.
 
-Yeh dono 4 raaston se baat karte hain: nerves, hormones, immune signals, aur gut bacteria ke banaye chemicals.  
-Sabse important raasta vagus nerve hai, aur uske lagbhag 80% fibres signal ko pet se dimaag ki taraf le jaate hain.  
+Science isko enteric nervous system kehti hai.  
+Aur pet aur dimaag ke is connection ko gut-brain axis kehte hain.  
+Yeh 4 raaston se baat karte hain: nerves, hormones, immune signals, aur bacteria ke banaye chemicals.
+
+Sabse important raasta vagus nerve hai.  
+Iske lagbhag 80% fibres signal ko pet se dimaag ki taraf le jaate hain.  
 Matlab zyaadatar conversation mein pet bolta hai, aur dimaag sunta hai.
 
 Body ka lagbhag 95% serotonin bhi pet mein banta hai, par woh directly dimaag tak nahi jaata.  
-Woh pet mein hi digestion control karta hai, aur nerves ke through dimaag ko signal bhejta hai.  
-Dr Sharma ke hisaab se healthy gut ke 3 signs hain: bacteria ki variety, roz ka stable balance, aur disturb hone ke baad wapas aane ki power.
+Woh pet mein digestion control karta hai, aur nerves ke through signal bhejta hai.
+
+Dr Sharma ke hisaab se healthy gut ke 3 signs hain.  
+Bacteria ki variety, roz ka stable balance, aur disturb hone ke baad wapas aane ki power.  
+Agle 5 steps gut aur gut-brain connection, dono ko support karte hain.
 
 ### Section 4: Step 1, fixed meal timing
 
 Step 1 hai fixed meal timing, kyunki pet ki apni body clocks hoti hain.  
-Digestive enzymes aur pet ki movement ek daily rhythm pe chalte hain, aur roz alag time pe khana us rhythm ko todta hai.  
-Dr Sharma ke words mein, gut ko rhythm pasand hai, matlab fixed time pe khana aur fixed time pe sona.
+Digestive enzymes aur pet ki movement ek daily rhythm pe chalte hain.  
+Roz alag time pe khana us rhythm ko tod deta hai.
 
-Khane ka tareeka bhi utna hi matter karta hai, kyunki body ke 2 modes hote hain: fight or flight, aur rest and digest.  
-Jab tum phone dekhte hue 5 minute mein khaate ho, toh body stress mode mein hoti hai aur digestion slow ho jaata hai.  
-Isliye baith ke, dhire, aur phone side mein rakh ke khao, taaki body rest and digest mode mein rahe.
+Dr Sharma ke words mein, gut ko rhythm pasand hai.  
+Matlab fixed time pe khana, aur fixed time pe sona.
+
+Khane ka tareeka bhi matter karta hai, kyunki body ke 2 modes hote hain.  
+Ek hai fight or flight, aur doosra hai rest and digest.  
+Stress ya jaldi mein khaate waqt body fight or flight mode mein hoti hai.
+
+Aur us mode mein digestion slow ho jaata hai.  
+Isliye baith ke khao, dhire khao, aur phone side mein rakho.
 
 ### Section 5: Step 2, 30 plants a week
 
-Step 2 hai hafte mein 30 alag plants, aur isme sabzi, fruit, dal, anaaj, nuts, seeds aur masale sab count hote hain.  
-2018 mein American Gut Project ne 15,000 se zyaada samples analyse kiye.  
-Jo log hafte mein 30 ya zyaada plants khaate the, unke gut bacteria ki variety 10 ya kam plants waalon se zyaada thi.
+Step 2 hai hafte mein 30 alag plants.  
+Isme sabzi, fruit, dal, anaaj, nuts, seeds aur masale, sab count hote hain.  
+2018 mein American Gut Project ne 15,000 se zyaada samples analyse kiye.
 
-Reason simple hai: har plant mein alag fibre hota hai, aur alag bacteria alag fibre khaate hain.  
-Bacteria is fibre ko ferment karke butyrate jaise short-chain fatty acids banate hain, jo large intestine ki cells ka main fuel hain.  
-Aur fibre paani absorb karta hai, toh jab fibre badhao, tab paani bhi badhao, warna constipation ho sakta hai.
+Jo log hafte mein 30 ya zyaada plants khaate the, unke gut bacteria mein zyaada variety thi.  
+Yeh comparison un logon se tha jo 10 ya kam plants khaate the.
+
+Reason simple hai: har plant mein alag fibre hai, aur alag bacteria alag fibre khaate hain.  
+Bacteria fibre ko ferment karke short-chain fatty acids banate hain, jaise butyrate.  
+Butyrate large intestine ki cells ka main fuel hai.
+
+Aur fibre paani absorb karta hai, toh fibre badhao toh paani bhi badhao.  
+Warna constipation ho sakta hai.
 
 ### Section 6: Step 3, fermented food
 
-Step 3 hai roz fermented food, aur yahan ek study hai jiska result sabko surprise karta hai.  
-2021 mein Stanford ne 36 healthy adults ko 10 hafte tak study kiya, aur unhe 2 groups mein baanta.  
-Ek group ne dahi, kefir aur kimchi jaisa fermented food badhaya, aur doosre group ne sirf fibre badhaya.
+Step 3 hai roz fermented food, aur yahan ek study ka result surprise karta hai.  
+2021 mein Stanford ne 36 healthy adults ko 10 hafte tak study kiya.  
+Ek group ne dahi, kefir aur kimchi jaisa fermented food badhaya.
 
-Fermented group mein gut bacteria ki variety badhi, aur inflammation ke 19 markers kam hue, jaise IL-6.  
-Fibre group mein 10 hafte mein variety nahi badli, toh is study mein fermented food jeet gaya.  
-Aur hamare paas yeh already hai: dahi, idli, dosa, dhokla, kanji aur panta bhaat, jo Dr Sharma ke hisaab se packaged supplements se behtar hain.
+Doosre group ne sirf fibre badhaya.  
+Fermented group mein gut bacteria ki variety badhi.  
+Aur inflammation ke 19 markers kam hue, jaise IL-6.
+
+Fibre group mein 10 hafte mein variety nahi badli.  
+Iska matlab fibre bekaar nahi hai, fibre bacteria ka khana hai.  
+Par variety badhane mein is study mein fermented food aage tha, isliye dono chahiye.
+
+Aur hamare paas yeh already hai: dahi, idli, dosa, dhokla, kanji aur panta bhaat.  
+Dr Sharma ke hisaab se yeh packaged supplements se behtar option hain.  
+Toh roz kam se kam ek fermented cheez khao.
 
 ### Section 7: Step 4, walk after meals
 
-Step 4 hai khane ke turant baad walk, kyunki khane ke baad blood sugar spike hota hai.  
-Chalte waqt tumhare muscles blood se glucose use karte hain, aur isse woh spike kam hota hai.  
-2023 mein Sports Medicine journal ke ek analysis ne dikhaya ki khane ke baad ki activity, khane se pehle ki activity se zyaada kaam karti hai.
+Step 4 hai khane ke turant baad walk, aur Dr Sharma bhi isko recommend karte hain.  
+Khane ke baad blood sugar spike hota hai, aur chalte waqt muscles us glucose ko use karte hain.  
+2023 mein Sports Medicine journal mein 8 trials ka analysis aaya.
 
-Aur jitni jaldi chalna shuru karo, utna better, aur 2 se 5 minute ki halki walk bhi fark dikhati hai.  
-Toh lunch ke baad seedha chair pe mat baitho, 10 minute chalo, aur call hai toh chalte chalte lo.
+Usme khane ke baad ki activity, khane se pehle ki activity se zyaada effective thi.  
+Aur jitni jaldi chalna shuru karo, utna better.  
+2 se 5 minute ki halki walk bhi fark dikhati hai.
+
+Toh lunch ke baad seedha chair pe mat baitho, 10 minute chalo.  
+Aur call hai, toh chalte chalte lo.
 
 ### Section 8: Step 5, the stress loop
 
 Step 5 hai stress loop todna, aur yahi hai jawab us exam wale sawaal ka.  
-Stress mein body cortisol release karti hai, jisse pet ki movement aur digestion badal jaate hain.  
-Phir kharab pet vagus nerve se dimaag ko signal bhejta hai, aur stress aur badh jaata hai.
+Stress mein body cortisol release karti hai.  
+Isse pet ki movement aur digestion badal jaate hain.
 
+Phir kharab pet vagus nerve se dimaag ko signal bhejta hai, aur stress aur badhta hai.  
 Dr Sharma isko vicious cycle kehte hain, ek two-way loop jo khud ko feed karta hai.  
-Is loop ko todne ke liye body ko rest and digest mode mein laana hai.  
-Khane se pehle 5 slow breaths lo jisme saans chhodna, lene se lamba ho, aur roz 7 se 8 ghante neend aur thodi activity rakho.
+Is loop ko todne ke liye body ko rest and digest mode mein laana hai.
+
+Khane se pehle 5 slow breaths lo, jisme saans chhodna, lene se lamba ho.  
+Aur roz 7 se 8 ghante neend aur thodi physical activity rakho.
 
 ### Section 9: Patterns, not events
 
-Ab common sawaal, kya junk food bilkul band karna padega, aur jawab hai nahi.  
+Ab common sawaal, kya junk food bilkul band karna padega? Jawab hai nahi.  
 Dr Sharma ke hisaab se gut patterns pe respond karta hai, ek din ke event pe nahi.
 
-Iska data bhi hai, kyunki 2019 mein NIH ke Kevin Hall ne 20 adults ko 4 hafte ek lab mein rakha.  
-2 hafte ultra-processed diet aur 2 hafte minimally processed diet di gayi, aur log jitna chahe kha sakte the.  
-Ultra-processed diet pe log roz lagbhag 500 calories zyaada khaa gaye, aur sirf 2 hafte mein lagbhag 1 kilo weight badha.  
-Toh target perfect diet nahi hai, target ek consistent pattern hai.
+Iska data bhi hai.  
+2019 mein NIH ke Kevin Hall ne 20 adults ko 4 hafte ek lab mein rakha.  
+2 hafte ultra-processed diet di, aur 2 hafte minimally processed diet.
+
+Log jitna chahe kha sakte the.  
+Ultra-processed diet pe log roz lagbhag 500 calories zyaada khaa gaye.  
+Aur sirf 2 hafte mein lagbhag 1 kilo weight badh gaya.
+
+Toh daily junk ka asar sirf pet pe nahi, weight pe bhi dikhta hai.  
+Isliye target perfect diet nahi hai, target ek consistent pattern hai.
 
 ### Section 10: By decade and red flags
 
-20s mein fibre aur variety se base banao, aur 30s mein stress control karo aur meal timing fix karo.  
-40s mein protein aur fibre saath lo aur khane ke baad walk karo, aur 50s mein paani badhao aur constipation ignore mat karo.  
-60 ke baad roz movement rakho, aur kisi bhi umar mein baar baar acidity ho toh doctor ko dikhao.
+20s mein fibre aur variety se base banao.  
+30s mein stress control karo, aur meal timing fix karo.  
+40s mein protein aur fibre saath lo, aur khane ke baad walk karo.
 
-Aur yeh 3 signs kabhi ignore mat karna: bina wajah weight kam hona, bleeding, ya khana nigalne mein dikkat.  
+50s mein paani badhao, aur constipation ignore mat karo.  
+60 ke baad roz movement rakho.  
+Aur kisi bhi umar mein baar baar acidity ho, toh doctor ko dikhao.
+
+Yeh 3 signs kabhi ignore mat karna.  
+Bina wajah weight kam hona, bleeding, ya khana nigalne mein dikkat.  
 Inmein se kuch bhi ho, toh seedha doctor ke paas jao.
 
 ### Section 11: Founder note
 
-Ek short note as a founder: meri routine bhi ek rhythm pe chalti hai, workout, kaam, aur din ke pehle half mein focus.  
-Us focus ke liye maine Smart Caffeine banaya, jisme 80 milligram caffeine aur 160 milligram L-theanine hai.  
-L-theanine ek amino acid hai jo naturally chai mein milta hai, aur Smart Caffeine tongue pe seconds mein melt ho jaata hai.  
-Yeh GMP-certified facility mein banta hai, isse din ke pehle half mein lo, aur link description mein hai.
+Ek short note as a founder: meri routine bhi ek rhythm pe chalti hai.  
+Workout, kaam, aur din ke pehle half mein focus.  
+Us focus ke liye maine Smart Caffeine banaya.
+
+Ismein 80 milligram caffeine aur 160 milligram L-theanine hai.  
+L-theanine ek amino acid hai, jo naturally chai mein milta hai.  
+Yeh tongue pe seconds mein melt ho jaata hai, aur GMP-certified facility mein banta hai.
+
+Isse din ke pehle half mein lo, aur link description mein hai.
 
 ### Section 12: Payoff and close
 
-Toh shuru wala sawaal, exam se pehle pet kyun kharab hota hai, uska jawab hai stress loop.  
-Tumhare pet ke 100 million neurons aur vagus nerve dimaag se roz baat karte hain, aur yeh 5 steps us conversation ko better banate hain.  
-Fixed meal timing, hafte mein 30 plants, roz fermented food, khane ke baad walk, aur stress loop todna.
+Toh shuru wala sawaal, exam se pehle pet kyun kharab hota hai? Jawab hai stress loop.  
+Tumhare pet ke 100 million neurons roz dimaag se baat karte hain.  
+Aur yeh 5 steps us conversation ko better banate hain.
+
+Fixed meal timing, hafte mein 30 plants, aur roz fermented food.  
+Khane ke baad walk, aur stress loop todna.
 
 Comments mein bas ek cheez likho: tum roz kaunsa fermented food khaate ho.  
 Milte hain next video mein.
