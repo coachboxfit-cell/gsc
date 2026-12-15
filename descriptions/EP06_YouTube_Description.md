@@ -1,6 +1,6 @@
-# EP06 YouTube description: If I Felt Stuck in Life, This Is the System I'd Follow
+# EP06 YouTube description: If You Feel Stuck in Life, Follow This System
 
-Feeling stuck in life? Here are the 9 questions I'd answer to get unstuck, backed by 50+ years of psychology research.
+Feeling stuck in life? Follow this system of 9 questions to get unstuck, backed by 50+ years of psychology research.
 Download the free Get Unstuck sheet, fill it in, and make your own plan today.
 
 📄 Free Get Unstuck sheet (all 9 questions + bonus questions):
