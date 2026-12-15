@@ -713,7 +713,10 @@ Maine 2 successful businesses banaye hain.
 Roz workout karta hoon.  
 Aur roz lock in karta hoon.
 
-Har point ke peeche research hai.  
+Main opinion pe nahi,  
+science pe rely karta hoon.
+
+Har point science-backed hai.  
 Links description mein hain.
 
 ### Section 3: Step 1, the iceberg model
@@ -1073,28 +1076,25 @@ Milte hain next video mein.
 
 ### Section 1: Hook
 
-Tumhare pet mein 100 million neurons hain.  
-Itne,  
-ki scientists isko second brain kehte hain.
+Tumhare pet mein lagbhag 100 million neurons hain.  
+Isko enteric nervous system kehte hain.  
+Scientists isko second brain bhi kehte hain.
 
-Aur tumhare body ka 95% serotonin  
+Aur body ka lagbhag 95% serotonin  
 dimaag mein nahi,  
-pet mein hota hai.
+pet mein banta hai.
 
-Matlab "gut feeling" sirf ek phrase nahi hai.  
-Woh biology hai.
+Pet aur dimaag  
+ek network se connected hain.  
+Isko gut-brain axis kehte hain.
 
-Toh agar kal main uthun,  
-aur mera pet aur mera mood,  
-dono kharab hon,
+Toh agar mera digestion aur mood,  
+dono kharab hote,  
+toh yeh 5 steps hain jo main follow karta.
 
-toh yeh 5 steps hain jo main follow karunga.
-
-Aur step 3 mein ek desi cheez hai,  
-jo tumhari kitchen mein already hai,  
-aur jo Stanford ki study mein jeet gayi.
-
-Toh end tak ruko.
+Har step ke peeche ek mechanism hai.  
+Aur step 3 mein ek Stanford study hai,  
+jisme fermented food ne fibre ko beat kiya.
 
 ### Section 2: Who I am
 
@@ -1105,283 +1105,334 @@ Maine 2 successful businesses banaye hain.
 Roz workout karta hoon.  
 Aur roz lock in karta hoon.
 
+Main opinion pe nahi,  
+science pe rely karta hoon.
+
 Yeh video based hai  
 Dr Prateek Sharma ke article pe.
 
-Gut ke world-famous doctor.  
+Gastroenterologist.  
 University of Kansas mein professor.  
-Aur 2026 mein unhe Padma Shri mila.
+Aur 2026 mein Padma Shri.
 
-Har point ke peeche research hai.  
+Har point science-backed hai.  
 Links description mein hain.
 
-### Section 3: The second brain
+### Section 3: The gut-brain axis
 
-Pehle samjho, yeh second brain hai kya.
+Pehle system samjho.
 
-Columbia University ke Dr Michael Gershon ne  
-1998 mein ek book likhi.  
-Naam tha, The Second Brain.
+1998 mein Columbia University ke  
+Dr Michael Gershon ne  
+ek book likhi. The Second Brain.
 
 Unhone dikhaya,  
-pet ki deewaron mein neurons ka ek jaal hai.  
-Lagbhag 100 million.
+pet ki deewaron mein  
+lagbhag 100 million neurons hain.
 
-Aur pet aur dimaag  
-roz baat karte hain.
+Yeh neurons digestion ko  
+khud control kar sakte hain.  
+Dimaag ke instructions ke bina bhi.
 
-Nerves se.  
-Hormones se.  
-Aur pet ke bacteria se.
+Pet aur dimaag  
+4 raaston se baat karte hain.
 
-Inke beech ek lambi nerve hai.  
-Vagus nerve.
+Nerves.  
+Hormones.  
+Immune signals.
 
-Aur research kehti hai,  
-iske lagbhag 80% wires  
-pet se dimaag ki taraf signal le jaate hain.
+Aur pet ke bacteria  
+jo chemicals banate hain.
 
-Matlab pet zyaada bolta hai.  
-Dimaag zyaada sunta hai.
+Sabse important nerve hai vagus nerve.  
+Research ke hisaab se,  
+iske lagbhag 80% fibres
 
-Toh sawaal yeh hai,  
-tumhara pet roz dimaag ko kya bol raha hai?
+pet aur organs se  
+dimaag ki taraf signal le jaate hain.
+
+Matlab zyaadatar traffic  
+pet se dimaag ki taraf hai.  
+Ulta nahi.
+
+Ek point clear kar doon.  
+Pet ka serotonin  
+directly dimaag tak nahi jaata.
+
+Woh pet mein hi kaam karta hai.  
+Digestion control karta hai,  
+aur nerves ke through signal bhejta hai.
 
 Dr Sharma ke hisaab se,  
-healthy gut ke 3 signs hain.
+healthy gut ke 3 measurable signs hain.
 
-Variety. Stability.  
-Aur bounce back karne ki power.
+Diversity. Bacteria ki variety.  
+Stability. Roz roz same balance.  
+Resilience. Disturb hone ke baad wapas aana.
 
-Aur yeh 5 steps  
-teeno banate hain.
+Ab yeh 5 steps  
+inhi 3 cheezon ko improve karte hain.
 
-### Section 4: Step 1, eat on a rhythm
+### Section 4: Step 1, meal timing
 
 Step number 1.  
-Rhythm pe khao.
+Fixed meal timing.
 
-Dr Sharma kehte hain,  
+Body mein ek master clock hai.  
+Par pet ki apni clocks bhi hoti hain.
+
+Digestive enzymes, pet ki movement,  
+sab ek daily rhythm pe chalte hain.
+
+Roz alag time pe khana  
+in clocks ko confuse karta hai.
+
+Dr Sharma ke hisaab se,  
 gut ko rhythm pasand hai.
 
-Roz same time pe khana.  
-Same time pe sona.  
-Paani. Movement. Thoda calm.
+Fixed time pe khana.  
+Fixed time pe sona.
 
-Aur kaise khaate ho,  
-woh bhi matter karta hai.
+Aur khane ka tareeka bhi matter karta hai.
 
-5 minute mein bhaag ke khaaya salad,  
-aur aaram se baith ke khaaya salad,  
-pet ke liye same nahi hai.
+Body ke 2 modes hote hain.  
+Fight or flight.  
+Aur rest and digest.
 
-Toh phone side mein.  
-Baith ke khao.  
-Dhire khao.
+Stress mein body fight or flight mein hoti hai.  
+Us mode mein digestion slow hota hai.
 
-Par rhythm sirf time hai.  
-Plate mein kya hai,  
-woh agla step hai.
+Isiliye 5 minute mein, phone dekhte hue  
+khaaya salad,  
+aur aaram se khaaya salad, same nahi hai.
 
-### Section 5: Step 2, eat 30 plants a week
+Toh baith ke khao.  
+Achhe se chabao.  
+Phone side mein.
+
+Timing set hai.  
+Ab plate mein kya hai.
+
+### Section 5: Step 2, 30 plants a week
 
 Step number 2.  
-Hafte mein 30 plants.
+Hafte mein 30 alag plants.
 
-Sunne mein zyaada lagta hai.  
-Par isme sab count hota hai.
+Isme sab count hota hai.  
+Sabzi. Fruit. Dal.
 
-Sabzi. Fruit. Dal.  
-Nuts. Seeds.  
+Anaaj. Nuts. Seeds.  
 Aur masale bhi.
 
-American Gut Project ne  
-15,000 se zyaada samples check kiye.
+2018 mein American Gut Project ne  
+15,000 se zyaada samples analyse kiye.
 
 Jo log hafte mein 30 ya zyaada plants khaate the,  
-unke gut mein bacteria ki variety  
-kahin zyaada thi.
+unke gut bacteria ki diversity  
+10 ya kam plants waalon se zyaada thi.
 
-Aur variety hi  
-healthy gut ka pehla sign hai.
+Mechanism simple hai.  
+Har plant mein alag type ka fibre hota hai.  
+Aur alag bacteria alag fibre khaate hain.
 
-Ek cheez yaad rakhna.  
-Fibre tabhi kaam karta hai,  
-jab saath mein paani bhi piyo.
+Bacteria fibre ko ferment karke  
+short-chain fatty acids banate hain.
 
-Aur good news.  
-Tumhara taste bhi badalta hai.
+Jaise butyrate.  
+Yeh large intestine ki cells ka  
+main fuel hai.
 
-Dr Sharma kehte hain,  
+Ek technical point.  
+Fibre paani absorb karta hai.
+
+Toh fibre badhao,  
+toh paani bhi badhao.  
+Warna constipation ho sakta hai.
+
+Aur taste bhi adapt hota hai.
+
+Dr Sharma ke hisaab se,  
 jo tum baar baar khaate ho,  
-tumhari zubaan wahi pasand karne lagti hai.
+tumhara taste usi ki aadat daal leta hai.
 
-Toh shuru mein mushkil lagega.  
-Phir aadat ban jaayegi.
+Fibre bacteria ka khana hai.  
+Ab naye bacteria kahan se aayein?
 
-Par plants pet ke bacteria ka khana hain.  
-Ab bacteria khud kahan se aayein?
-
-### Section 6: Step 3, go desi fermented
+### Section 6: Step 3, fermented food
 
 Step number 3.  
-Desi fermented food khao.
-
-Aur yahi hai woh cheez  
-jo tumhari kitchen mein already hai.
+Roz fermented food.
 
 2021 mein Stanford ke scientists ne  
-36 adults ko 10 hafte tak study kiya.
+36 healthy adults ko  
+10 hafte tak study kiya.
 
-Ek group ne roz fermented food khaaya.  
+Ek group ne fermented food badhaya.  
 Dahi. Kefir. Kimchi.
 
-Unke gut mein bacteria ki variety badhi.
+10 hafte baad,  
+unke gut bacteria ki diversity badhi.
 
-Aur body mein inflammation ke  
-19 signals kam ho gaye.
+Aur blood mein inflammation ke  
+19 markers kam hue.  
+Jaise IL-6.
 
 Doosre group ne sirf fibre badhaya.  
-Unki variety 10 hafte mein nahi badli.
+10 hafte mein unki diversity  
+nahi badli.
 
-Ab socho, hamare paas kya hai.
+Researchers ka conclusion tha,  
+diversity badhane mein  
+fermented food zyaada effective tha.
+
+India mein yeh already hamare khane mein hai.
 
 Dahi. Idli. Dosa.  
 Dhokla. Kanji.  
 Panta bhaat.
 
-Dr Sharma kehte hain,  
-yeh packaged supplements se behtar hain.
+Dr Sharma ke hisaab se,  
+yeh packaged supplements se behtar option hain.
 
-Toh roz ek fermented cheez.  
-Bas itna.
+Toh roz kam se kam  
+ek fermented cheez.
 
-Par sirf khaana kaafi nahi.  
-Khane ke baad kya karte ho,  
-woh bhi matter karta hai.
+Khana sorted.  
+Ab khane ke baad ke 30 minute.
 
 ### Section 7: Step 4, walk after meals
 
 Step number 4.  
 Khane ke baad walk.
 
-2023 mein German researchers ne  
-8 studies ko combine kiya.
+Khane ke baad blood sugar badhta hai.  
+Isko post-meal spike kehte hain.
 
-Khane ke baad walk,  
-khane se pehle walk se  
-sugar spike pe zyaada kaam karti hai.
+Chalte waqt muscles  
+blood se glucose use karte hain.  
+Isse spike kam hota hai.
 
-Aur jitni jaldi chalo,  
+2023 mein Sports Medicine journal mein  
+8 trials ka analysis aaya.
+
+Khane ke baad ki activity,  
+khane se pehle ki activity se  
+spike zyaada kam karti hai.
+
+Aur jitni jaldi shuru karo,  
 utna better.
 
-Aur doosri research kehti hai,  
+2022 ki ek aur analysis ke hisaab se,  
 2 se 5 minute ki halki walk bhi  
-sugar spike kam karti hai.
+spike ko kam karti hai.
 
 Toh lunch ke baad  
 seedha chair pe mat baitho.
 
 10 minute walk.  
-Phone pe baat karni hai?  
-Chalte chalte karo.
+Ya kam se kam 2 minute.
 
-Par tum sab kuch sahi karo,  
-aur phir bhi pet kharab ho,  
-toh culprit plate mein nahi, dimaag mein hai.
+Ab woh factor  
+jo pet aur dimaag dono ko affect karta hai.
 
-### Section 8: Step 5, break the stress loop
+### Section 8: Step 5, the stress loop
 
 Step number 5.  
 Stress loop todo.
 
 Yaad hai, vagus nerve?  
-Woh road dono taraf chalti hai.
+Signal dono taraf chalte hain.
 
-Stress hota hai,  
-toh pet kharab hota hai.
+Stress mein body cortisol release karti hai.  
+Isse pet ki movement aur digestion  
+badal jaate hain.
 
-Pet kharab hota hai,  
-toh stress aur badhta hai.
+Aur pet ki problem  
+dimaag ko signal bhejti hai.  
+Stress aur badhta hai.
 
-Dr Sharma isko vicious cycle kehte hain.
+Dr Sharma isko vicious cycle kehte hain.  
+Ek two-way loop.
 
-Exam se pehle pet mein gadbad.  
-Presentation se pehle bathroom.  
-Yeh coincidence nahi hai.
+Exam se pehle pet kharab hona  
+isi loop ka example hai.
 
-Toh loop ko kahin se todo.
+Loop ko todne ke liye  
+rest and digest mode on karna hai.
 
-Khane se pehle 5 deep breaths.  
-Raat ko 7 se 8 ghante neend.  
-Aur roz thoda movement.
+Khane se pehle 5 slow breaths.  
+Exhale, inhale se lamba.
 
-Main roz workout karta hoon.  
-Mere liye yahi sabse bada stress breaker hai.
+7 se 8 ghante neend.  
+Aur roz kuch physical activity.
 
-Par ek sawaal bachta hai.  
-Kya kabhi pizza khaana mana hai?
+Ab ek common sawaal.  
+Kya junk food bilkul band karna padega?
 
 ### Section 9: Patterns, not events
 
 Nahi.
 
-Dr Sharma kehte hain,  
-gut patterns pe react karta hai.  
-Ek din pe nahi.
+Dr Sharma ke hisaab se,  
+gut patterns pe respond karta hai.  
+Ek event pe nahi.
 
 Kabhi kabhi junk theek hai.  
 Problem tab hai,  
-jab woh daily habit ban jaaye.
+jab woh daily diet ban jaaye.
 
-Aur iska proof hai.
+Iska data hai.
 
-NIH ke scientist Kevin Hall ne  
-20 logon ko 4 hafte lab mein rakha.
+2019 mein NIH ke scientist Kevin Hall ne  
+20 adults ko 4 hafte  
+ek lab mein rakha.
 
-2 hafte ultra-processed khana.  
-2 hafte real khana.
+2 hafte ultra-processed diet.  
+2 hafte minimally processed diet.  
+Calories aur nutrients matched the.
 
-Ultra-processed pe,  
-log roz lagbhag 500 calories zyaada khaa gaye.
+Log jitna chahe kha sakte the.
 
-Aur sirf 2 hafte mein,  
-lagbhag 1 kilo weight badh gaya.
+Ultra-processed diet pe,  
+log roz lagbhag 500 calories zyaada khaa gaye.  
+Aur tezi se khaate the.
 
-Toh perfect mat bano.  
-Consistent bano.
+Sirf 2 hafte mein,  
+weight lagbhag 1 kilo badha.
 
-### Section 10: Your decade plan
+Toh target perfect diet nahi hai.  
+Target ek consistent pattern hai.
 
-Aur umar ke saath,  
+### Section 10: By decade
+
+Umar ke saath  
 focus thoda badalta hai.
 
 20s mein.  
-Base banao.  
-Fibre aur variety.
+Fibre aur variety se base banao.
 
 30s mein.  
 Stress control karo.  
-Time pe khao.
+Meal timing fix karo.
 
 40s mein.  
 Protein plus fibre.  
 Aur khane ke baad walk.
 
 50s mein.  
-Paani piyo.  
+Paani badhao.  
 Constipation ko ignore mat karo.
 
 Acidity baar baar ho,  
 toh doctor ko dikhao.
 
 60 ke baad.  
-Chalte raho.
+Roz movement.
 
 Aur kisi bhi umar mein,  
-yeh 3 cheezein kabhi ignore mat karna.
+yeh 3 signs ignore mat karna.
 
-Bina wajah weight girna.  
+Bina wajah weight kam hona.  
 Bleeding.  
 Ya khana nigalne mein dikkat.
 
@@ -1392,8 +1443,8 @@ toh seedha doctor.
 
 Ek short note, as a founder.
 
-Rhythm ki baat ki.  
-Mera rhythm hai workout, kaam,  
+Meri routine bhi ek rhythm pe chalti hai.  
+Workout, kaam,  
 aur din ke pehle half mein focus.
 
 Uske liye maine Smart Caffeine banaya.
@@ -1415,27 +1466,26 @@ Link description mein hai.
 
 ### Section 12: Outro
 
-Toh yaad hai,  
+Toh recap.  
 100 million neurons.  
-Second brain.
+Ek gut-brain axis.
 
-Agar kal main uthun,  
-aur pet aur mood dono kharab hon,  
-toh yahi 5 steps.
+Aur 5 steps.
 
-Rhythm pe khao.  
+Fixed meal timing.  
 Hafte mein 30 plants.  
-Roz ek desi fermented cheez.
+Roz fermented food.
 
 Khane ke baad walk.  
 Aur stress loop todo.
 
-Tumhara pet roz dimaag se baat karta hai.  
-Toh pet ka khayal rakhna,  
-dimaag ka khayal rakhna hai.
+Pet aur dimaag  
+roz signal exchange karte hain.
 
-Aaj ek kaam karo.  
+Toh gut ki health  
+dimaag ki health ka part hai.
+
 Comments mein likho,  
-tumhari favourite desi fermented cheez kaunsi hai.
+tum roz kaunsa fermented food khaate ho.
 
 Milte hain next video mein.
