@@ -1,407 +1,121 @@
 # EP08 & EP09 final scripts
 
-## EP08: If My Problems Kept Coming Back, This Is the System I'd Follow
+## EP08: If Your Problems Kept Coming Back, This Is the Mistake You're Making (Systems Thinking)
 
 ### Section 1: Hook
 
-Socho tumhari salary  
-50,000 se 60,000 ho gayi.
+Your salary went from 50,000 to 60,000, but you're still broke before the 25th, and the reason is not you, it's your system.  
+Income 10,000 badhi aur kharch bhi 10,000 badh gaya, isko lifestyle creep kehte hain.  
+Aur yahi pattern weight mein bhi dikhta hai, jab diet ke baad weight kam hota hai aur phir wapas aa jaata hai.  
+Aur jo mistake hum sab karte hain, woh hai har baar event ko fix karna, us system ko nahi jo event banata hai.
 
-Plan tha,  
-har mahine 10,000 save karunga.
+### Section 2: The turn and who I am
 
-12 mahine baad?  
-Savings zero.
-
-Income 10,000 badhi.  
-Kharch bhi 10,000 badh gaya.  
-Isko lifestyle creep kehte hain.
-
-Weight ke saath bhi yahi hota hai.  
-Diet, weight kam, phir wapas.  
-Same pattern.
-
-Yeh willpower ki problem nahi hai.  
-Yeh ek system ki problem hai.  
-Aur system ko map kiya ja sakta hai.
-
-Toh agar meri problems baar baar wapas aati,  
-toh main yeh 5 tools use karta.  
-Yeh systems thinking ke tools hain.
-
-Engineers, economists aur MIT ke researchers  
-inhe complex systems samajhne ke liye use karte hain.
-
-Aur step 5 mein ek experiment hai,  
-jisme logon ka saving rate  
-3.5% se 13.6% ho gaya.
-
-### Section 2: Who I am
-
-Main Rahul Kaul hoon.  
-Smart Caffeine ka founder.
-
-Maine 2 successful businesses banaye hain.  
-Roz workout karta hoon.  
-Aur roz lock in karta hoon.
-
-Main opinion pe nahi,  
-science pe rely karta hoon.
-
-Har point science-backed hai.  
-Links description mein hain.
+Is video mein main tumhe systems thinking ke 5 tools dunga, jo engineers aur economists complex problems samajhne ke liye use karte hain.  
+Aur step 5 mein ek experiment hai, jisme ek simple rule se logon ka saving rate 3.5% se 13.6% ho gaya.  
+Main Rahul Kaul hoon, Smart Caffeine ka founder, aur maine 2 successful businesses banaye hain.  
+Main opinion pe nahi, science pe rely karta hoon, isliye har point ka source description mein hai.
 
 ### Section 3: Step 1, the iceberg model
 
-Step number 1.  
-Iceberg model.
+Step 1 hai iceberg model, jo kehta hai ki har problem ke 3 levels hote hain.  
+Sabse upar event hai, jaise "is mahine paise khatam ho gaye", jo ek baar hota hai aur sabko dikhta hai.  
+Uske neeche pattern hai, jaise "har mahine 25 tareekh tak paise khatam", jo baar baar hota hai.
 
-Systems thinking mein  
-har problem ke 3 levels hote hain.
+Aur sabse neeche structure hai, woh setup jo yeh pattern banata hai.  
+Jaise saari salary ek hi account mein aana, koi limit na hona, aur jo bacha wahi savings maanna.  
+Event fix karne se sirf aaj ki problem solve hoti hai, par structure badalne se pattern badalta hai.
 
-Level 1. Event.  
-Jo ek baar hua.  
-"Is mahine paise khatam ho gaye."
-
-Level 2. Pattern.  
-Jo baar baar hota hai.  
-"Har mahine 25 tareekh tak paise khatam."
-
-Level 3. Structure.  
-Woh setup jo pattern banata hai.
-
-Jaise saari salary ek account mein.  
-Koi limit nahi.  
-Jo bacha, wahi savings.
-
-Event ko fix karna  
-sirf aaj ka problem solve karta hai.  
-Structure badalna pattern badalta hai.
-
-Toh rule simple hai.  
-Same event 2 baar hua,  
-toh woh pattern hai. Structure dhoondo.
-
-Structure samajhne ke liye,  
-pehla tool hai stock aur flow.
+Toh rule simple hai: agar same event 2 baar ho, toh woh pattern hai, aur tumhe structure dhoondhna hai.
 
 ### Section 4: Step 2, stocks and flows
 
-Step number 2.  
-Stock aur flow.
+Step 2 hai stock aur flow, jisko Donella Meadows ne apni book Thinking in Systems mein bathtub se samjhaya.  
+Tub mein jo paani bhara hai woh stock hai, tap se jo aata hai woh inflow hai, aur drain se jo jaata hai woh outflow hai.  
+Tumhari savings stock hai, salary inflow hai, aur kharch outflow hai.
 
-Donella Meadows ne apni book  
-Thinking in Systems mein  
-isko bathtub se samjhaya.
+Pehla rule yeh hai ki stock sirf flows se badalta hai, usko tum directly badal nahi sakte.  
+Doosra rule yeh hai ki flow badalne ka asar stock mein der se dikhta hai, aur isko delay kehte hain.  
+Weight, fitness aur skills, sab mein yeh delay hota hai, isliye log results dikhne se pehle hi chhod dete hain.
 
-Tub mein jo paani hai, woh stock hai.  
-Tap se jo aata hai, woh inflow.  
-Drain se jo jaata hai, woh outflow.
-
-Savings ek stock hai.  
-Salary inflow hai.  
-Kharch outflow hai.
-
-Rule number 1.  
-Stock sirf flows se badalta hai.  
-Directly nahi.
-
-Rule number 2.  
-Flow badalne ka asar  
-stock mein der se dikhta hai.
-
-Isko delay kehte hain.  
-Weight, fitness, skills,  
-sab mein delay hota hai.
-
-Isiliye roz bank balance dekhna  
-galat metric hai.  
-Woh lagbhag roz same dikhega.
-
-Sahi metric flow hai.  
-Is mahine kitna aaya,  
-aur kitna gaya.
-
-Par kuch flows  
-khud ko feed karte hain.  
-Aur yahan loops aate hain.
+Isliye roz bank balance check karna galat metric hai, kyunki woh lagbhag roz same dikhega.  
+Sahi metric flow hai, matlab is mahine kitna paisa aaya aur kitna gaya.  
+Par kuch flows khud ko hi feed karte hain, aur yahan se loops shuru hote hain.
 
 ### Section 5: Step 3, feedback loops
 
-Step number 3.  
-Feedback loops.
+Step 3 hai feedback loops, aur yeh 2 type ke hote hain.  
+Pehla hai reinforcing loop, jisme output wapas input ban jaata hai, jaise savings pe interest, jo agle saal aur interest kamata hai.  
+Doosra hai balancing loop, jo system ko ek level pe rok ke rakhta hai, jaise AC ka thermostat jo room ko ek temperature pe rakhta hai.
 
-Loops 2 type ke hote hain.
+Ab hook wala salary case dekho, wahan ek balancing loop chal raha hai.  
+Income badhi toh kharch bhi badha, aur savings wapas zero pe aa gayi.  
+Jab tak yeh loop nahi badlega, tab tak salary badhne se result nahi badlega.
 
-Pehla, reinforcing loop.  
-Output wapas input ban jaata hai.  
-Jaise compound interest.
-
-Savings pe interest.  
-Interest savings mein judta hai.  
-Agle saal zyaada interest.
-
-Doosra, balancing loop.  
-Yeh system ko ek level pe rokta hai.
-
-Jaise AC ka thermostat.  
-Room garam, AC on.  
-Room thanda, AC off.
-
-Ab hook wala case dekho.  
-Wahan ek balancing loop chal raha hai.
-
-Income badhi,  
-toh kharch bhi badha.  
-Savings wapas zero pe.
-
-Jab tak yeh loop nahi badlega,  
-salary badhne se  
-result nahi badlega.
-
-MIT ke Peter Senge ne  
-apni book The Fifth Discipline mein  
-ek aur common pattern bataya.
-
-Fixes that fail.
-
-Mahine ke end mein paise kam pade,  
-toh credit card se gap bhar diya.
-
-Agle mahine bills,  
-plus card ka bill,  
-plus interest.
-
-Gap pehle se bada.  
-Aur card phir se use hua.
-
-Test simple hai.  
-Agar ek fix baar baar lagana pade,  
-toh woh fix problem ka part hai.
-
-Loops samajh gaye.  
-Ab dekhna hai, system kahan atka hai.
+MIT ke Peter Senge ne apni book The Fifth Discipline mein ek aur common pattern bataya, jiska naam hai fixes that fail.  
+Mahine ke end mein paise kam pade toh credit card se gap bhar diya, aur agle mahine bills ke saath card ka bill aur interest bhi aa gaya.  
+Gap pehle se bada ho gaya aur card phir se use hua, toh test yeh hai ki jo fix baar baar lagana pade, woh khud problem ka part hai.
 
 ### Section 6: Step 4, the bottleneck
 
-Step number 4.  
-Bottleneck.
+Step 4 hai bottleneck, aur isko samajhne ke liye ek restaurant kitchen socho jahan har order 5 steps se guzarta hai.  
+4 steps ek ghante mein 40 orders kar sakte hain, par grill sirf 15 orders kar sakta hai.  
+Toh poore kitchen ka output 15 orders per hour hai, 40 nahi, kyunki system ka output uske sabse slow step ke barabar hota hai.
 
-Ek restaurant kitchen socho.  
-Har order 5 steps se guzarta hai.
+Isko Theory of Constraints kehte hain, aur Eliyahu Goldratt ne 1984 mein apni book The Goal mein yeh rule diya.  
+Faster waiter rakhne se kuch nahi badlega, bas grill ke aage line lambi ho jaayegi.
 
-4 steps ek ghante mein 40 orders kar sakte hain.  
-Grill sirf 15.
-
-Toh kitchen ka output  
-15 orders per hour hai.  
-40 nahi.
-
-System ka output  
-uske sabse slow step ke barabar hota hai.
-
-Isko Theory of Constraints kehte hain.  
-Eliyahu Goldratt ne 1984 mein  
-apni book The Goal mein yeh rule diya.
-
-Faster waiter rakhne se  
-kuch nahi badlega.  
-Sirf grill ke aage line lambi hogi.
-
-Kaam mein bhi yahi hota hai.
-
-Ek designer roz 9 ghante kaam karti hai.  
-Par har project client approval pe atka hai.  
-Approval mein 7 din lagte hain.
-
-Extra design hours se  
-output nahi badhega.  
-Approval ka time kam karna padega.
-
-Process simple hai.  
-Saare steps likho.  
-Sabse slow step dhoondo.
-
-Sirf usko fix karo.  
-Phir dobara measure karo.  
-Ab koi aur step bottleneck hoga.
-
-Ab aakhri tool.  
-Change karna kahan hai.
+Kaam mein bhi yahi hota hai, jaise ek designer jo roz 9 ghante kaam karti hai, par har project client approval pe 7 din atka rehta hai.  
+Wahan extra design hours se output nahi badhega, approval ka time kam karna padega.  
+Toh apne goal ke saare steps likho, sabse slow step dhoondo, sirf usko fix karo, aur phir dobara measure karo kyunki ab koi aur step bottleneck hoga.
 
 ### Section 7: Step 5, leverage points
 
-Step number 5.  
-Leverage points.
+Step 5 hai leverage points, matlab system mein woh jagah jahan change karne se sabse zyaada asar hota hai.  
+1999 mein Donella Meadows ne ek essay likha, Places to Intervene in a System, jisme 12 leverage points the.  
+Simple rakhne ke liye main inhe 4 levels mein rakhta hoon, weak se strong.
 
-1999 mein Donella Meadows ne  
-ek essay likha.  
-Places to intervene in a system.
+Level 1 numbers hai, jaise budget 10% kam karna, aur Meadows ne khud likha ki numbers list mein sabse neeche hain.  
+Level 2 information hai, matlab kaunsa data tumhe kab dikhta hai.  
+Meadows ek example deti hain jahan Netherlands ke ek jaise gharon mein, jinka bijli meter front hall mein tha, unka bijli ka use lagbhag 30% kam tha.
 
-Usmein 12 leverage points hain.  
-Matlab system mein woh jagah,  
-jahan change karne se sabse zyaada asar hota hai.
+Level 3 rules hai, matlab ek decision jo pehle se fix hai aur roz lena nahi padta.  
+Level 4 goal hai, matlab poora system actually kis cheez ko optimize kar raha hai.
 
-Simple karne ke liye,  
-main inhe 4 levels mein rakhta hoon.  
-Weak se strong.
+Ab salary case pe wapas chalo, jahan level 1 ka fix hai har din decide karna ki "is mahine kam kharch karunga".  
+Level 3 ka fix ek rule hai, aur Nobel Prize winner Richard Thaler aur Shlomo Benartzi ne yahi kiya, Save More Tomorrow program mein.  
+Employees ne pehle hi commit kiya ki har future raise ka ek hissa automatic savings mein jaayega, paisa haath mein aane se pehle.
 
-Level 1. Numbers.  
-Budget 10% kam, ek ghanta zyaada.
-
-Meadows ne khud likha,  
-numbers list mein sabse neeche hain.  
-Effort zyaada, asar kam.
-
-Level 2. Information.  
-Kaunsa data, kab dikhta hai.
-
-Meadows ek example deti hain.  
-Netherlands mein kuch ghar ek jaise the.
-
-Kuch mein bijli ka meter basement mein tha.  
-Kuch mein front hall mein,  
-jahan roz dikhta tha.
-
-Front hall wale gharon mein,  
-bijli ka use  
-lagbhag 30% kam tha.
-
-Same ghar. Same log.  
-Bas data dikhne laga.
-
-Level 3. Rules.  
-Ek decision jo pehle se fix hai.  
-Roz lena nahi padta.
-
-Level 4. Goal.  
-System actually kis cheez ko optimize kar raha hai?
-
-Ab hook wala salary case.
-
-Level 1 pe fix hoga,  
-"Is mahine kam kharch karunga."  
-Har din ek naya decision.
-
-Level 3 pe fix hoga,  
-ek rule.
-
-Nobel Prize winner economist Richard Thaler  
-aur Shlomo Benartzi ne  
-ek program banaya. Save More Tomorrow.
-
-Employees ne pehle hi commit kiya,  
-ki har future raise ka ek hissa  
-automatic savings mein jaayega.
-
-Paisa haath mein aane se pehle.  
-Toh har mahine decide karna hi nahi pada.
-
-4 raises ke baad,  
-average saving rate  
-3.5% se 13.6% ho gaya.
-
-Same log. Same company.  
-Sirf rule alag.
-
-Aur ek practical rule.  
-Kisi level pe change 2 baar fail ho,  
-toh ek level upar jao.
+4 raises ke baad average saving rate 3.5% se 13.6% ho gaya, same log aur same company mein, sirf rule alag tha.  
+Aur ek practical rule yaad rakho, agar kisi level pe change 2 baar fail ho, toh ek level upar jao.
 
 ### Section 8: Structure beats willpower
 
-Ek last point.
+Jab koi baar baar fail hota hai toh hum kehte hain ki woh lazy hai, par data kuch aur kehta hai.  
+Wilhelm Hofmann aur Roy Baumeister ki team ne 205 adults ko ek hafte tak track kiya, aur din mein kai baar phone pe unki temptations poochi.  
+7,000 se zyaada responses mein dikha ki jinka self-control strong tha, woh willpower zyaada use nahi kar rahe the, unke din mein temptations hi kam thi.
 
-Jab koi baar baar fail hota hai,  
-hum kehte hain, lazy hai.
-
-Par data kuch aur kehta hai.
-
-Wilhelm Hofmann aur Roy Baumeister ki team ne  
-205 adults ko ek hafta track kiya.
-
-Din mein kai baar phone pe poocha,  
-abhi kya temptation hai.  
-7,000 se zyaada responses aaye.
-
-Jinka self-control strong tha,  
-woh willpower zyaada use nahi kar rahe the.
-
-Unke din mein  
-temptations hi kam aa rahi thi.  
-Unka structure aisa tha.
-
-Toh jo karna hai, usko easy banao.  
-Jo nahi karna, usko door rakho.
-
-Aur change ke baad,  
-result turant nahi aayega.  
-Yaad hai, delay.
-
-UCL ki study mein,  
-nayi habit ko automatic banne mein  
-average 66 din lage.
-
-Range thi 18 se 254 din.
-
-Toh pehle 2 mahine  
-result measure mat karo.  
-Sirf yeh dekho, kaam hua ya nahi.
+Matlab unka structure aisa tha, isliye jo karna hai usko easy banao aur jo nahi karna usko door rakho.  
+Aur change ke baad result turant nahi aayega, kyunki yaad hai, har system mein delay hota hai.  
+UCL ki study mein nayi habit ko automatic banne mein average 66 din lage, aur range 18 se 254 din thi.  
+Toh pehle 2 mahine result measure mat karo, sirf yeh dekho ki kaam hua ya nahi.
 
 ### Section 9: Founder note
 
-Ek short note, as a founder.
+Ek short note as a founder: naya system shuru karna pehle kuch din mushkil lagta hai, aur uske liye maine Smart Caffeine banaya.  
+Ismein 80 milligram caffeine aur 160 milligram L-theanine hai, jo ek amino acid hai aur naturally chai mein milta hai.  
+Yeh tongue pe seconds mein melt ho jaata hai aur GMP-certified facility mein banta hai.  
+Pehle system, phir Smart Caffeine, isse din ke pehle half mein lo, aur link description mein hai.
 
-Naya system shuru karna,  
-pehle kuch din mushkil lagta hai.  
-Uske liye maine Smart Caffeine banaya.
+### Section 10: Payoff and close
 
-Ismein 80 milligram caffeine hai,  
-aur 160 milligram L-theanine.
+Toh wapas us salary pe, jahan 50,000 se 60,000 hone ke baad bhi savings zero thi.  
+Event tha paise khatam hona, pattern tha har mahine, structure tha ek balancing loop, aur fix tha level 3 ka ek rule.  
+Yeh the 5 tools: iceberg model, stock aur flow, feedback loops, bottleneck, aur leverage points.  
+Toh mistake yeh thi ki hum har baar event fix karte rahe, aur structure wahi raha.  
+Systems thinking ka basic rule hai ki behaviour structure se aata hai, toh agli baar willpower nahi, structure badlo.
 
-L-theanine ek amino acid hai,  
-jo naturally chai mein milta hai.
-
-Yeh tongue pe seconds mein melt ho jaata hai,  
-aur GMP-certified facility mein banta hai.
-
-Pehle system.  
-Phir Smart Caffeine.
-
-Din ke pehle half mein lo.  
-Link description mein hai.
-
-### Section 10: Outro
-
-Toh wapas us salary pe.  
-50,000 se 60,000.  
-Savings zero.
-
-Event tha, paise khatam.  
-Pattern tha, har mahine.  
-Structure tha, ek balancing loop.
-
-Aur fix tha,  
-Level 3 ka ek rule.
-
-Toh agli baar koi problem wapas aaye,  
-yeh 5 tools use karo.
-
-Iceberg model.  
-Stock aur flow.  
-Feedback loops.
-
-Bottleneck.  
-Aur leverage points.
-
-Systems thinking ka basic rule hai.  
-Behaviour structure se aata hai.  
-Toh structure badlo.
-
-Comments mein likho,  
-tumhari kaunsi problem baar baar wapas aati hai.  
-Aur uske peeche kaunsa loop chal raha hai.
-
+Comments mein bas ek cheez likho: tumhari kaunsi problem baar baar wapas aati hai.  
 Milte hain next video mein.
 
 ## EP09: If I Wanted a Healthy Gut (and a Calmer Mind), This Is the System I'd Follow
